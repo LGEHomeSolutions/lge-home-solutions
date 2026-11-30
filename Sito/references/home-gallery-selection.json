@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-27",
+  "sourceManifest": "gallery-real-sources.json",
+  "processing": "Undici scatti originali di LGE. La home, le pagine prodotto e la raccolta completa condividono le stesse varianti WebP ricavate dagli originali.",
+  "verification": {
+    "date": "2026-11-27",
+    "method": "Verifica SHA-256 dei JPG consegnati. Applicazione dell’orientamento EXIF, conversione RGB, ridimensionamento Lanczos e salvataggio WebP con qualità 84 e metodo 6. La variante da 1120 px della tenda sul balcone segue la ricetta cwebp riportata nel manifest delle sorgenti.",
+    "result": "Le 299 varianti rigenerate dai 101 JPG coincidono byte per byte con i file della build locale. Per gli 11 scatti selezionati è stata verificata anche la corrispondenza dei 34 file serviti al browser e dei collegamenti nella home e nella galleria completa."
+  },
+  "photos": [
+    {
+      "id": "lge-0db25f41",
+      "replaces": "home-infissi-cucina"
+    },
+    {
+      "id": "lge-8956c0db",
+      "replaces": "home-vetrate-angolo"
+    },
+    {
+      "id": "lge-6aa2c6df",
+      "replaces": "home-oscuranti-mare"
+    },
+    {
+      "id": "lge-7df3d255",
+      "replaces": "home-oscuranti-soggiorno"
+    },
+    {
+      "id": "lge-b523a228",
+      "replaces": "home-ingresso-grigio"
+    },
+    {
+      "id": "lge-e2d1ec8e",
+      "replaces": "home-ingresso-bianco"
+    },
+    {
+      "id": "lge-e131e7a7",
+      "replaces": "home-porta-legno"
+    },
+    {
+      "id": "lge-89a82d37",
+      "replaces": "home-pergola-antracite"
+    },
+    {
+      "id": "lge-fb1ac1a2",
+      "replaces": "home-pergola-bianca"
+    },
+    {
+      "id": "lge-35144cb1",
+      "replaces": "home-tenda-golfo"
+    },
+    {
+      "id": "lge-3b069cab",
+      "replaces": "home-porta-filo"
+    }
+  ]
+}

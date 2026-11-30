@@ -1,0 +1,226 @@
+.footer {
+  --footer-text: #cbd0d6;
+  --footer-rule: rgb(255 255 255 / 16%);
+  --footer-column-gap: clamp(18px, 4vw, 56px);
+
+  padding: clamp(26px, 4vw, 46px) 0 max(18px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--footer-rule);
+  background: linear-gradient(115deg, var(--color-ink), var(--color-heading));
+  color: var(--color-paper);
+}
+
+.main,
+.identity,
+.menus {
+  display: grid;
+  align-items: start;
+  gap: var(--footer-column-gap);
+}
+
+.main {
+  row-gap: 20px;
+  padding-bottom: 22px;
+}
+
+.identity {
+  grid-template-columns: clamp(74px, 23vw, 106px) minmax(0, 1fr);
+}
+
+.brand {
+  position: relative;
+  display: block;
+  width: min(122px, 100%);
+  aspect-ratio: 701 / 708;
+  overflow: hidden;
+}
+
+.brand img {
+  /* Fit the artwork while preserving the original PNG and its proportions. */
+  position: absolute;
+  left: -21.398%;
+  top: -18.22%;
+  width: 142.653%;
+  max-width: none;
+  height: auto;
+}
+
+.details,
+.navigation {
+  min-width: 0;
+}
+
+.footer .heading {
+  margin: 0 0 6px;
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.contact,
+.navigation {
+  display: grid;
+  align-content: start;
+}
+
+.contact {
+  font-style: normal;
+}
+
+.contactRow,
+.navigation a {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  color: var(--footer-text);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  transition: color var(--transition);
+}
+
+.contactRow {
+  min-height: 44px;
+  gap: 10px;
+  padding-block: 3px;
+}
+
+.contactRow svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--color-paper);
+  stroke-width: 1.4;
+}
+
+.contactRow > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.menus {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-top: 18px;
+  border-top: 1px solid var(--footer-rule);
+}
+
+.navigation a {
+  min-height: 36px;
+}
+
+.contactRow:hover,
+.navigation a:hover,
+.legal:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: 'legal socials' 'copyright copyright';
+  align-items: center;
+  gap: 8px 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--footer-rule);
+  color: var(--footer-text);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.copyright {
+  grid-area: copyright;
+}
+
+.legal {
+  grid-area: legal;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  width: fit-content;
+}
+
+.socials {
+  grid-area: socials;
+  display: flex;
+  gap: 8px;
+}
+
+.socialIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--footer-rule);
+  border-radius: var(--radius);
+  color: var(--color-paper);
+}
+
+.socialIcon svg,
+.socialIcon img {
+  width: 21px;
+  height: 21px;
+}
+
+a.socialIcon {
+  transition: background var(--transition);
+}
+
+a.socialIcon:hover {
+  background: rgb(255 255 255 / 10%);
+}
+
+.footer a:focus-visible {
+  outline-color: var(--color-white);
+}
+
+.fiscal {
+  margin: 8px 0 0;
+  color: var(--footer-text);
+  font-size: 0.6875rem;
+}
+
+@media (width < 1100px), (hover: none), (pointer: coarse) {
+  .footer {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (min-width: 600px) {
+  .identity {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer .heading {
+    font-size: 0.9375rem;
+  }
+
+  .contactRow,
+  .navigation a {
+    font-size: 0.875rem;
+  }
+
+  .bottom {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: 'copyright legal socials';
+    column-gap: 24px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .main {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    padding-bottom: 26px;
+  }
+
+  .identity {
+    grid-template-columns: minmax(110px, 0.7fr) minmax(0, 1.3fr);
+  }
+
+  .menus {
+    padding-top: 0;
+    border-top: 0;
+  }
+}

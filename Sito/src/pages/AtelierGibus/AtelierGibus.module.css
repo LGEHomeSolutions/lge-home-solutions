@@ -1,0 +1,282 @@
+.page {
+  background: var(--color-paper);
+}
+
+.heroLogo {
+  position: absolute;
+  z-index: 1;
+  inset-inline-end: max(14px, 4%);
+  inset-block-end: max(14px, 5%);
+  width: clamp(148px, 16vw, 216px);
+  height: auto;
+  filter: drop-shadow(0 1px 3px rgb(0 0 0 / 36%));
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+}
+
+.button,
+.inlineLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  line-height: 1.5;
+}
+
+.button {
+  justify-content: center;
+  min-height: 50px;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  background: var(--color-blue);
+  color: var(--color-white);
+  transition: background var(--transition);
+}
+
+.button:hover {
+  background: color-mix(in srgb, var(--color-blue) 78%, var(--color-heading));
+}
+
+.inlineLink {
+  color: var(--color-blue);
+}
+
+.inlineLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.button svg,
+.inlineLink svg,
+.catalogList svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+.catalogLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.8fr);
+  gap: clamp(40px, 5vw, 80px);
+  align-items: start;
+}
+
+.catalogLayout h2 {
+  margin: 0;
+  font-size: var(--font-size-section-title);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.catalogLayout h2:focus {
+  outline: none;
+}
+
+.catalogLayout em {
+  font-weight: inherit;
+}
+
+.body {
+  max-width: 42ch;
+  margin: 16px 0 14px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.catalogs {
+  background: var(--color-heading);
+}
+
+.catalogs h2,
+.catalogList a {
+  color: var(--color-white);
+}
+
+.catalogs em,
+.catalogs .inlineLink,
+.catalogList svg,
+.catalogToggle svg {
+  color: var(--color-hero-accent);
+}
+
+.catalogs .body {
+  color: #dad7d1;
+}
+
+.catalogGroups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 40px;
+}
+
+.catalogGroup:last-child {
+  grid-column: 1 / -1;
+}
+
+.catalogGroup h3 {
+  margin: 0 0 12px;
+  color: var(--color-white);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.catalogList {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgb(255 255 255 / 28%);
+  list-style: none;
+}
+
+.catalogList a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding-block: 12px;
+  border-bottom: 1px solid rgb(255 255 255 / 22%);
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+
+.catalogList a:hover {
+  background: rgb(255 255 255 / 6%);
+  color: var(--color-hero-accent);
+}
+
+.catalogList a:focus-visible,
+.catalogToggle:focus-visible,
+.catalogs .inlineLink:focus-visible {
+  outline-color: var(--color-hero-accent);
+}
+
+.catalogList a > span:first-child {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.catalogList small {
+  color: #dad7d1;
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+}
+
+.catalogToggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 68px;
+  padding: 14px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  text-align: left;
+}
+
+.catalogToggle svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+  transform: rotate(90deg);
+  transition: transform var(--transition);
+}
+
+.catalogToggle[aria-expanded='true'] svg {
+  transform: rotate(-90deg);
+}
+
+.photoButton {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.photoButton:focus-visible {
+  outline-offset: -4px;
+}
+
+@media (max-width: 899px) {
+  .catalogLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .catalogGroups {
+    display: block;
+    border-bottom: 1px solid rgb(255 255 255 / 28%);
+  }
+
+  .catalogGroup {
+    border-top: 1px solid rgb(255 255 255 / 28%);
+  }
+
+  .catalogGroup h3 {
+    margin: 0;
+    font-size: 1.625rem;
+  }
+
+  .catalogList {
+    margin-bottom: 20px;
+    padding-left: 12px;
+  }
+
+  .catalogList a {
+    min-height: 54px;
+  }
+}
+
+/* Match the heading's measured widths before the two Cormorant faces arrive. */
+@font-face {
+  font-family: 'Outdoor Title Fallback';
+  src:
+    local('Times New Roman'), local('Liberation Serif'), local('Times'), local('Noto Serif'),
+    local('Droid Serif');
+  size-adjust: 97%;
+}
+
+@font-face {
+  font-family: 'Outdoor Title Fallback';
+  src:
+    local('Times New Roman Italic'), local('Liberation Serif Italic'), local('Times Italic'),
+    local('Noto Serif Italic'), local('Droid Serif Italic');
+  font-style: italic;
+  size-adjust: 80%;
+}
+
+.page h1 {
+  font-family: 'Cormorant Garamond', 'Outdoor Title Fallback', serif;
+}
+
+@media (max-width: 425px) {
+  .actions {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    justify-items: start;
+  }
+
+  .actions > :last-child {
+    grid-column: 1 / -1;
+  }
+}

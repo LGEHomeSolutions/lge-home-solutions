@@ -1,0 +1,233 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  grid-template-areas: 'copy image';
+  gap: clamp(40px, 6vw, 96px);
+  align-items: center;
+  min-height: 94svh;
+  max-width: var(--page-width);
+  margin-inline: auto;
+  padding: calc(var(--navigation-height) + 24px) var(--gutter) 64px;
+}
+.copy {
+  grid-area: copy;
+  transition: opacity 280ms var(--ease-out);
+}
+.eyebrow {
+  margin: 0 0 32px;
+  color: var(--color-muted);
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+.copy h1 {
+  margin: 0;
+  font-size: clamp(3.15rem, 5.25vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+.copy h1:focus {
+  outline: none;
+}
+.copy em {
+  color: var(--color-blue);
+  font-weight: inherit;
+}
+.description {
+  max-width: 365px;
+  margin: 30px 0 24px;
+  color: var(--color-muted);
+  font-size: clamp(0.9rem, 1.05vw, 1rem);
+  line-height: 1.9;
+}
+.description p {
+  margin: 0;
+}
+.description p + p {
+  margin-top: 0.75em;
+}
+.image {
+  position: relative;
+  grid-area: image;
+  width: 100%;
+  aspect-ratio: 1.08;
+  max-height: 76svh;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-greige);
+}
+.imageSkeleton {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  height: 100%;
+  border-radius: inherit;
+}
+img.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.upgrade {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+.image[data-arriving] {
+  visibility: hidden;
+}
+.image[data-arriving] + .copy {
+  visibility: hidden;
+  opacity: 0;
+  transition: none;
+}
+@media (max-width: 899px) {
+  .hero {
+    grid-template-columns: 1fr;
+    grid-template-areas: 'image' 'copy';
+    gap: 36px;
+    min-height: auto;
+    padding-top: calc(var(--navigation-height) + 18px);
+    padding-bottom: 56px;
+  }
+  .copy h1 {
+    font-size: clamp(3rem, 8.5vw, 4.5rem);
+  }
+  .eyebrow {
+    margin-bottom: 22px;
+  }
+  .description {
+    max-width: 470px;
+    margin-block: 24px 18px;
+  }
+  .image {
+    aspect-ratio: 3 / 2;
+    max-height: 46svh;
+  }
+  .image[data-photo='windows'] {
+    /* The original is square. Keep the lintel and threshold of the window in view. */
+    width: min(100%, 60svh);
+    aspect-ratio: 1.24;
+    max-height: none;
+    justify-self: center;
+  }
+  .image[data-photo='windows'] .photo {
+    object-position: center 9%;
+  }
+}
+@media (max-width: 699px) {
+  .hero {
+    gap: clamp(14px, 2.4svh, 24px);
+    padding-top: calc(var(--navigation-height) + 12px);
+    padding-bottom: var(--space-5);
+  }
+  .image {
+    max-height: 32svh;
+  }
+  .image[data-photo='windows'] {
+    max-height: 41svh;
+  }
+  .eyebrow {
+    margin-bottom: 10px;
+  }
+  .copy h1 {
+    font-size: clamp(2.5rem, 11.4vw, 3.5rem);
+  }
+  .description {
+    margin-block: 10px 14px;
+    color: var(--color-ink);
+    line-height: 1.55;
+  }
+  .description + div {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 560px) and (max-width: 899px) and (orientation: landscape) and (max-height: 520px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: 'copy image';
+    align-items: start;
+    gap: var(--space-4);
+    padding-top: calc(var(--navigation-height) + 8px);
+  }
+  .image {
+    aspect-ratio: 4 / 3;
+    max-height: calc(100svh - var(--navigation-height) - 24px);
+  }
+  .image[data-photo='windows'] {
+    width: min(100%, calc((100svh - var(--navigation-height) - 24px) * 1.24));
+    max-height: none;
+  }
+  .eyebrow {
+    margin-bottom: var(--space-1);
+  }
+  .copy h1 {
+    font-size: clamp(2rem, 4.6vw, 2.55rem);
+  }
+}
+
+@media (max-width: 699px) and (max-height: 650px),
+  (max-width: 899px) and (orientation: landscape) and (max-height: 520px) {
+  .copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .description {
+    order: 1;
+    margin: var(--space-2) 0 0;
+    line-height: 1.55;
+  }
+  .description + :is(a, div) {
+    margin-top: var(--space-2);
+  }
+}
+@media (min-width: 900px) {
+  .hero:has(> .image[data-photo='outdoor']) {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: clamp(36px, 5vw, 80px);
+  }
+  .hero:has(> .image[data-photo='outdoor']) .copy h1 {
+    text-wrap: balance;
+  }
+  .hero:has(> .image[data-photo='outdoor']) .description {
+    max-width: 46ch;
+    font-size: clamp(1rem, 1.2vw, 1.125rem);
+    line-height: 1.75;
+  }
+  .image[data-photo='windows'] {
+    /* Keep the full frame visible when the viewport limits the hero height. */
+    max-width: 88svh;
+    justify-self: center;
+  }
+  .image[data-photo='windows'] .photo {
+    object-position: center top;
+  }
+  .image[data-photo='interior'] .photo {
+    object-position: 75% center;
+  }
+  .image[data-photo='shading'] .photo {
+    object-position: 25% center;
+  }
+  .image[data-photo='outdoor'] .photo {
+    object-position: 35% center;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1199px) and (orientation: portrait) {
+  .hero:has(> .image[data-photo='outdoor']) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'image' 'copy';
+    gap: var(--space-4);
+    min-height: auto;
+    padding-bottom: var(--section-space);
+  }
+
+  .image[data-photo='outdoor'] {
+    aspect-ratio: 16 / 9;
+    max-height: 520px;
+  }
+}

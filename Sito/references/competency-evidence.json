@@ -1,0 +1,85 @@
+{
+  "reviewedOn": "2026-11-27",
+  "scope": "Sette documenti aziendali. Le copie per il sito conservano intestatari, qualifiche e date. I dati fiscali personali e le firme sono rimossi dalle copie consultabili e dalle relative miniature.",
+  "technicalQualifications": [
+    {
+      "id": "qualified-installation",
+      "sources": ["Attestati/IMG_1107.HEIC", "Attestati/IMG_1108.HEIC"],
+      "issuer": "DEKRA Testing and Certification S.r.l.",
+      "documentedQualification": "Installatore / posatore di serramenti senior",
+      "standard": "UNI 11673-2:2019",
+      "eqfLevel": 3,
+      "profileReference": "https://dekraprod-media.e-spirit.cloud/fb2198ff-7a46-490d-8c58-de62fd7caa44/media/firstspirit-17906002413500035-13-prs-schema-uni-11673.pdf",
+      "issuedOn": "2023-12-12",
+      "expiresOn": "2029-12-11",
+      "editorialNote": "I due certificati DEKRA nella sezione Progettisti e posatori qualificati documentano il profilo senior EQF 3."
+    },
+    {
+      "id": "qualified-installation-design",
+      "standard": "UNI 11673-2:2019",
+      "eqfLevel": 4,
+      "profileReference": "https://www.giordano.it/Upload/contenuti/1674463033_reg_prs-11673_rev04-reg-specifico-persone-operanti-installazione_-serramenti.pdf",
+      "editorialNote": "La sezione Progettisti e posatori qualificati descrive anche il profilo del caposquadra EQF 4, confermato dal titolare. La didascalia dei due certificati DEKRA identifica il solo livello EQF 3.",
+      "companyConfirmation": {
+        "confirmedOn": "2026-10-28",
+        "source": "Conferma esplicita del titolare in conversazione",
+        "qualification": "Caposquadra EQF 4"
+      }
+    },
+    {
+      "id": "posaclima",
+      "sources": ["Attestati/IMG_1105.HEIC", "Attestati/IMG_1106.HEIC"],
+      "issuer": "PosaClima",
+      "documentType": "Attestato di formazione professionale",
+      "documentedQualification": "Esperto posatore PosaClima e tecnico per la riqualificazione del foro finestra",
+      "standard": "UNI 11673-3",
+      "durationHours": 12,
+      "issuedOn": "2023-11-13",
+      "expiresOn": "2026-11-12",
+      "editorialNote": "Le fotografie documentano il periodo riportato sugli attestati precedenti. L’azienda ha comunicato il rinnovo il 27 novembre 2026. Le copie aggiornate e la nuova scadenza non sono disponibili."
+    },
+    {
+      "id": "thermography",
+      "sources": ["I due PDF nominativi nella cartella Attestati"],
+      "issuer": "Infrared Training Center",
+      "documentedQualification": "Category 1 Thermographer",
+      "issuedOn": "2023-03-22",
+      "validityYears": 5,
+      "editorialNote": "Entrambi i certificati ITC ricevuti attestano la categoria 1. La sezione pubblica descrive l’uso della termocamera e la didascalia identifica la categoria dei documenti. Il titolare ha inoltre confermato il II livello il 28 ottobre 2026.",
+      "companyConfirmation": {
+        "confirmedOn": "2026-10-28",
+        "source": "Conferma esplicita del titolare in conversazione",
+        "qualification": "Termografia di I e II livello"
+      }
+    }
+  ],
+  "recognitions": [
+    {
+      "id": "cosmet",
+      "source": "Attestati/IMG_1109.HEIC",
+      "documentedRecognition": "Cosmet Group - Top Partner - LGE Home Solution",
+      "eventDate": "2025-03-13",
+      "editorialNote": "I titoli Campioni della crescita e Leader della crescita stampati sulla targa riguardano il gruppo e non vengono attribuiti a LGE."
+    },
+    {
+      "id": "gibus",
+      "source": "Dichiarazione esplicita del titolare nella richiesta del 28 ottobre 2026",
+      "recognition": "Atelier ufficiale Gibus per tutta l’Area Flegrea"
+    },
+    {
+      "id": "new-solar-sikurhome",
+      "source": "Dichiarazione esplicita del titolare nella richiesta del 28 ottobre 2026",
+      "recognition": "Punto vendita di zona per New Solar e SikurHome"
+    },
+    {
+      "id": "velux",
+      "source": "Dichiarazione esplicita del titolare nella richiesta del 28 ottobre 2026",
+      "recognition": "Punto esposizione e vendita ufficiale VELUX"
+    },
+    {
+      "id": "bettio",
+      "source": "Dichiarazione esplicita del titolare nella richiesta del 28 ottobre 2026",
+      "recognition": "Punto esposizione e vendita ufficiale BETTIO"
+    }
+  ]
+}

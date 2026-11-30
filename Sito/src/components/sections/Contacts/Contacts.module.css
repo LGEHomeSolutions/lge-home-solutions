@@ -1,0 +1,299 @@
+.section {
+  --showroom-surface: color-mix(in srgb, var(--color-hero-accent) 24%, var(--color-paper));
+  --showroom-panel: color-mix(in srgb, var(--color-paper) 66%, transparent);
+  --showroom-border: color-mix(in srgb, var(--color-line) 78%, transparent);
+  padding-block: var(--section-space);
+  background:
+    radial-gradient(ellipse at 12% 15%, var(--color-paper), transparent 70%),
+    var(--showroom-surface);
+}
+.layout {
+  display: grid;
+  grid-template-areas: 'introduction' 'photo' 'appointment' 'directions';
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+.introduction {
+  grid-area: introduction;
+  min-width: 0;
+}
+.heading {
+  margin: 0;
+  color: var(--color-heading);
+  font-size: var(--font-size-section-title);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+.heading em {
+  color: var(--color-brand-blue);
+  font-weight: 400;
+}
+.description {
+  max-width: 650px;
+  margin: 16px 0 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+.appointment,
+.directions {
+  border: 1px solid var(--showroom-border);
+  border-radius: var(--radius);
+  background: var(--showroom-panel);
+  box-shadow: 0 14px 28px rgb(61 45 28 / 6%);
+}
+.appointment {
+  grid-area: appointment;
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+.whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  font-size: 0.8125rem;
+  font-weight: 550;
+  line-height: 1.5;
+  text-align: center;
+}
+.appointmentNote {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--showroom-border);
+}
+.appointmentNote > svg {
+  justify-self: center;
+  width: 26px;
+  height: 26px;
+  color: var(--color-brand-blue);
+}
+.appointmentNote p {
+  margin: 0;
+  padding-inline-start: 14px;
+  border-inline-start: 1px solid var(--showroom-border);
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.socials {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--showroom-border);
+}
+.socials p {
+  margin: 0 6px 0 0;
+  color: var(--color-heading);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.socialIcon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid var(--showroom-border);
+  border-radius: var(--radius);
+}
+a.socialIcon {
+  transition:
+    background var(--transition),
+    border-color var(--transition);
+}
+a.socialIcon:hover {
+  border-color: var(--color-brand-blue);
+  background: var(--color-sky);
+}
+.directions {
+  grid-area: directions;
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+.address {
+  min-width: 0;
+  padding: 4px 0;
+}
+.address h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+  color: var(--color-brand-blue);
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.address h3 svg {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 26px;
+}
+.address address {
+  display: grid;
+  gap: 4px;
+  color: var(--color-heading);
+  font-size: 1.25rem;
+  font-style: normal;
+  line-height: 1.45;
+}
+.address address > :last-child {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+.directionsLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: 1px solid var(--color-brand-blue);
+  border-radius: var(--radius);
+  color: var(--color-brand-blue);
+  font-size: 0.8125rem;
+  font-weight: 550;
+  line-height: 1.5;
+  transition:
+    background var(--transition),
+    color var(--transition);
+}
+.directionsLink:hover {
+  background: var(--color-brand-blue);
+  color: var(--color-white);
+}
+.directionsLink svg {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  transform: rotate(-45deg);
+}
+.mapBlock {
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-sky);
+}
+.mapCanvas {
+  position: relative;
+  flex: 1;
+  min-height: 160px;
+}
+.mapLoading {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--color-sky);
+}
+.mapRoad,
+.mapRoadAcross {
+  position: absolute;
+  top: 30%;
+  left: -10%;
+  width: 120%;
+  height: 16px;
+  transform: rotate(-22deg);
+}
+.mapRoadAcross {
+  top: 60%;
+  transform: rotate(28deg);
+}
+.mapPin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 28px;
+  height: 28px;
+  border: 6px solid var(--color-paper);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: color-mix(in srgb, var(--color-blue) 30%, var(--color-sky));
+}
+@media (min-width: 600px) {
+  .appointmentNote {
+    grid-template-columns: 26px minmax(0, 1fr);
+    padding: 0 0 0 16px;
+    border-top: 0;
+    border-inline-start: 1px solid var(--showroom-border);
+  }
+  .appointmentNote p {
+    padding: 0;
+    border: 0;
+  }
+}
+@media (min-width: 600px) and (max-width: 1199px) {
+  .layout {
+    max-width: 760px;
+    gap: 24px;
+  }
+  .appointment {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    padding: 20px;
+  }
+  .directions {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    padding: 16px;
+  }
+}
+@media (min-width: 1200px) {
+  .layout {
+    grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr);
+    grid-template-areas: 'introduction .' 'appointment photo' 'directions photo';
+    gap: 20px 32px;
+  }
+  .appointment {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+  }
+  .appointmentNote {
+    padding-inline-start: 18px;
+  }
+  .directions {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    align-items: stretch;
+    gap: 16px;
+    padding: 16px;
+  }
+  .address {
+    align-self: center;
+    padding: 4px 0 4px 4px;
+  }
+  .address h3 {
+    gap: 9px;
+    font-size: 0.625rem;
+  }
+  .address h3 svg {
+    flex-basis: 22px;
+    width: 22px;
+    height: 26px;
+  }
+  .directionsLink {
+    gap: 7px;
+    padding-inline: 12px;
+    font-size: 0.8125rem;
+  }
+  .mapCanvas {
+    min-height: 180px;
+  }
+}

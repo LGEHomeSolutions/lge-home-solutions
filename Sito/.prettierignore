@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-release
+.lge-build-*
+public
+verification
+references
+package-lock.json
