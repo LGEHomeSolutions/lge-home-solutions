@@ -280,3 +280,10 @@
     grid-column: 1 / -1;
   }
 }
+
+/* Two links and their gap need 322px inside the hero's gutters. */
+@media (width < 362px) {
+  .actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

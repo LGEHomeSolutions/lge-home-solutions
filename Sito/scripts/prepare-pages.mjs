@@ -81,7 +81,7 @@ async function generate(outDir, rendererDir) {
       },
     },
   })
-  const { base, seoPaths, renderPage, renderSeoHead, getSeoElements, getSeoFiles, gallerySize } =
+  const { base, seoPaths, renderPage, renderPageHead, getSeoElements, getSeoFiles, gallerySize } =
     await import(pathToFileURL(join(rendererDir, 'render.mjs')).href)
   const manifest = JSON.parse(await readFile(join(outDir, '.vite/manifest.json'), 'utf8'))
   const template = await readFile(join(outDir, 'index.html'), 'utf8')
@@ -92,7 +92,7 @@ async function generate(outDir, rendererDir) {
 
   for (const path of [...seoPaths, '/404.html']) {
     const { html, pathname, moduleId } = await renderPage(path)
-    const head = renderSeoHead(path) + '\n    ' + routeAssets(manifest, moduleId, template, base)
+    const head = renderPageHead(path) + '\n    ' + routeAssets(manifest, moduleId, template, base)
     const page = template
       .replace(seoSlot, () => head)
       .replace(rootSlot, () => `<div id="root" data-rendered-path="${pathname}">${html}</div>`)

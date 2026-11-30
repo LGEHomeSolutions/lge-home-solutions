@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 import { promisify } from 'node:util'
 import { afterEach, describe, expect, it } from 'vitest'
 import { desktopHeroVideoSource, responsiveHeroVideoSources } from '../src/config/hero'
-import { privacyDetails, privacySources } from '../src/config/privacy'
+import { privacyDetails, privacyPage, privacySources } from '../src/config/privacy'
 import { blogPosts } from '../src/data/blog'
 import { gallery } from '../src/data/gallery'
 import { workComparisons } from '../src/data/workComparisons'
@@ -117,6 +117,21 @@ describe('static website build', () => {
     for (const path of seoPaths) {
       const html = await readFile(join(fixture, path, 'index.html'), 'utf8')
       const metadata = getPageMetadata(path)
+      const head = html.split('</head>', 1)[0] ?? ''
+      const dmSansLinks = head.match(/<link\b[^>]*dm-sans-latin-wght-normal-[^>]*>/g) ?? []
+      if (path === privacyPage.path) {
+        expect(dmSansLinks).toHaveLength(1)
+        const [link] = dmSansLinks
+        expect(link).toContain('rel="preload"')
+        expect(link).toContain('as="font"')
+        expect(link).toContain('type="font/woff2"')
+        expect(link).toMatch(/\bcrossorigin\b/)
+        const href = link?.match(/href="([^"]+)"/)?.[1] ?? ''
+        expect(href.startsWith(base + 'assets/')).toBe(true)
+        expect((await stat(join(fixture, href.slice(base.length)))).size).toBeGreaterThan(0)
+      } else {
+        expect(dmSansLinks, path).toHaveLength(0)
+      }
       expect(html).toContain(`<title>${escapeMarkup(metadata.title)}</title>`)
       expect(html).toMatch(/<meta name="robots" content="noindex, nofollow"/)
       expect(html.match(/<h1\b/g)).toHaveLength(1)

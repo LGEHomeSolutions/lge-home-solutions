@@ -221,6 +221,16 @@
   cursor: pointer;
   animation: enter 450ms var(--ease-out) both;
 }
+.photoSpace {
+  display: none;
+}
+@media screen and (scripting: enabled) {
+  .photo[data-defer-images]:not(:target, :focus-within) .photoSpace {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
 .photo img {
   display: block;
   width: 100%;

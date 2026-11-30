@@ -2,7 +2,12 @@ import { useEffect, useState } from 'react'
 import type { RefObject } from 'react'
 
 /** Start native lazy loading when this section approaches the viewport or receives focus. */
-export function useSectionImages(ref: RefObject<HTMLElement | null>, enabled = true) {
+export function useSectionImages(
+  ref: RefObject<HTMLElement | null>,
+  enabled = true,
+  // The first home section touches the bottom edge of the full-height hero on entry.
+  rootMargin = '0px 0px -1px',
+) {
   const [ready, setReady] = useState(false)
 
   useEffect(() => {
@@ -14,8 +19,7 @@ export function useSectionImages(ref: RefObject<HTMLElement | null>, enabled = t
       ([entry]) => {
         if (entry?.isIntersecting) enableImages()
       },
-      // The first section touches the bottom edge of the full-height hero on entry.
-      { rootMargin: '0px 0px -1px' },
+      { rootMargin },
     )
     observer.observe(section)
     section.addEventListener('focusin', enableImages)
@@ -23,7 +27,7 @@ export function useSectionImages(ref: RefObject<HTMLElement | null>, enabled = t
       observer.disconnect()
       section.removeEventListener('focusin', enableImages)
     }
-  }, [ref, ready, enabled])
+  }, [ref, ready, enabled, rootMargin])
 
   return ready
 }

@@ -6,14 +6,22 @@ import { workCategories } from '../../data/works'
 import { ResponsiveImage } from '../../components/ui/ResponsiveImage'
 import { Skeleton } from '../../components/ui/Skeleton'
 import { useSectionReveal } from '../../hooks/useSectionReveal'
+import { useSectionImages } from '../../hooks/useSectionImages'
 import { getWorkCategoryPath, isWorkComparisonHash } from '../../utils/works'
 import type { WorkFilterPhotoProps, WorkFiltersProps } from '../../types/works'
 import styles from './Works.module.css'
 
 function FilterPhoto({ photo }: WorkFilterPhotoProps) {
+  const ref = useRef<HTMLSpanElement>(null)
+  const ready = useSectionImages(ref)
   const [settled, setSettled] = useState(false)
   return (
-    <span className={styles.filterPhoto} data-photo={photo}>
+    <span
+      ref={ref}
+      className={styles.filterPhoto}
+      data-photo={photo}
+      data-defer-images={!ready || undefined}
+    >
       <ResponsiveImage
         photo={photo}
         collection="hero"
