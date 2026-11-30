@@ -37,7 +37,7 @@ export const blogArticles: Readonly<Record<string, BlogArticleContent>> = {
     sources: [
       {
         label: 'Finstral · Uso, manutenzione e problemi di chiusura delle finestre',
-        url: 'https://www.finstral.com/files/content/1167113_53067_2_0/istruzioni-d-uso-e-avvertenze-per-la-sicurezza.finestre.pdf',
+        url: 'https://www.finstral.com/media/download/50314',
       },
       {
         label: 'PosaClima · Tenuta dei giunti tra telaio, cassonetto e parete',
@@ -180,7 +180,7 @@ export const blogArticles: Readonly<Record<string, BlogArticleContent>> = {
     sources: [
       {
         label: 'VELUX · Condensa in casa e ricambio d’aria',
-        url: 'https://www.velux.it/assistenza/wiki/condensa-finestra-velux-cause-soluzioni',
+        url: 'https://www.velux.it/magazine/manutenzione-delle-finestre',
       },
       {
         label: 'Nuova Termovetro · Condensa sulle superfici e tra le lastre',

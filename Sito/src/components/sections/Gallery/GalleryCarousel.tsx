@@ -1,5 +1,6 @@
 import { homeGallery as gallery } from '../../../data/homeGallery'
 import { useLoopCarousel } from '../../../hooks/useLoopCarousel'
+import { usePhotoRotation } from '../../../hooks/usePhotoRotation'
 import type { GalleryCarouselProps } from '../../../types/gallery'
 import { getLoopOffset } from '../../../utils/loopCarousel'
 import { GalleryImage } from './GalleryImage'
@@ -9,7 +10,8 @@ import styles from './GalleryCarousel.module.css'
 
 export function GalleryCarousel({ paused, onOpen }: GalleryCarouselProps) {
   const { regionRef, viewportRef, selected, onKeyDown, scrollTo, scrollPrev, scrollNext } =
-    useLoopCarousel({ paused })
+    useLoopCarousel()
+  usePhotoRotation(regionRef, !paused, 4200, scrollNext)
   return (
     <div
       ref={regionRef}

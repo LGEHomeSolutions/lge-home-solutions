@@ -85,8 +85,9 @@ export function PrivacyPolicy() {
             </p>
             <p>
               Il pulsante WhatsApp apre una chat con Emanuele Schiano Lomoriello, che gestisce
-              informazioni e preventivi direttamente nel suo account WhatsApp personale. Il sito non
-              riceve né conserva i messaggi.{' '}
+              informazioni e preventivi direttamente nel suo account WhatsApp personale. Puoi
+              modificare il testo proposto prima di inviarlo. Il sito non riceve né conserva i
+              messaggi.{' '}
               <a href={privacySources.whatsappPrivacy}>
                 Informativa di WhatsApp per gli utenti europei
               </a>

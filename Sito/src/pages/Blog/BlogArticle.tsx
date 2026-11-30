@@ -50,7 +50,7 @@ export function BlogArticle() {
     )
 
   const category = blogCategories.find((item) => item.id === post.category)
-  const related = getRelatedBlogPosts(post, blogPosts)
+  const related = getRelatedBlogPosts(post, blogPosts, blogArticles)
   const breadcrumbs = getArticleBreadcrumbs(post)
 
   return (
@@ -163,18 +163,20 @@ export function BlogArticle() {
           </div>
         </div>
       </article>
-      <section className={`container ${styles.related}`} aria-labelledby="blog-related-title">
-        <header className={styles.articlesHeading} ref={relatedRef}>
-          <h2 id="blog-related-title" data-reveal>
-            Altre idee, <em>per la tua casa.</em>
-          </h2>
-        </header>
-        <div className={styles.grid}>
-          {related.map((item) => (
-            <BlogCard key={item.slug} post={item} />
-          ))}
-        </div>
-      </section>
+      {related.length > 0 && (
+        <section className={`container ${styles.related}`} aria-labelledby="blog-related-title">
+          <header className={styles.articlesHeading} ref={relatedRef}>
+            <h2 id="blog-related-title" data-reveal>
+              Altre idee, <em>per la tua casa.</em>
+            </h2>
+          </header>
+          <div className={styles.grid}>
+            {related.map((item) => (
+              <BlogCard key={item.slug} post={item} />
+            ))}
+          </div>
+        </section>
+      )}
       <BlogContact />
     </BlogLayout>
   )

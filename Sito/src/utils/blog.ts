@@ -1,5 +1,11 @@
 import { blogPage } from '../config/blog'
-import type { BlogCategory, BlogCategoryId, BlogFilter, BlogPost } from '../types/blog'
+import type {
+  BlogArticleContent,
+  BlogCategory,
+  BlogCategoryId,
+  BlogFilter,
+  BlogPost,
+} from '../types/blog'
 
 export function getBlogPostPath(slug: string): string {
   return `${blogPage.path}/${encodeURIComponent(slug)}`
@@ -39,15 +45,29 @@ export function getBlogPostFromPath(
 export function getRelatedBlogPosts(
   post: BlogPost,
   posts: readonly BlogPost[],
+  articles: Readonly<Record<string, BlogArticleContent>>,
   limit = 3,
 ): readonly BlogPost[] {
   const topics = [post.category, ...(post.otherCategories ?? [])]
-  function relevance(item: BlogPost) {
-    if (item.category === post.category) return 2
-    return topics.some((topic) => hasBlogCategory(item, topic)) ? 1 : 0
-  }
-  return posts
-    .filter((item) => item.slug !== post.slug)
-    .sort((a, b) => relevance(b) - relevance(a))
+  const solution = articles[post.slug]?.solution.path
+  const unique = new Map(posts.map((item) => [item.slug, item]))
+  unique.delete(post.slug)
+  return [...unique.values()]
+    .map((item) => {
+      const sameSolution = Boolean(solution && articles[item.slug]?.solution.path === solution)
+      // The broad "porte" filter groups entrances and interior doors with different uses.
+      const shared = topics.filter(
+        (topic) => (topic !== 'porte' || sameSolution) && hasBlogCategory(item, topic),
+      ).length
+      return { item, shared, sameSolution, sameCategory: item.category === post.category }
+    })
+    .filter(({ shared, sameSolution }) => shared > 0 || sameSolution)
+    .sort(
+      (a, b) =>
+        Number(b.sameCategory) - Number(a.sameCategory) ||
+        b.shared - a.shared ||
+        Number(b.sameSolution) - Number(a.sameSolution),
+    )
     .slice(0, Math.max(0, limit))
+    .map(({ item }) => item)
 }

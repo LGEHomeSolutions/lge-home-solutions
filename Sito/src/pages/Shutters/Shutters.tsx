@@ -43,7 +43,7 @@ export function Shutters({ product }: ProductDetailProps) {
         >
           <div className={styles.actions}>
             <PageLink className={styles.button} to={`#${solutionsId}`}>
-              Scopri di più <Icon name="down" />
+              Confronta gli oscuranti <Icon name="down" />
             </PageLink>
           </div>
         </ProductHero>

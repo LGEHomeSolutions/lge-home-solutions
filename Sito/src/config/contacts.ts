@@ -1,7 +1,16 @@
-import type { ContactConfig } from '../types/content'
+import type { ContactConfig, Product } from '../types/content'
 import { privacyDetails } from './privacy'
 
 const phoneNumber = '+39 334 600 8313'
+
+export const whatsAppSubjects = {
+  general: 'sulle vostre soluzioni',
+  windows: 'sui vostri infissi',
+  shading: 'sulle vostre soluzioni oscuranti',
+  security: 'sulle vostre porte d’ingresso',
+  interior: 'sulle vostre porte interne',
+  outdoor: 'sulle vostre soluzioni outdoor',
+} satisfies Record<Product['id'] | 'general', string>
 
 export const contacts: ContactConfig = {
   locality: 'Monte di Procida',

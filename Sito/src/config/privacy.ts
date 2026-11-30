@@ -50,10 +50,10 @@ export const privacyPage = {
   title: 'Privacy Policy — LGE Home Solutions',
   description:
     'Informativa sul trattamento dei dati durante la navigazione nel sito LGE Home Solutions, sui servizi esterni e sui diritti degli interessati.',
-  updatedAt: '2026-11-28',
-  updatedLabel: '28 novembre 2026',
-  // Only the controller's explicit sign-off authorizes a commercial release.
-  approved: false,
+  updatedAt: '2026-11-30',
+  updatedLabel: '30 novembre 2026',
+  // LGE confirmed the controller’s approval of the notice.
+  approved: true,
 } as const
 
 export const privacySources = {

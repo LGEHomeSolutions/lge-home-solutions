@@ -86,6 +86,16 @@ export function Reviews() {
                 </span>
               </div>
             </a>
+            {!elfsightReviewsWidgetId && data?.source === 'google-manual' && data.checkedAt && (
+              <p className={styles.checkedAt}>
+                Dati aggiornati al{' '}
+                <time dateTime={data.checkedAt}>
+                  {new Intl.DateTimeFormat('it-IT', { dateStyle: 'long', timeZone: 'UTC' }).format(
+                    new Date(data.checkedAt),
+                  )}
+                </time>
+              </p>
+            )}
           </div>
         </div>
         <div data-reveal>

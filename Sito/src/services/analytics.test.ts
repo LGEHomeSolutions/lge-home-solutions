@@ -4,7 +4,7 @@ import { contacts } from '../config/contacts'
 import { ipeaCatalogs } from '../data/interiorDoors'
 import { shutterCatalogs } from '../data/shutters'
 import { getAnalyticsInteraction, getAnalyticsPage } from '../utils/analytics'
-import { getContactLinks } from '../utils/contactLinks'
+import { getContactLinks, getWhatsAppContactHref } from '../utils/contactLinks'
 import { createAnalyticsSession } from './analytics'
 
 const base = new URL('https://showroom.example/')
@@ -68,6 +68,10 @@ describe('optional audience measurement', () => {
   it('classifies only catalog actions and verified commercial contacts, excluding privacy contacts', () => {
     const commercial = getContactLinks(contacts)
     expect(getAnalyticsInteraction(commercial.whatsapp ?? '', false, false)).toBe('click_whatsapp')
+    expect(
+      getAnalyticsInteraction(getWhatsAppContactHref('/atelier-gibus') ?? '', false, false),
+    ).toBe('click_whatsapp')
+    expect(getAnalyticsInteraction('https://wa.me/00000?text=example', false, false)).toBeNull()
     expect(getAnalyticsInteraction(commercial.phone ?? '', false, false)).toBe('click_phone')
     expect(getAnalyticsInteraction(commercial.phone ?? '', false, true)).toBeNull()
     expect(getAnalyticsInteraction('tel:+0000000000', false, false)).toBeNull()

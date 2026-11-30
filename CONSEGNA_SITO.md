@@ -8,7 +8,7 @@ Questa guida è per il titolare, il manutentore del sito e il professionista che
 | --- | --- |
 | Responsabile hosting | Per il dominio confermato `https://lgesolutions.it/`, documentare i servizi attivi in Site Tools, i relativi accessi, le informazioni sulla conservazione e il contratto applicabile. Per il passaggio occorrono la cartella web corretta e gli eventuali vecchi URL da reindirizzare. La posta aziendale è già configurata. |
 | Gestore precedente o proprietario Search Console | Accesso alla proprietà esistente, metodi di verifica da conservare, URL del vecchio CMS, vecchie sitemap, PDF importanti, pagine di ingresso e link in entrata. Esportare prima del cambio anche pagine, query, clic e impressioni per il successivo confronto. |
-| Titolare LGE | La P. IVA comunicata è 09422971219. Riscontrare sulla visura gli estremi d’iscrizione al Registro delle imprese o al REA da pubblicare. Confermare la revisione dell’informativa del 28 novembre. Conservare evidenza dei consensi e dei diritti d’uso commerciale dei materiali di terzi per i quali è registrata soltanto la fonte. [Dati identificativi del prestatore, art. 7](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=7&atto.codiceRedazionale=003G0090&atto.dataPubblicazioneGazzetta=2003-04-14) |
+| Titolare LGE | La P. IVA comunicata è 09422971219. Riscontrare sulla visura gli estremi d’iscrizione al Registro delle imprese o al REA da pubblicare. Conservare evidenza dei consensi e dei diritti d’uso commerciale dei materiali di terzi per i quali è registrata soltanto la fonte. [Dati identificativi del prestatore, art. 7](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.articolo.numero=7&atto.codiceRedazionale=003G0090&atto.dataPubblicazioneGazzetta=2003-04-14) |
 | Titolare LGE, solo per GA4 | Autorizzazione all’uso di GA4, proprietà e stream web controllati dall’azienda, identificativo dello stream, responsabile della gestione consensi, impostazioni concordate di conservazione e accesso. |
 
 Il titolare conferma che LGE opera in tutti i Campi Flegrei, compresi Bacoli e Monte di Procida. Lo showroom riceve su appuntamento in via Roma 29, 80070 Monte di Procida (NA). Per scelta dell’azienda gli orari non sono pubblicati e le fotografie dei lavori restano prive di attribuzioni geografiche. Il rinnovo PosaClima è comunicato da LGE. Le fotografie disponibili documentano la scadenza precedente del 12 novembre 2026.
@@ -17,7 +17,7 @@ Il titolare conferma che LGE opera in tutti i Campi Flegrei, compresi Bacoli e M
 
 Il pulsante apre l’account WhatsApp personale di Emanuele Schiano Lomoriello. Le richieste di informazioni e di preventivo si gestiscono nell’applicazione. LGE applica ai messaggi e ai recapiti il criterio del punto 6 dell’informativa, anche quando il contatto arriva per telefono o per email.
 
-Per fotografie, attestati e recensioni LGE ha confermato le autorizzazioni. Il titolare conserva l’evidenza del consenso libero, specifico, informato e inequivocabile e dà seguito a rettifiche e revoche anche sulle copie e miniature del sito. Questo adempimento resta interno. Per i materiali di terzi contrassegnati come riferimenti ufficiali resta distinta la verifica della licenza commerciale, inclusi gli estratti usati nella hero.
+Per fotografie, attestati e recensioni LGE ha confermato le autorizzazioni. Il titolare conserva l’evidenza del consenso libero, specifico, informato e inequivocabile e dà seguito a rettifiche e revoche anche sulle copie e miniature del sito. Questo adempimento resta interno. LGE ha confermato il consenso di VEKA, VELUX, newSolar e Gibus all’utilizzo degli estratti inclusi nella hero Rev25 sul sito aziendale. La conferma è registrata nel [manifest del montaggio](./Sito/references/hero-video-integration.json). Gli altri materiali di terzi conservano lo stato indicato nei rispettivi registri.
 
 Fornire l’informativa quando si raccolgono i dati direttamente. Per quelli ottenuti da altre fonti, come una recensione pubblica, comunicarla personalmente entro un termine ragionevole e al più tardi entro un mese dalla raccolta, anticipandola al primo contatto con la persona o alla prima comunicazione ad altri, pubblicazione compresa, se precedente. Si tiene conto delle informazioni di cui la persona dispone già. Per una nuova finalità, informare prima di iniziare il nuovo trattamento. [GDPR, artt. 7, 12–14 e 21](https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita)
 
@@ -51,7 +51,7 @@ L’aggiornamento di GitHub Pages e del ramo `main` del 27 novembre 2026 è auto
 
 ## 2. Preparare le build
 
-Eseguire i comandi dalla cartella `Sito/`, con il lockfile del progetto e Node 22.12 o successivo. Il workflow di anteprima usa Node 24. Il server che serve i file HTML non richiede Node.
+Eseguire i comandi dalla cartella `Sito/`, con il lockfile del progetto e Node.js 24.x, la versione usata dal workflow di anteprima. Sono supportati anche Node.js 22.x dalla 22.13.0 e Node.js dalla 26.0.0. Il server che serve i file HTML non richiede Node.
 
 ```sh
 npm ci
@@ -80,7 +80,7 @@ Per la **consegna aziendale**, configurare le variabili nell’ambiente della bu
 | `VITE_GA4_MEASUREMENT_ID` | Vuota per impostazione predefinita. Per GA4 usare l’identificativo reale dello stream web che inizia con `G-`. |
 | `VITE_GOOGLE_MAPS_API_KEY`, `VITE_ELFSIGHT_REVIEWS_WIDGET_ID` | Riguardano le integrazioni facoltative delle recensioni. Lasciarle vuote per mantenere la raccolta locale. Elfsight è riservato allo sviluppo. |
 
-Registrare in `src/config/privacy.ts` l’approvazione esplicita del titolare sul testo del 28 novembre solo dopo averla ricevuta. Il controllo di rilascio verifica separatamente l’approvazione e la presenza di tutti i campi pubblici richiesti.
+LGE ha confermato la revisione dell’informativa. L’approvazione è registrata in `src/config/privacy.ts`. Il controllo di rilascio verifica separatamente l’approvazione e la presenza di tutti i campi pubblici richiesti.
 
 ```sh
 node --experimental-strip-types scripts/check-privacy.mjs

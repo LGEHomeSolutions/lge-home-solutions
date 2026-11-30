@@ -50,6 +50,11 @@
   color: #5e5e5e;
   font-size: 0.75rem;
 }
+.checkedAt {
+  margin: 7px 0 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
 .readReviews [translate='no'],
 .ratingLabel {
   white-space: nowrap;

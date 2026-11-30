@@ -142,7 +142,7 @@ export const blogPosts: readonly BlogPost[] = [
       'Prima del materiale e del colore, ci sono la luce, gli spazi e le tue abitudini. Le domande da cui partire per scegliere con più consapevolezza.',
     image: {
       path: 'img/infissi/luce-metal-slim',
-      widths: [640, 1280],
+      widths: [640, 800, 1280],
       width: 1280,
       height: 720,
       alt: 'Vetrata scorrevole dai profili sottili in un soggiorno affacciato sul mare',

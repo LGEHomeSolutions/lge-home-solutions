@@ -64,7 +64,7 @@ export function ProductHero({
           sizes={
             product.id === 'outdoor'
               ? '(min-width: 1660px) 810px, (min-width: 1200px) 48vw, (min-width: 900px) and (orientation: landscape) 48vw, (min-width: 560px) and (orientation: landscape) and (max-height: 520px) 44vw, 91vw'
-              : '(min-width: 900px) 55vw, 100vw'
+              : '(min-width: 900px) 55vw, calc(100vw - 2 * max(20px, 4.45vw))'
           }
           className={preview ? `${styles.photo} ${styles.upgrade}` : styles.photo}
           critical

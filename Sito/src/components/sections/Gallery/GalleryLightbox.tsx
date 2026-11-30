@@ -1,10 +1,8 @@
-import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import type {
-  GalleryLightboxControl,
-  GalleryLightboxNavigation,
-  GalleryLightboxProps,
-} from '../../../types/gallery'
+import type { Swiper as SwiperInstance } from 'swiper'
+import type { GalleryLightboxProps } from '../../../types/gallery'
+import { Icon } from '../../ui/Icon'
 import { useMotion } from '../../../hooks/useMotion'
 import { useMediaQuery } from '../../../hooks/useMediaQuery'
 import { GalleryLightboxSlide } from './GalleryLightboxSlide'
@@ -13,15 +11,10 @@ import styles from './GalleryLightbox.module.css'
 
 const GalleryLightboxCarousel = lazy(() => import('./GalleryLightboxCarousel'))
 
-function focusedControl(): GalleryLightboxControl | null {
-  const control = document.activeElement?.getAttribute('data-lightbox-control')
-  return control === 'close' || control === 'previous' || control === 'next' ? control : null
-}
-
 export function GalleryLightbox({ photo, trigger, onClose, photos }: GalleryLightboxProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)
-  const navigationRef = useRef<GalleryLightboxNavigation>(null)
-  const focusRequested = useRef<GalleryLightboxControl | null>('close')
+  const closeRef = useRef<HTMLButtonElement>(null)
+  const swiperRef = useRef<SwiperInstance | null>(null)
   const backdropPointerDown = useRef(false)
   const pointerOrigin = useRef<readonly [number, number] | null>(null)
   const collection = photos?.length ? photos : [photo]
@@ -31,39 +24,22 @@ export function GalleryLightbox({ photo, trigger, onClose, photos }: GalleryLigh
   )
   const [index, setIndex] = useState(initialIndex)
   const [dialogOpen, setDialogOpen] = useState(false)
-  const [carouselRevision, setCarouselRevision] = useState(0)
   const { reducedMotion } = useMotion()
   const compact = useMediaQuery('(max-width: 699px), (max-width: 1000px) and (max-height: 500px)')
   const current = collection[index] ?? photo
   const count = collection.length
-  const selectPhoto = (nextIndex: number) => {
-    focusRequested.current = focusedControl() ?? focusRequested.current
-    setIndex(nextIndex)
-  }
 
-  useLayoutEffect(() => {
-    const control = focusRequested.current
-    if (!control) return
-    focusRequested.current = null
-    dialogRef.current
-      ?.querySelector<HTMLButtonElement>(
-        `[data-active="true"] [data-lightbox-control="${control}"]`,
-      )
-      ?.focus({ preventScroll: true })
-  }, [index, carouselRevision])
-
-  useEffect(() => {
-    if (count < 2) return
-    const handleKey = (event: KeyboardEvent) => {
-      if (event.altKey || event.ctrlKey || event.metaKey) return
-      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
-      event.preventDefault()
-      if (event.key === 'ArrowLeft') navigationRef.current?.previous()
-      else navigationRef.current?.next()
+  function changePhoto(step: -1 | 1) {
+    const swiper = swiperRef.current
+    if (!swiper || swiper.destroyed) {
+      // The fixed controls also work while the carousel module is loading.
+      setIndex((previous) => (previous + step + count) % count)
+    } else if (step === 1) {
+      swiper.slideNext()
+    } else {
+      swiper.slidePrev()
     }
-    window.addEventListener('keydown', handleKey)
-    return () => window.removeEventListener('keydown', handleKey)
-  }, [count])
+  }
 
   useLayoutEffect(() => {
     const dialog = dialogRef.current
@@ -73,6 +49,7 @@ export function GalleryLightbox({ photo, trigger, onClose, photos }: GalleryLigh
     document.documentElement.style.overflow = 'hidden'
     document.body.style.overflow = 'hidden'
     dialog.showModal()
+    closeRef.current?.focus({ preventScroll: true })
     setDialogOpen(true)
     return () => {
       dialog.close()
@@ -95,25 +72,37 @@ export function GalleryLightbox({ photo, trigger, onClose, photos }: GalleryLigh
     }
   }, [trigger])
 
+  const singleSlide = (
+    <div className={styles.fallback}>
+      <GalleryLightboxSlide photo={current} active compact={compact} />
+    </div>
+  )
+
   return createPortal(
     <dialog
       ref={dialogRef}
       className={`${dialogStyles.dialog} ${styles.gallery}`}
       aria-label={`Fotografia ingrandita: ${current.category}`}
-      data-navigable={count > 1}
       onCancel={(event) => {
         event.preventDefault()
         onClose()
       }}
       onKeyDown={(event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey) return
+        if (count > 1 && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
+          event.preventDefault()
+          changePhoto(event.key === 'ArrowLeft' ? -1 : 1)
+          return
+        }
         if (event.key !== 'Tab') return
-        const controls = event.currentTarget.querySelectorAll<HTMLButtonElement>(
-          '[data-active="true"] button:not(:disabled)',
+        const controls = Array.from(
+          event.currentTarget.querySelectorAll<HTMLButtonElement>('[data-lightbox-control]'),
         )
-        const first = controls[0]
-        const last = controls[controls.length - 1]
-        const destination = event.shiftKey ? last : first
-        if (document.activeElement === (event.shiftKey ? first : last) && destination) {
+        const focused = controls.findIndex((control) => control === document.activeElement)
+        const destination = event.shiftKey
+          ? (controls[focused - 1] ?? controls.at(-1))
+          : (controls[focused + 1] ?? controls[0])
+        if (destination) {
           event.preventDefault()
           destination.focus({ preventScroll: true })
         }
@@ -141,38 +130,64 @@ export function GalleryLightbox({ photo, trigger, onClose, photos }: GalleryLigh
         backdropPointerDown.current = false
       }}
     >
-      <Suspense
-        fallback={
-          <div className={styles.fallback} data-active="true" aria-busy="true">
-            <GalleryLightboxSlide
-              photo={photo}
-              active
-              navigable={count > 1 && !compact}
+      <div className={styles.stage}>
+        {dialogOpen && count > 1 ? (
+          <Suspense fallback={singleSlide}>
+            <GalleryLightboxCarousel
+              photos={collection}
+              selectedIndex={index}
+              reducedMotion={reducedMotion}
               compact={compact}
-              navigationReady={false}
-              onClose={onClose}
-              onPrevious={() => navigationRef.current?.previous()}
-              onNext={() => navigationRef.current?.next()}
+              onSelect={setIndex}
+              onReady={(swiper) => {
+                swiperRef.current = swiper
+              }}
             />
-          </div>
-        }
-      >
-        {dialogOpen && (
-          <GalleryLightboxCarousel
-            ref={navigationRef}
-            photos={collection}
-            selectedIndex={index}
-            reducedMotion={reducedMotion}
-            compact={compact}
-            onSelect={selectPhoto}
-            onReady={() => {
-              focusRequested.current = focusedControl() ?? 'close'
-              setCarouselRevision((revision) => revision + 1)
-            }}
-            onClose={onClose}
-          />
+          </Suspense>
+        ) : (
+          singleSlide
         )}
-      </Suspense>
+        <div className={styles.frame}>
+          <button
+            ref={closeRef}
+            className={`${dialogStyles.close} ${styles.close}`}
+            type="button"
+            data-lightbox-control="close"
+            data-lightbox-content
+            aria-label="Chiudi fotografia"
+            onClick={onClose}
+          >
+            <Icon name="close" />
+          </button>
+          <div className={styles.controls} data-lightbox-content>
+            {count > 1 && (
+              <button
+                type="button"
+                className={`${styles.navigation} ${styles.previous}`}
+                data-lightbox-control="previous"
+                aria-label="Fotografia precedente"
+                onClick={() => changePhoto(-1)}
+              >
+                <Icon name="chevron-left" />
+              </button>
+            )}
+            <span className={styles.position} aria-hidden="true">
+              {index + 1} / {count}
+            </span>
+            {count > 1 && (
+              <button
+                type="button"
+                className={`${styles.navigation} ${styles.next}`}
+                data-lightbox-control="next"
+                aria-label="Fotografia successiva"
+                onClick={() => changePhoto(1)}
+              >
+                <Icon name="chevron-right" />
+              </button>
+            )}
+          </div>
+        </div>
+      </div>
       <p className="sr-only" role="status" aria-live="polite" aria-atomic="true">
         {index + 1} / {count}
       </p>

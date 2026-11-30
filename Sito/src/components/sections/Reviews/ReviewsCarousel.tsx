@@ -20,8 +20,6 @@ export function ReviewsCarousel({ reviews }: ReviewsCarouselProps) {
     scrollPrev,
     scrollNext,
   } = useLoopCarousel({
-    continuousSpeed: 0.27,
-    paused: expandedId !== null || reviews.length < 2,
     onSelect: closeExpandedReview,
   })
   const scrollable = snapCount > 1
@@ -36,8 +34,7 @@ export function ReviewsCarousel({ reviews }: ReviewsCarouselProps) {
     >
       {scrollable && (
         <p id="reviews-instructions" className="sr-only">
-          Usa i tasti freccia per scorrere le recensioni. Lo scorrimento automatico si ferma durante
-          la lettura e le interazioni.
+          Usa i tasti freccia per scorrere le recensioni.
         </p>
       )}
       <div className={styles.viewport} ref={viewportRef} id="reviews-carousel-viewport">

@@ -24,7 +24,7 @@ export function getAnalyticsInteraction(
 ): AnalyticsInteraction | null {
   if (inPrivacyNotice) return null
   if (catalog && href.startsWith('https://')) return 'open_catalog'
-  if (href === contactLinks.whatsapp) return 'click_whatsapp'
+  if (href.split('?', 1)[0] === contactLinks.whatsapp) return 'click_whatsapp'
   if (href === contactLinks.phone) return 'click_phone'
   if (href === contacts.mapUrl) return 'click_directions'
   return null

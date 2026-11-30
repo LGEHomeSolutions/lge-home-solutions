@@ -13,7 +13,7 @@ Unica applicazione del sito LGE Home Solutions, nella cartella `Sito/`. L’8 no
 
 ## Avvio e verifiche
 
-Richiede Node.js 22.12 o successivo. Nella cartella `Sito/`:
+Per lo sviluppo si usa Node.js 24.x, come in CI. Sono supportati anche Node.js 22.x dalla 22.13.0 e Node.js dalla 26.0.0. Nella cartella `Sito/`:
 
 ```sh
 npm ci

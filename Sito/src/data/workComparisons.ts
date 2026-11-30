@@ -1,6 +1,7 @@
 import type { WorkComparison } from '../types/workComparison'
 import windowBefore from '../assets/work-comparisons/infissi-prima.webp'
 import windowAfter from '../assets/work-comparisons/infissi-dopo.webp'
+import windowThumbnail from '../assets/work-comparisons/infissi-anteprima.webp'
 import shuttersBefore from '../assets/work-comparisons/oscuranti-prima.webp'
 import shuttersAfter from '../assets/work-comparisons/oscuranti-dopo.webp'
 import entranceBefore from '../assets/work-comparisons/porte-e-sicurezza-prima.webp'
@@ -11,6 +12,7 @@ import terraceBefore from '../assets/work-comparisons/atelier-gibus-prima.webp'
 import terraceAfter from '../assets/work-comparisons/atelier-gibus-dopo.webp'
 
 // Illustrative pairs generated for the draft. The installation gallery uses its own photographs.
+export const workComparisonCover = windowThumbnail
 export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'finestra-sul-verde',
@@ -21,7 +23,8 @@ export const workComparisons: readonly WorkComparison[] = [
     beforeSrc: windowBefore,
     afterSrc: windowAfter,
     beforeAlt: 'Finestra in legno scuro con piccoli riquadri sopra il piano della cucina.',
-    afterAlt: 'Nello stesso vano, una finestra chiara a due vetri ampi affaccia sullo stesso albero.',
+    afterAlt:
+      'Nello stesso vano, una finestra chiara a due vetri ampi affaccia sullo stesso albero.',
   },
   {
     id: 'persiane-sul-cortile',
@@ -31,7 +34,8 @@ export const workComparisons: readonly WorkComparison[] = [
       'La vecchia tapparella beige lasciava scoperta una striscia di vetro in basso. Qui immaginiamo due persiane verde salvia a tutta altezza. Le lamelle disegnano ombre sottili accanto all’ulivo in vaso.',
     beforeSrc: shuttersBefore,
     afterSrc: shuttersAfter,
-    beforeAlt: 'Tapparella beige abbassata quasi fino alla soglia di una portafinestra sul cortile.',
+    beforeAlt:
+      'Tapparella beige abbassata quasi fino alla soglia di una portafinestra sul cortile.',
     afterAlt: 'Due persiane verdi a lamelle chiudono la stessa portafinestra accanto all’ulivo.',
   },
   {
@@ -42,7 +46,8 @@ export const workComparisons: readonly WorkComparison[] = [
       'Il punto di partenza è il portale in pietra, con i suoi gradini consumati. Al posto della porta in legno a riquadri, la proposta inserisce una blindata con pannello liscio antracite e un lungo maniglione verticale.',
     beforeSrc: entranceBefore,
     afterSrc: entranceAfter,
-    beforeAlt: 'Porta in legno a riquadri con maniglia in ottone, incorniciata da un portale in pietra.',
+    beforeAlt:
+      'Porta in legno a riquadri con maniglia in ottone, incorniciata da un portale in pietra.',
     afterAlt: 'Porta antracite con maniglione verticale in metallo nello stesso portale.',
   },
   {
@@ -65,6 +70,7 @@ export const workComparisons: readonly WorkComparison[] = [
     beforeSrc: terraceBefore,
     afterSrc: terraceAfter,
     beforeAlt: 'Tavolo e sedie di legno al sole su una terrazza in cotto affacciata sulle colline.',
-    afterAlt: 'Lo stesso tavolo sotto una pergola chiara, con le ombre delle lamelle sul pavimento.',
+    afterAlt:
+      'Lo stesso tavolo sotto una pergola chiara, con le ombre delle lamelle sul pavimento.',
   },
 ]

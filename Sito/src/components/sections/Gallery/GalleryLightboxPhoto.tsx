@@ -29,6 +29,7 @@ export const GalleryLightboxPhoto = memo(function GalleryLightboxPhoto({
       role="img"
       aria-label={photo.alt}
       aria-busy={loading}
+      data-lightbox-content
       data-photo-id={photo.id}
       data-preview-ready={preview === 'ready'}
       data-detail-ready={detail === 'ready'}

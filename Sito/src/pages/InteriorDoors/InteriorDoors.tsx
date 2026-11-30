@@ -40,7 +40,7 @@ export function InteriorDoors({ product }: ProductDetailProps) {
           description="Dal soggiorno alla zona notte, ogni stanza ha esigenze diverse. Ti aiutiamo a scegliere finitura e apertura in base alla luce, alla privacy e allo spazio che hai a disposizione."
         >
           <PageLink className={styles.button} to={`#${catalogsId}`}>
-            Scopri di più <Icon name="down" />
+            Esplora i cataloghi I-PEA <Icon name="down" />
           </PageLink>
         </ProductHero>
 

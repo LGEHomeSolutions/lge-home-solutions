@@ -12,7 +12,7 @@ import './preview.css'
 
 function CoverflowPreview() {
   useInputModality()
-  const { userReducedMotion, toggleMotion } = useMotion()
+  const { reducedMotion } = useMotion()
   const [count, setCount] = useState(homeGallery.length)
   const [last, setLast] = useState(false)
   const [lightbox, setLightbox] = useState<GalleryLightboxState | null>(null)
@@ -35,10 +35,7 @@ function CoverflowPreview() {
         <input type="checkbox" checked={last} onChange={(event) => setLast(event.target.checked)} />
         Apri l’ultima fotografia
       </label>
-      <label>
-        <input type="checkbox" checked={userReducedMotion} onChange={toggleMotion} />
-        Movimento ridotto
-      </label>
+      <p>Movimento ridotto del dispositivo {reducedMotion ? 'attivo' : 'disattivo'}.</p>
       <button
         type="button"
         disabled={!photo}

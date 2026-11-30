@@ -5,7 +5,7 @@ import { Header } from '../../components/layout/Header'
 import { Footer } from '../../components/layout/Footer'
 import { GalleryLightbox } from '../../components/sections/Gallery/GalleryLightbox'
 import { allWorkPhotos, workCategories, workCollections } from '../../data/works'
-import { workComparisons } from '../../data/workComparisons'
+import { workComparisonCover, workComparisons } from '../../data/workComparisons'
 import { isWorkComparisonHash, parseWorkFilter } from '../../utils/works'
 import type { GalleryLightboxProps } from '../../types/gallery'
 import { WorkComparisons } from './WorkComparisons'
@@ -70,7 +70,7 @@ export function Works() {
         <WorksHero />
         <WorkFilters
           selected={selected}
-          comparisonCover={showComparisons ? workComparisons[0]?.afterSrc : undefined}
+          comparisonCover={showComparisons ? workComparisonCover : undefined}
         />
         <div
           className={`container ${styles.collections}`}

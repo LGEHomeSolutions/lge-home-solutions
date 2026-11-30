@@ -4,7 +4,7 @@
   "includedCount": 101,
   "excluded": [],
   "sourceBytes": 24664388,
-  "optimizedBytes": 26174822,
+  "optimizedBytes": 26353944,
   "processing": "EXIF orientation applied; RGB WebP quality 84; 480px and up to 960px previews; original dimensions for lightbox; EXIF/GPS/other metadata omitted. No cropping or generative changes. All 101 photographs visually reviewed; no byte or decoded-pixel duplicates. Selected varied finished installations lead the gallery; remaining source files retain name order.",
   "photos": [
     {
@@ -848,6 +848,13 @@
           "width": 480,
           "file": "lge-35144cb1-480.webp",
           "bytes": 28864
+        },
+        {
+          "width": 800,
+          "height": 600,
+          "file": "lge-35144cb1-800.webp",
+          "bytes": 71906,
+          "use": "Works hero, mobile candidate generated from the original JPG at WebP quality 84."
         },
         {
           "width": 960,

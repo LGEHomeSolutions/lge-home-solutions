@@ -427,6 +427,20 @@ a.readLink:is(:hover, :focus-visible) svg {
 .related {
   border-top: 1px solid var(--color-line);
 }
+@media (min-width: 1100px) {
+  .related .grid {
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    grid-auto-columns: calc((100% - 64px) / 3);
+    justify-content: center;
+  }
+}
+@media (min-width: 600px) and (max-width: 1099px) {
+  .related .grid:has(> :only-child) {
+    grid-template-columns: calc((100% - 32px) / 2);
+    justify-content: center;
+  }
+}
 .notFound {
   min-height: 60svh;
   padding-block: 70px;

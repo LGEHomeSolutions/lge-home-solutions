@@ -6,7 +6,7 @@ import { SettledImage } from '../../components/ui/SettledImage'
 import styles from './WorksHero.module.css'
 
 const gulfAwningPhoto = featuredWorkPhotos.gulfAwning
-const photoSources = [...gulfAwningPhoto.previewWidths, 1120, gulfAwningPhoto.fullWidth]
+const photoSources = [480, 800, 960, 1120, gulfAwningPhoto.fullWidth]
   .map((width) => `${galleryImageUrl(gulfAwningPhoto, width)} ${width}w`)
   .join(', ')
 

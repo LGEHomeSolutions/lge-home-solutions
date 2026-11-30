@@ -12,7 +12,7 @@ Il codice, gli asset e le dipendenze sono in [`Sito/`](./Sito/README.md). Identi
 
 ## Sviluppo locale
 
-Richiede Node.js 22.12 o successivo.
+Per lo sviluppo si usa Node.js 24.x, come in CI. Sono supportati anche Node.js 22.x dalla 22.13.0 e Node.js dalla 26.0.0.
 
 ```sh
 cd Sito

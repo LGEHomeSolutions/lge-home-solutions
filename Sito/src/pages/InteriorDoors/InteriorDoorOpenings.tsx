@@ -20,10 +20,11 @@ export function InteriorDoorOpenings() {
         <header className={styles.openingsHeader} data-reveal>
           <p className="eyebrow">APERTURE E INGOMBRI</p>
           <h2 id="interior-openings-title">
-            Come si apre <em>il tuo spazio?</em>
+            Aperture e continuità <em>con la parete.</em>
           </h2>
           <p className={styles.body}>
-            Confronta le tre aperture e guarda come si inseriscono negli ambienti.
+            Confronta il movimento di una porta a battente e di una scorrevole. Con la soluzione
+            raso parete puoi vedere come l’anta si allinea al muro.
           </p>
         </header>
 
@@ -31,7 +32,7 @@ export function InteriorDoorOpenings() {
           <div
             className={`${styles.openingControls} ${options.controls}`}
             role="group"
-            aria-label="Tipi di apertura"
+            aria-label="Aperture e soluzioni raso parete"
           >
             {interiorDoorOpenings.map((option) => (
               <button

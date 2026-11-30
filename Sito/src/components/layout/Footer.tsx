@@ -1,3 +1,4 @@
+import { useLocation } from 'react-router-dom'
 import { PageLink } from '../ui/PageLink'
 import { useHydrated } from '../../hooks/useHydrated'
 import { contacts, instagramLabel, showroomPostalLocality } from '../../config/contacts'
@@ -7,19 +8,20 @@ import { competenciesPage } from '../../config/competencies'
 import { worksPage } from '../../config/works'
 import { blogPage } from '../../config/blog'
 import { products } from '../../data/products'
-import { getContactLinks } from '../../utils/contactLinks'
+import { getContactLinks, getWhatsAppContactHref } from '../../utils/contactLinks'
 import { assetUrl } from '../../utils/assetUrl'
 import { Icon } from '../ui/Icon'
 import styles from './Footer.module.css'
 
 export function Footer() {
+  const { pathname } = useLocation()
   const year = useHydrated() ? new Date().getFullYear() : __BUILD_YEAR__
   const links = getContactLinks(contacts)
   const socialLinks = [
     {
       icon: 'whatsapp',
       label: `WhatsApp al numero ${contacts.whatsapp}`,
-      href: links.whatsapp,
+      href: getWhatsAppContactHref(pathname),
     },
     {
       icon: 'instagram',

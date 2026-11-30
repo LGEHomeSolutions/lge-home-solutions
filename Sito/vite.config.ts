@@ -13,7 +13,8 @@ const excludeWorkDrafts: Plugin = {
   apply: (_, { mode }) =>
     loadEnv(mode, import.meta.dirname, 'VITE_').VITE_PUBLIC_PREVIEW === 'false',
   load(id) {
-    if (id === workComparisonDrafts) return 'export const workComparisons = []'
+    if (id === workComparisonDrafts)
+      return 'export const workComparisons = []; export const workComparisonCover = undefined'
   },
 }
 

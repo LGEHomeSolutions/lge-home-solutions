@@ -64,7 +64,7 @@ export const googleReviewSnapshot: ReviewDataset = {
       avatarTone: 'teal',
       rating: 5,
       text: 'Personale altamente specializzato dando suggerimenti per la giusta soluzione',
-      publishedLabel: '5 anni fa',
+      publishedLabel: null,
     },
     {
       id: 'ChdDSUhNMG9nS0VJQ0FnSUNxcnBYaGpRRRAB',
@@ -73,7 +73,7 @@ export const googleReviewSnapshot: ReviewDataset = {
       avatarTone: 'blue',
       rating: 5,
       text: '🔝',
-      publishedLabel: 'Ultima modifica: 5 anni fa',
+      publishedLabel: null,
     },
     {
       id: 'ChdDSUhNMG9nS0VJQ0FnSUR5NnFHUThRRRAB',
@@ -82,7 +82,7 @@ export const googleReviewSnapshot: ReviewDataset = {
       avatarTone: 'plum',
       rating: 5,
       text: null,
-      publishedLabel: '5 anni fa',
+      publishedLabel: null,
     },
     {
       id: 'ChdDSUhNMG9nS0VJQ0FnSUN5aDVQWHRRRRAB',
@@ -91,7 +91,7 @@ export const googleReviewSnapshot: ReviewDataset = {
       avatarTone: 'olive',
       rating: 5,
       text: null,
-      publishedLabel: '5 anni fa',
+      publishedLabel: null,
     },
     {
       id: 'ChdDSUhNMG9nS0VJQ0FnSUNVb1lURzJnRRAB',
@@ -100,7 +100,7 @@ export const googleReviewSnapshot: ReviewDataset = {
       avatarTone: 'ochre',
       rating: 5,
       text: null,
-      publishedLabel: '7 anni fa',
+      publishedLabel: null,
     },
   ],
 }

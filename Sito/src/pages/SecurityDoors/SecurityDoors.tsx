@@ -42,12 +42,12 @@ export function SecurityDoors({ product }: ProductDetailProps) {
           }
           description={[
             'La porta d’ingresso è il biglietto da visita della tua casa: il primo elemento che ne racconta lo stile, esprime la tua personalità e accoglie chi arriva.',
-            'Scopri soluzioni che uniscono design, sicurezza e carattere, con materiali e finiture.',
+            'Accanto a materiali e finiture, scegli la protezione e l’isolamento termico più adatti al tuo ingresso.',
           ]}
         >
           <div className={styles.actions}>
             <PageLink className={styles.button} to={`#${studioId}`}>
-              Scopri di più <Icon name="down" />
+              Confronta le porte d’ingresso <Icon name="down" />
             </PageLink>
           </div>
         </ProductHero>

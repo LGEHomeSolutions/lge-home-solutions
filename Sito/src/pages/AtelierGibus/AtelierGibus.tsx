@@ -59,7 +59,7 @@ export function AtelierGibus({ product }: ProductDetailProps) {
         >
           <div className={styles.actions}>
             <PageLink className={styles.button} to={`#${outdoorShowcaseId}`}>
-              Scopri di più <Icon name="down" />
+              Esplora le soluzioni Gibus <Icon name="down" />
             </PageLink>
             <PageLink className={styles.inlineLink} to={`#${gibusCatalogsId}`}>
               Cataloghi <Icon name="down" />

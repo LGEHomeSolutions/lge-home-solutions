@@ -1,5 +1,9 @@
 # LGE Home Solutions — Project brief
 
+**Verifica finale locale del 30 novembre 2026.** LGE ha confermato l’approvazione dell’informativa per il sito aziendale e il consenso dei partner all’utilizzo degli estratti inclusi nella hero Rev25. Il registro del montaggio identifica le varianti mediante impronte SHA-256. La versione dell’informativa specifica che il testo proposto da WhatsApp è modificabile prima dell’invio.
+
+Il [report del collaudo locale](./Sito/references/qualita-2026-11-30.md) raccoglie le revisioni di gallerie, caroselli, contrasto della hero, immagini responsive, CTA, recensioni e Blog, con le misure prima e dopo e i controlli ancora da eseguire su telefono fisico.
+
 **Migrazione del 30 novembre 2026.** Il [repository aziendale](https://github.com/LGEHomeSolutions/lge-home-solutions) parte dalla versione corrente del progetto in un solo commit iniziale. Il workflow GitHub Actions pubblica l’[anteprima non indicizzata](https://lgehomesolutions.github.io/lge-home-solutions/).
 
 **Contatti a fine pagina, 30 novembre 2026.** «I nostri lavori», l’indice del Blog e le guide adottano la composizione centrata di «Competenze», con titolo, testo e pulsante «Contattaci» su WhatsApp. La chiusura di «I nostri lavori» è testuale e mantiene il titolo «La prossima realizzazione potrebbe essere la tua.».

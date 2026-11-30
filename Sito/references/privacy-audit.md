@@ -1,5 +1,13 @@
 # Verifica tecnica privacy — LGE Home Solutions
 
+## Revisione locale del 30 novembre 2026
+
+LGE ha comunicato l’approvazione dell’informativa per il sito aziendale. Il controllo commerciale verifica il flag e i campi del testo. Il 30 novembre identifica la precisazione editoriale sul testo precompilato di WhatsApp. La data di approvazione non è stata comunicata.
+
+Il link WhatsApp prepara una conversazione esterna. Telefono ed email richiedono l’apertura delle rispettive applicazioni. La mappa richiede le tessere OpenStreetMap in prossimità dei contatti, con origine del sito e senza credenziali. Font e recensioni manuali sono locali. Il player conserva la scelta di pausa in memoria e legge la preferenza di movimento di sistema. La configurazione verificata tiene disattivati Google Places, Elfsight e GA4. La portata dei servizi SiteGround effettivamente abilitati sull’account resta da riscontrare sul dominio alla messa in esercizio. [Condizioni del servizio cartografico](https://osmfoundation.org/wiki/Services_and_tile_users_privacy_FAQ) · [Log di accesso SiteGround](https://it.siteground.com/kb/trova-i-log-di-accesso)
+
+Prova con Chrome 158.0.8127.89, profilo pulito e build commerciale servita su loopback. La navigazione su Privacy e home ha richiesto soltanto risorse locali. Dopo lo scorrimento a recensioni e contatti, l’unico host esterno osservato è stato `tile.openstreetmap.org`, con risposte HTTP 200. Al termine della visita il profilo conteneva zero cookie e gli archivi `localStorage` e `sessionStorage` dell’origine erano vuoti.
+
 ## Revisione del comando video del 28 novembre 2026
 
 Il controllo della hero usa lo stato locale del lettore. La preferenza di sistema viene letta con `matchMedia`. La prova di persistenza in sessione descritta qui sotto riguarda la versione precedente.

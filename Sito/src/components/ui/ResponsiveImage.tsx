@@ -19,7 +19,9 @@ export function ResponsiveImage({
   const asset = collection === 'hero' ? heroPhotos[photo] : photos[photo]
   const [smallWidth, largeWidth] = collection === 'hero' ? [480, 960] : [640, 1024]
   const widths =
-    collection === 'hero' && photo === 'outdoor' ? [480, 720, 960] : [smallWidth, largeWidth]
+    collection === 'hero' && (photo === 'outdoor' || photo === 'windows')
+      ? [480, 720, 960]
+      : [smallWidth, largeWidth]
   const src = assetUrl(`img/${collection}/${photo}-${smallWidth}.webp`)
   if (failedSource === src)
     return (

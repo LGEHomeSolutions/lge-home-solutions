@@ -2,6 +2,7 @@
   position: relative;
   isolation: isolate;
   min-height: 100svh;
+  overflow: clip;
   background: var(--color-paper);
 }
 .backdrop {
@@ -26,19 +27,21 @@
   position: absolute;
   inset: 0;
 }
+.backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(var(--navigation-height) + env(safe-area-inset-top) + 54px);
+  background: linear-gradient(
+    180deg,
+    rgb(13 21 29 / var(--navigation-shade, 52%))
+      calc(var(--navigation-height) / 2 + env(safe-area-inset-top) + 12px),
+    transparent
+  );
+}
 @media (min-width: 1100px) {
-  .backdrop::after {
-    content: '';
-    position: absolute;
-    inset: 0 0 auto;
-    height: calc(var(--navigation-height) + 54px);
-    background: linear-gradient(
-      180deg,
-      rgb(13 21 29 / 66%),
-      rgb(13 21 29 / 64%) 38%,
-      rgb(13 21 29 / 28%) 68%,
-      transparent
-    );
+  .backdrop {
+    --navigation-shade: 69%;
   }
 }
 @media (min-aspect-ratio: 19/10) {
@@ -75,6 +78,26 @@
   max-width: 800px;
   text-align: left;
   text-shadow: 0 1px 14px rgb(0 0 0 / 36%);
+}
+@media (min-width: 700px), (orientation: landscape) and (max-height: 600px) {
+  .introduction {
+    position: relative;
+    isolation: isolate;
+  }
+  /* Follow the copy when it moves between the tablet and desktop compositions. */
+  .introduction::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: -38% -18% -34% -38%;
+    background: radial-gradient(
+      ellipse closest-side at 54% 50%,
+      rgb(13 21 29 / 56%) 36%,
+      rgb(13 21 29 / 50%) 63%,
+      transparent
+    );
+    pointer-events: none;
+  }
 }
 .eyebrow {
   margin: 0 0 20px;
@@ -221,9 +244,12 @@
 }
 @media (min-width: 700px) and (max-width: 999px) {
   .hero::after {
-    background:
-      linear-gradient(180deg, rgb(13 21 29 / 46%), transparent 18%),
-      linear-gradient(90deg, rgb(13 21 29 / 69%), rgb(13 21 29 / 57%) 46%, transparent 90%);
+    background: linear-gradient(
+      90deg,
+      rgb(13 21 29 / 69%),
+      rgb(13 21 29 / 57%) 46%,
+      transparent 90%
+    );
   }
   .content {
     padding-top: calc(var(--navigation-height) + 70px);
@@ -257,15 +283,14 @@
 }
 @media (max-width: 699px) {
   .hero::after {
-    background:
-      linear-gradient(180deg, rgb(13 21 29 / 48%), transparent 24%),
-      linear-gradient(
-        0deg,
-        rgb(13 21 29 / 78%),
-        rgb(13 21 29 / 65%) 28%,
-        rgb(13 21 29 / 32%) 48%,
-        transparent 72%
-      );
+    background: linear-gradient(
+      0deg,
+      rgb(13 21 29 / 78%),
+      rgb(13 21 29 / 69%) 28%,
+      rgb(13 21 29 / 61%) max(36%, 310px),
+      rgb(13 21 29 / 42%) max(50%, 345px),
+      transparent 72%
+    );
   }
   .content {
     align-items: flex-end;
@@ -298,15 +323,13 @@
 }
 @media (max-width: 699px) and (max-height: 650px) {
   .hero::after {
-    background:
-      linear-gradient(180deg, rgb(13 21 29 / 48%), transparent 25%),
-      linear-gradient(
-        0deg,
-        rgb(13 21 29 / 80%),
-        rgb(13 21 29 / 65%) 42%,
-        rgb(13 21 29 / 54%) 62%,
-        transparent 84%
-      );
+    background: linear-gradient(
+      0deg,
+      rgb(13 21 29 / 80%),
+      rgb(13 21 29 / 65%) 42%,
+      rgb(13 21 29 / 54%) 62%,
+      transparent 84%
+    );
   }
   .content {
     padding-bottom: calc(24px + env(safe-area-inset-bottom));

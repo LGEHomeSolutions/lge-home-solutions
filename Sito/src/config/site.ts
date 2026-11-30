@@ -6,6 +6,7 @@ export const site = {
   description:
     'Scopri infissi, oscuranti, porte e pergole di LGE. Visita su appuntamento lo showroom in via Roma 29 a Monte di Procida, nei Campi Flegrei.',
   logo: assetUrl('img/brand/lge-navbar-864.webp'),
+  compactLogo: assetUrl('img/brand/lge-navbar-432.webp'),
   colorLogo: assetUrl('img/brand/lge-horizontal-color.webp'),
   whiteLogo: assetUrl('img/brand/lge-footer-white-official.png'),
   sections: [

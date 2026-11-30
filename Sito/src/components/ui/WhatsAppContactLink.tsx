@@ -1,16 +1,16 @@
-import { contacts } from '../../config/contacts'
+import { useLocation } from 'react-router-dom'
 import type { WhatsAppContactLinkProps } from '../../types/ui'
 import { assetUrl } from '../../utils/assetUrl'
-import { getContactLinks } from '../../utils/contactLinks'
+import { getWhatsAppContactHref } from '../../utils/contactLinks'
 import styles from './WhatsAppContactLink.module.css'
-
-const { whatsapp } = getContactLinks(contacts)
 
 export function WhatsAppContactLink({
   className,
   label = 'Contattaci',
   floating = false,
 }: WhatsAppContactLinkProps) {
+  const { pathname } = useLocation()
+  const whatsapp = getWhatsAppContactHref(pathname)
   if (!whatsapp) return null
   const icon = floating ? 'whatsapp.svg' : 'whatsapp-brand.svg'
   const size = floating ? 52 : 22

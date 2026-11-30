@@ -10,8 +10,9 @@
     "Gibus"
   ],
   "publication": {
-    "status": "local-preview",
-    "authorized": false
+    "status": "company-website-authorized",
+    "authorized": true,
+    "confirmation": "LGE Home Solutions conferma il consenso dei partner all’utilizzo degli estratti presenti nel montaggio Rev25 della hero sul sito aziendale."
   },
   "frames": 2974,
   "frame_rate": 60,

@@ -1,4 +1,5 @@
-import type { ReactNode, Ref } from 'react'
+import type { ReactNode } from 'react'
+import type { Swiper as SwiperInstance } from 'swiper'
 
 interface GalleryPhotoMetadata {
   id: string
@@ -51,33 +52,19 @@ export interface GalleryLightboxProps extends GalleryLightboxState {
   photos?: readonly GalleryPhoto[]
 }
 
-export type GalleryLightboxControl = 'close' | 'previous' | 'next'
-
-export interface GalleryLightboxNavigation {
-  previous: () => void
-  next: () => void
-}
-
 export interface GalleryLightboxCarouselProps {
-  ref: Ref<GalleryLightboxNavigation>
   photos: readonly GalleryPhoto[]
   selectedIndex: number
   reducedMotion: boolean
   compact: boolean
   onSelect: (index: number) => void
-  onReady: () => void
-  onClose: () => void
+  onReady: (swiper: SwiperInstance) => void
 }
 
 export interface GalleryLightboxSlideProps {
   photo: GalleryPhoto
   active: boolean
-  navigable: boolean
   compact: boolean
-  navigationReady?: boolean
-  onClose: () => void
-  onPrevious: () => void
-  onNext: () => void
 }
 
 export type GalleryImageLoadState = 'loading' | 'ready' | 'failed'

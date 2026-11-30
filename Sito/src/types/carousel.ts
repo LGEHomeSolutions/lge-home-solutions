@@ -1,8 +1,5 @@
 export interface LoopCarouselOptions {
   active?: boolean
-  paused?: boolean
-  delay?: number
-  continuousSpeed?: number
   onSelect?: () => void
 }
 export interface CarouselArrowProps {

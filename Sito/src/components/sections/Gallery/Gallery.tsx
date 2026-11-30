@@ -31,7 +31,7 @@ export function Gallery({ active }: PageActivityProps) {
       </div>
       <div className={styles.rail} data-reveal>
         <GalleryCarousel
-          paused={lightbox !== null}
+          paused={!active || lightbox !== null}
           onOpen={(photo, trigger) => setLightbox({ photo, trigger })}
         />
       </div>

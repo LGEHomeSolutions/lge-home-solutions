@@ -1,8 +1,26 @@
 import { describe, expect, it } from 'vitest'
 import { contacts } from '../config/contacts'
-import { getContactLinks } from './contactLinks'
+import { getContactLinks, getWhatsAppContactHref } from './contactLinks'
 
 describe('getContactLinks', () => {
+  it.each([
+    ['/prodotti/infissi/', 'sui vostri infissi'],
+    ['/prodotti/oscuranti', 'sulle vostre soluzioni oscuranti'],
+    ['/prodotti/porte-e-sicurezza/', 'sulle vostre porte d’ingresso'],
+    ['/prodotti/porte-interne', 'sulle vostre porte interne'],
+    ['/atelier-gibus/', 'sulle vostre soluzioni outdoor'],
+    ['/', 'sulle vostre soluzioni'],
+    ['/blog/spifferi-dalle-finestre/', 'sulle vostre soluzioni'],
+  ])('encodes the WhatsApp draft for %s using the existing recipient', (path, subject) => {
+    const url = new URL(getWhatsAppContactHref(path) ?? '')
+    expect(url.origin + url.pathname).toBe(getContactLinks(contacts).whatsapp)
+    expect([...url.searchParams]).toEqual([
+      [
+        'text',
+        `Salve, ho visitato il vostro sito e vorrei ricevere maggiori informazioni ${subject}.`,
+      ],
+    ])
+  })
   it('keeps missing contacts unavailable rather than creating fake links', () => {
     expect(
       getContactLinks({

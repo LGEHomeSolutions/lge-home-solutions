@@ -1,3 +1,5 @@
+import { contacts, whatsAppSubjects } from '../config/contacts'
+import { products } from '../data/products'
 import type { ContactConfig, ContactLinks } from '../types/content'
 
 function normalizePhone(value: string | null): string | null {
@@ -36,4 +38,19 @@ export function getContactLinks(config: ContactConfig): ContactLinks {
     instagram: socialUrl(config.instagram, 'instagram.com'),
     facebook: socialUrl(config.facebook, 'facebook.com'),
   }
+}
+
+const whatsAppRecipient = getContactLinks(contacts).whatsapp
+
+export function getWhatsAppContactHref(pathname: string): string | null {
+  if (!whatsAppRecipient) return null
+  const path = pathname.replace(/\/+$/, '').toLowerCase()
+  const product = products.find((item) => item.path === path)
+  const subject = whatsAppSubjects[product?.id ?? 'general']
+  const url = new URL(whatsAppRecipient)
+  url.searchParams.set(
+    'text',
+    `Salve, ho visitato il vostro sito e vorrei ricevere maggiori informazioni ${subject}.`,
+  )
+  return url.href
 }

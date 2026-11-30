@@ -117,6 +117,8 @@ export function Header() {
         >
           <img
             src={site.logo}
+            srcSet={`${site.compactLogo} 432w, ${site.logo} 864w`}
+            sizes="(min-width: 900px) clamp(232px, 22vw, 272px), clamp(164px, 50vw, 208px)"
             alt=""
             width="2172"
             height="724"

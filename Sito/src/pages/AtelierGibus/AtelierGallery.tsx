@@ -21,7 +21,7 @@ export function AtelierGallery({
   const stage = useRef<HTMLDivElement>(null)
   const ready = useSectionImages(stage, showGalleryImages)
   const { regionRef, viewportRef, selected, onKeyDown, scrollTo, scrollPrev, scrollNext } =
-    useLoopCarousel({ paused: true, active: ready })
+    useLoopCarousel({ active: ready })
   const viewportId = `${id}-photos`
 
   return (
