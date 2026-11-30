@@ -27,7 +27,6 @@
 }
 .intro em,
 .articlesHeading em,
-.contact em,
 .notFound em {
   color: var(--color-blue);
 }
@@ -201,45 +200,6 @@ a.readLink:is(:hover, :focus-visible) svg {
 }
 .card {
   min-width: 0;
-}
-.contact {
-  padding-block: clamp(40px, 5vw, 64px);
-  background: var(--color-greige);
-}
-.contactInner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px 60px;
-}
-.contactInner > div {
-  max-width: 750px;
-}
-.contact h2 {
-  margin: 0 0 16px;
-  font-size: var(--font-size-section-title);
-  line-height: 1.15;
-  text-wrap: balance;
-}
-.contact h2 em {
-  display: block;
-}
-.contact p {
-  max-width: 510px;
-  margin: 0;
-  font-size: 0.9rem;
-  line-height: 1.8;
-}
-.contactAction {
-  display: inline-flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 50px;
-  padding: 14px 22px;
-  border-radius: var(--radius);
-  font-size: 0.8125rem;
 }
 .breadcrumb ol {
   display: flex;
@@ -504,11 +464,6 @@ a.readLink:is(:hover, :focus-visible) svg {
   .filters a {
     padding-inline: 0;
     font-size: 0.8125rem;
-  }
-  .contactInner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 22px;
   }
   .articleHeader {
     padding-block: 22px 30px;

@@ -238,31 +238,6 @@
 .recognitionDocument .documentImage {
   height: 230px;
 }
-.contact {
-  padding-block: var(--section-space);
-  text-align: center;
-}
-.contact .sectionTitle {
-  margin-bottom: 18px;
-}
-.contact p {
-  max-width: 620px;
-  margin: 0 auto 24px;
-  font-size: 0.9375rem;
-  line-height: 1.75;
-  text-wrap: pretty;
-}
-.contactButton {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 52px;
-  padding: 14px 24px;
-  border-radius: var(--radius);
-  font-size: 0.875rem;
-  font-weight: 500;
-}
 @keyframes enter {
   from {
     opacity: 0;

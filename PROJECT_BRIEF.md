@@ -2,6 +2,8 @@
 
 **Migrazione del 30 novembre 2026.** Il [repository aziendale](https://github.com/LGEHomeSolutions/lge-home-solutions) parte dalla versione corrente del progetto in un solo commit iniziale. Il workflow GitHub Actions pubblica l’[anteprima non indicizzata](https://lgehomesolutions.github.io/lge-home-solutions/).
 
+**Contatti a fine pagina, 30 novembre 2026.** «I nostri lavori», l’indice del Blog e le guide adottano la composizione centrata di «Competenze», con titolo, testo e pulsante «Contattaci» su WhatsApp. La chiusura di «I nostri lavori» è testuale e mantiene il titolo «La prossima realizzazione potrebbe essere la tua.».
+
 **Prima e dopo, approvato per GitHub Pages il 30 novembre 2026.** Dopo la verifica locale, l’utente ha approvato la pubblicazione dell’intera revisione. Nella pagina «I nostri lavori» il filtro «Prima e dopo» sostituisce «In evidenza». Ciascuna delle cinque categorie presenta un progetto illustrativo con due immagini generate, un confronto trascinabile e la dicitura «Bozza». I testi descrivono le immagini. La galleria generale raccoglie le fotografie delle realizzazioni LGE. I [prompt fotografici](./Sito/references/work-comparisons/draft-photographs.json) documentano l’origine delle coppie.
 
 **Revisione mobile del 28 novembre 2026, autorizzata per GitHub Pages.** Gli indici di Outdoor e delle guide Blog compaiono al primo scorrimento. La hero riunisce il collegamento allo showroom e il comando video in una riga, con un interruttore che mantiene il fotogramma in pausa. Le icone delle schede del browser e dei dispositivi Apple usano il simbolo della casa tratto dal logo originale LGE. Nella pagina Lavori il filtro «In evidenza» raccoglie i cinque esempi di progetto e permette di ingrandire le fotografie al tocco.

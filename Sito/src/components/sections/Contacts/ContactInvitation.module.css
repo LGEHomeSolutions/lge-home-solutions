@@ -1,0 +1,34 @@
+.section {
+  padding-block: var(--section-space);
+  text-align: center;
+}
+.title {
+  margin: 0 0 18px;
+  scroll-margin-top: calc(var(--navigation-compact-height) + var(--space-5));
+  font-size: var(--font-size-section-title);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.title em {
+  color: var(--color-blue);
+  font-weight: inherit;
+}
+.description {
+  max-width: 620px;
+  margin: 0 auto 24px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 14px 24px;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 500;
+}

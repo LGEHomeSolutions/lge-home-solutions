@@ -48,9 +48,13 @@ export interface ContactActionProps {
   primary?: boolean
   compact?: boolean
 }
+export interface ContactInvitationProps {
+  titleId: string
+  title: ReactNode
+  description: string
+}
 export interface WhatsAppContactLinkProps {
   className?: string | undefined
   label?: string
-  reveal?: boolean
   floating?: boolean
 }

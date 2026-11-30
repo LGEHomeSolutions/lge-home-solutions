@@ -3,8 +3,8 @@ import { useLocation } from 'react-router-dom'
 import { PageLink } from '../../components/ui/PageLink'
 import { Header } from '../../components/layout/Header'
 import { Footer } from '../../components/layout/Footer'
+import { ContactInvitation } from '../../components/sections/Contacts/ContactInvitation'
 import { Icon } from '../../components/ui/Icon'
-import { WhatsAppContactLink } from '../../components/ui/WhatsAppContactLink'
 import { competencies, recognitions } from '../../data/competencies'
 import { competencyDocumentGroups } from '../../data/competencyDocuments'
 import { competencyDetails } from '../../data/competencyDetails'
@@ -155,17 +155,15 @@ export function Competencies() {
           </div>
         </section>
 
-        <section
-          className={`container ${styles.contact}`}
-          aria-labelledby="competencies-contact-title"
-          data-competency-reveal
-        >
-          <h2 className={styles.sectionTitle} id="competencies-contact-title">
-            Parliamo del tuo <em>progetto</em>
-          </h2>
-          <p>Prendi un appuntamento: troviamo insieme la soluzione per i tuoi spazi.</p>
-          <WhatsAppContactLink className={styles.contactButton} />
-        </section>
+        <ContactInvitation
+          titleId="competencies-contact-title"
+          title={
+            <>
+              Parliamo del tuo <em>progetto</em>
+            </>
+          }
+          description="Prendi un appuntamento: troviamo insieme la soluzione per i tuoi spazi."
+        />
       </main>
       <Footer />
       {selection && <DocumentViewer {...selection} onClose={() => setSelection(null)} />}

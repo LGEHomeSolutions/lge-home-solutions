@@ -9,7 +9,6 @@ const { whatsapp } = getContactLinks(contacts)
 export function WhatsAppContactLink({
   className,
   label = 'Contattaci',
-  reveal,
   floating = false,
 }: WhatsAppContactLinkProps) {
   if (!whatsapp) return null
@@ -19,7 +18,6 @@ export function WhatsAppContactLink({
   return (
     <a
       className={[floating ? styles.floating : styles.button, className].filter(Boolean).join(' ')}
-      data-reveal={reveal}
       href={whatsapp}
       target="_blank"
       rel="noopener noreferrer"
