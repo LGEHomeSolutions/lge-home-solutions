@@ -11,6 +11,7 @@
 }
 .open {
   position: relative;
+  isolation: isolate;
   display: block;
   aspect-ratio: 3 / 4;
   width: 100%;
@@ -110,6 +111,7 @@
     pointer-events: none;
   }
   .controls > button {
+    background-color: var(--color-white);
     pointer-events: auto;
   }
   .controls > [data-direction='previous'] {
