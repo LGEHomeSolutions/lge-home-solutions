@@ -4,6 +4,7 @@ import { allWorkPhotos, workCategories, workCollections } from '../data/works'
 import { featuredWorkPhotos, homeGallery } from '../data/homeGallery'
 import { workComparisons } from '../data/workComparisons'
 import homeSelection from '../../references/home-gallery-selection.json'
+import workSelection from '../../references/work-gallery-selection.json'
 import { worksPage } from '../config/works'
 import {
   distributeWorkPhotos,
@@ -28,12 +29,15 @@ describe('work collections', () => {
     }
   })
 
-  it('includes every original photograph exactly once across the five categories', () => {
+  it('includes each approved photograph exactly once and omits the withdrawn photos', () => {
+    const publishedIds = workSelection.photos.map(({ id }) => id)
     const ids = workCollections.flatMap((collection) => collection.photos.map((photo) => photo.id))
-    expect(workCollections.map(({ photos }) => photos.length)).toEqual([95, 83, 50, 63, 69])
-    expect(ids).toHaveLength(gallery.length)
-    expect(new Set(ids).size).toBe(gallery.length)
-    expect(new Set(ids)).toEqual(new Set(gallery.map((photo) => photo.id)))
+    expect(workCollections.map(({ photos }) => photos.length)).toEqual([94, 79, 49, 62, 67])
+    expect(gallery.map(({ id }) => id)).toEqual(publishedIds)
+    expect(ids).toHaveLength(publishedIds.length)
+    expect(new Set(ids).size).toBe(publishedIds.length)
+    expect(new Set(ids)).toEqual(new Set(publishedIds))
+    for (const id of workSelection.excludedIds) expect(publishedIds).not.toContain(id)
     for (const collection of workCollections) {
       expect(
         collection.photos.every((photo) => photo.category === collection.galleryCategory),

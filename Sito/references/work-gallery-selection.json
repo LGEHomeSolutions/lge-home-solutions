@@ -1,6 +1,17 @@
 {
   "source": "foto_lavori_lge/01 - Foto per sezione",
   "processing": "Full composition, EXIF orientation applied, metadata removed. WebP quality 83 at 480 px, up to 960 px and up to 2560 px on the longest side; no upscaling.",
+  "excludedIds": [
+    "lge-wa-0141",
+    "lge-wa-0220",
+    "lge-wa-0235",
+    "lge-wa-0275",
+    "lge-wa-0301",
+    "lge-wa-0339",
+    "lge-wa-0915",
+    "lge-wa-1998",
+    "lge-wa-4057"
+  ],
   "photos": [
     {
       "id": "lge-wa-3700",
@@ -661,13 +672,6 @@
       "height": 1024
     },
     {
-      "id": "lge-wa-1998",
-      "section": "infissi",
-      "sourceSha256": "d87a17c611608dfbfdec139f16005059f65151524b460d6d3a967b2944c37170",
-      "width": 1024,
-      "height": 768
-    },
-    {
       "id": "lge-wa-3717",
       "section": "oscuranti",
       "sourceSha256": "38129d92b263cc1a1b5a059e254817212b353a72d731d84ac2247dc206f770f5",
@@ -899,13 +903,6 @@
       "height": 1600
     },
     {
-      "id": "lge-wa-0301",
-      "section": "oscuranti",
-      "sourceSha256": "23074a88e37f059a756fc4ee00b472a663f456a44cf05783a918b4281657f335",
-      "width": 1200,
-      "height": 1600
-    },
-    {
       "id": "lge-wa-2832",
       "section": "oscuranti",
       "sourceSha256": "2f520e31c24166044d3cf4bc79ff43f71a528ceedc06f437ab9884fa2a0c6870",
@@ -1060,13 +1057,6 @@
       "height": 768
     },
     {
-      "id": "lge-wa-0339",
-      "section": "oscuranti",
-      "sourceSha256": "d5f12d7955d449fd01362e1a5f077c0a77b4aa160a0136fd6c52d875e8a2cc87",
-      "width": 1200,
-      "height": 1600
-    },
-    {
       "id": "lge-wa-3346",
       "section": "oscuranti",
       "sourceSha256": "15449a9e70b4c6213fa01dc325443d7b80bb45ca29bac36018309bc93c7c4242",
@@ -1165,13 +1155,6 @@
       "height": 1024
     },
     {
-      "id": "lge-wa-0220",
-      "section": "oscuranti",
-      "sourceSha256": "46240a8024bd2d9cba06aa6197e4ee75ef7c86e3dfe6462ac9af567a1655df9d",
-      "width": 1200,
-      "height": 1600
-    },
-    {
       "id": "lge-wa-0380",
       "section": "oscuranti",
       "sourceSha256": "7013bec13b6eb2c47095d114680c7f5eb71946aafde7d990832a89be20d1bff1",
@@ -1224,13 +1207,6 @@
       "id": "lge-wa-3144",
       "section": "oscuranti",
       "sourceSha256": "bdc126e23f56971fbdd2b868281a7562b8cdf096d9938fde0e422363b8570946",
-      "width": 1200,
-      "height": 1600
-    },
-    {
-      "id": "lge-wa-0275",
-      "section": "oscuranti",
-      "sourceSha256": "9a291a98af6bbb8d95d4d1059e6984a15483e4bbfdbbd5be74463b57eabf03fd",
       "width": 1200,
       "height": 1600
     },
@@ -1343,13 +1319,6 @@
       "id": "lge-wa-1736",
       "section": "porte-ingresso",
       "sourceSha256": "c572fc5b59be5c9e891d39838e807e404f0783999c9945711209b56d2bcb7475",
-      "width": 768,
-      "height": 1024
-    },
-    {
-      "id": "lge-wa-0915",
-      "section": "porte-ingresso",
-      "sourceSha256": "2e97c17decdb1f57a0ec5baaf9c34a6a4f2cd2f2bd0860db61049259405c113b",
       "width": 768,
       "height": 1024
     },
@@ -1977,13 +1946,6 @@
       "height": 1024
     },
     {
-      "id": "lge-wa-0141",
-      "section": "porte-interne",
-      "sourceSha256": "510933b31811e4352ae09edbf9675e79d528708b63364f66b883ab5bdce5baf3",
-      "width": 768,
-      "height": 1024
-    },
-    {
       "id": "lge-wa-3891",
       "section": "porte-interne",
       "sourceSha256": "da93462b12e2a941327e4bab7fb778402e30f6cbcb8d8d6030e2c333169b8714",
@@ -2159,13 +2121,6 @@
       "height": 1200
     },
     {
-      "id": "lge-wa-4057",
-      "section": "outdoor",
-      "sourceSha256": "1c176c095c91ee9834de3d3bf6755b882c7e6ca492d60b40a5042397061fd5ac",
-      "width": 1600,
-      "height": 1200
-    },
-    {
       "id": "lge-wa-4104",
       "section": "outdoor",
       "sourceSha256": "90cd358e5f90939969fa6a941980efc3d37c6f977e3b3f9592412f0805fa87c1",
@@ -2304,13 +2259,6 @@
       "sourceSha256": "4a1bd89871fab4814b004763c96066e2286ecef8c5c7fcb2b3c0f4f47f7c0d28",
       "width": 1024,
       "height": 1024
-    },
-    {
-      "id": "lge-wa-0235",
-      "section": "outdoor",
-      "sourceSha256": "16f505ee3b6854032bcb924f2c4e510be8b513965a98b5dd8581ca2c90a6fd41",
-      "width": 1200,
-      "height": 1600
     },
     {
       "id": "lge-wa-3694",

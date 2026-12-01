@@ -46,6 +46,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path, help="Directory containing the five approved galleries")
     arguments = parser.parse_args()
+    destination = SITE / "references" / "work-gallery-selection.json"
+    previous = json.loads(destination.read_text(encoding="utf-8")) if destination.is_file() else {}
+    excluded_ids = set(previous.get("excludedIds", []))
     photos = []
     ids = set()
     for title, section in SECTIONS.items():
@@ -59,15 +62,19 @@ def main():
         ordered.sort()
         if not ordered or [rank for rank, _, _ in ordered] != list(range(1, len(ordered) + 1)):
             raise ValueError(f"Missing or duplicated selection rank in {title}")
-        photos.extend((path, section, number) for _, path, number in ordered)
+        photos.extend(
+            (path, section, number)
+            for _, path, number in ordered
+            if f"lge-wa-{number}" not in excluded_ids
+        )
     with ThreadPoolExecutor(max_workers=4) as executor:
         records = list(executor.map(encode_photo, photos))
     manifest = {
         "source": "foto_lavori_lge/01 - Foto per sezione",
         "processing": "Full composition, EXIF orientation applied, metadata removed. WebP quality 83 at 480 px, up to 960 px and up to 2560 px on the longest side; no upscaling.",
+        "excludedIds": sorted(excluded_ids),
         "photos": records,
     }
-    destination = SITE / "references" / "work-gallery-selection.json"
     destination.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(records)} photographs prepared.")
 
