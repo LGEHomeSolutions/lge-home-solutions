@@ -257,7 +257,7 @@ a.socialIcon:hover {
 @media (min-width: 1200px) {
   .layout {
     grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr);
-    grid-template-areas: 'introduction .' 'appointment photo' 'directions photo';
+    grid-template-areas: 'introduction photo' 'appointment photo' 'directions photo';
     gap: 20px 32px;
   }
   .appointment {

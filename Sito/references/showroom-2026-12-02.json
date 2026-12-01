@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-02",
+  "status": "user-provided",
+  "sourceDirectory": "../output/showroom-2026-12-02/originali",
+  "assetDirectory": "public/img/showroom",
+  "processing": "WebP sRGB in formato verticale 3:4. Orientamento applicato prima del ridimensionamento. Il primo PNG richiede un allineamento al formato inferiore a un pixel per lato.",
+  "photos": [
+    {
+      "id": "sala-porte",
+      "source": "sala-porte.png",
+      "sourceSha256": "c819b1ee7312c81ef46a5f12595b6a4d201dacd5f9ccffc3af23aff9b235f24c",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "pergola-area-espositiva",
+      "source": "pergola-area-espositiva.png",
+      "sourceSha256": "69c9adf6892431f88058b9a10d8ce6360f4fdbc45ea4c501df675c646c7bfb2f",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "persiane-verde-e-antracite",
+      "source": "persiane-verde-e-antracite.png",
+      "sourceSha256": "a9c9f1afef7b31d164ef381a019dce2e7faebd2e1620f52bcbe3daa606746056",
+      "sourceSize": [1087, 1447],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "vetrina-profili-e-cataloghi",
+      "source": "vetrina-profili-e-cataloghi.png",
+      "sourceSha256": "802def1edfe4c92b89c956af6842360c4b23e9951a282b0c37618ead48c77f47",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "porte-e-maniglie-colombo",
+      "source": "porte-e-maniglie-colombo.png",
+      "sourceSha256": "4655a1454499cb03ee571ecf6091b2615f03a7ba54d081597d17c586e4b34570",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "porte-interne-in-fila",
+      "source": "IMG_4947.HEIC",
+      "sourceSha256": "58e927144706f3cb727325b0e8500b82defeeb0de6a7d2e24aaa46396039aadc",
+      "sourceSize": [4284, 5712],
+      "variantWidths": [480, 960, 1440]
+    },
+    {
+      "id": "atelier-parete-verde",
+      "source": "atelier-parete-verde.png",
+      "sourceSha256": "62fc2df34773afdd7b52ac2209af2a2fed199a2bd1f4a66a02647264c7e8566f",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "tenda-e-sezioni-gibus",
+      "source": "tenda-e-sezioni-gibus.png",
+      "sourceSha256": "1fbd873c7241d45b0cbefa1f6b6c59b25c437a96b80bd83f233e48455c981d4b",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "telai-zanzariere",
+      "source": "telai-zanzariere.png",
+      "sourceSha256": "55d2c82229c69f070b1cb723693fafd09885a6ed31154b683296a8dc6d327d96",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "portone-finitura-legno",
+      "source": "IMG_4949.HEIC",
+      "sourceSha256": "c3e934c1a5456dbce0eff21022f88f2fc6a95f9582d41548629e46d533f4fc68",
+      "sourceSize": [4284, 5712],
+      "variantWidths": [480, 960, 1440]
+    },
+    {
+      "id": "porta-antracite-aperta",
+      "source": "porta-antracite-aperta.png",
+      "sourceSha256": "a5555b1c44d1e6168c79d4a6fbd9b11d6848320ffbcfbb7ec1e3ba7b594fecd6",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "porta-bianca-venata",
+      "source": "porta-bianca-venata.png",
+      "sourceSha256": "0b7960239eb73f98a9dda498957274e6dfeb550baf971e0252a9108fe774059a",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "vetrata-a-traversi",
+      "source": "vetrata-a-traversi.png",
+      "sourceSha256": "7ab419d8603725707aea68034abf972dc936b42b4b71b73a4098c991b3e6bf0d",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "campioni-schermature-gibus",
+      "source": "campioni-schermature-gibus.png",
+      "sourceSha256": "5a1af8a0a1a231256469c3721315c025e21e1119a5fc713d3cf01b804a50b23a",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    },
+    {
+      "id": "portone-finitura-pietra",
+      "source": "IMG_4950.HEIC",
+      "sourceSha256": "2f5fb2fe8345352ac31fa3ffd7564f2a556bef736eca7a40ecf8100e158ebf95",
+      "sourceSize": [4284, 5712],
+      "variantWidths": [480, 960, 1440]
+    },
+    {
+      "id": "dettaglio-porta-e-maniglia",
+      "source": "IMG_4952.HEIC",
+      "sourceSha256": "3ab583f48ebf91deaf3c35e02f53921e5dbc7c65c7fd03e80808a28f984b519b",
+      "sourceSize": [3024, 4032],
+      "variantWidths": [480, 960, 1440]
+    },
+    {
+      "id": "sezioni-pergole-gibus",
+      "source": "IMG_4960.HEIC",
+      "sourceSha256": "e11ea4669dc0625d6404977bd7388d3f01565445cf662334a7823c76915adb16",
+      "sourceSize": [4284, 5712],
+      "variantWidths": [480, 960, 1440]
+    },
+    {
+      "id": "salotto-sotto-la-pergola",
+      "source": "salotto-sotto-la-pergola.png",
+      "sourceSha256": "700da7703e5ac685356a80f56edf4689b6678175bde4c9eeed81a422a8397297",
+      "sourceSize": [1086, 1448],
+      "variantWidths": [480, 960, 1080]
+    }
+  ],
+  "alternate": {
+    "source": "pergola-area-espositiva-variante.png",
+    "sourceSha256": "e8870d7e42a63763f4ca4eb9baa0e86b50ddaa273df74bf01a31df231c507d10",
+    "selected": "pergola-area-espositiva",
+    "reason": "Stessa inquadratura della pergola. La versione selezionata ha la luce più uniforme sul soffitto."
+  }
+}

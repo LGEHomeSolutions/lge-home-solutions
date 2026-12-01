@@ -13,8 +13,7 @@ import { GalleryLightbox } from '../Gallery/GalleryLightbox'
 import styles from './ShowroomGallery.module.css'
 
 const viewportId = 'showroom-gallery-photos'
-const photoSizes =
-  '(min-width: 1520px) 720px, (min-width: 1200px) 47vw, (min-width: 820px) 760px, 92vw'
+const photoSizes = 'min(432px, calc(100vw - 40px), max(150px, 75svh - 100px))'
 
 export function ShowroomGallery({ active }: PageActivityProps) {
   const { reducedMotion } = useMotion()

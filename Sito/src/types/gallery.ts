@@ -24,7 +24,7 @@ interface GalleryPhotoMetadata {
 export type GalleryPhoto = GalleryPhotoMetadata &
   (
     | {
-        collection?: 'gallery-real' | `gallery-real/${WorkGallerySection}` | 'showroom/retouched'
+        collection?: 'gallery-real' | `gallery-real/${WorkGallerySection}` | 'showroom'
         status: 'user-provided'
       }
     | { collection: 'shutters'; status: 'user-provided' | 'illustrative' | 'official-reference' }
