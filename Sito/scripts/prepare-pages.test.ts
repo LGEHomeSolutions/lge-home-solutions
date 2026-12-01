@@ -30,9 +30,12 @@ async function expectPublishedComparisons(works: string, output: string, base: s
       .split(`<article`)
       .find((entry) => entry.includes(`aria-labelledby="${comparison.id}"`))
       ?.split('</article>')[0]
+      .replaceAll('&#x27;', '&apos;')
     expect(article).toBeDefined()
     expect(article).toContain(escapeMarkup(comparison.title))
-    expect(article).toContain(escapeMarkup(comparison.description))
+    for (const paragraph of comparison.paragraphs) {
+      expect(article).toContain(`>${escapeMarkup(paragraph)}</p>`)
+    }
     expect(article).not.toContain('Bozza')
     expect(article).toContain(escapeMarkup(comparison.beforeAlt))
     expect(article).toContain(escapeMarkup(comparison.afterAlt))

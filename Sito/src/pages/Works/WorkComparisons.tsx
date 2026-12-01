@@ -15,7 +15,11 @@ export function WorkComparisons({ comparisons }: WorkComparisonsProps) {
               {workCategories.find(({ id }) => id === comparison.category)?.title}
             </p>
             <h3 id={comparison.id}>{comparison.title}</h3>
-            <p className={styles.description}>{comparison.description}</p>
+            {comparison.paragraphs.map((paragraph) => (
+              <p key={paragraph} className={styles.description}>
+                {paragraph}
+              </p>
+            ))}
           </div>
         </article>
       ))}

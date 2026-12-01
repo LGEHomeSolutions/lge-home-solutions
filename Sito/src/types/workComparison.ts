@@ -4,7 +4,7 @@ export interface WorkComparison {
   id: string
   category: WorkCategoryId
   title: string
-  description: string
+  paragraphs: readonly string[]
   beforeAlt: string
   afterAlt: string
   beforeSrc: string

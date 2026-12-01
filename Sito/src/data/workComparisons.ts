@@ -23,9 +23,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'portafinestra-con-sopraluce',
     category: 'infissi',
-    title: 'La portafinestra con sopraluce',
-    description:
-      'La vecchia portafinestra aveva due ante in legno con la vernice scrostata alla base. Fra gli stessi sportelloni si vede il nuovo serramento a due ante, con un vetro fisso in alto.',
+    title: 'Più comfort, senza rinunciare alla luce',
+    paragraphs: [
+      'Il vecchio infisso in legno, dotato di un vetro sottile, offriva uno scarso isolamento termico e acustico, favorendo anche il passaggio di spifferi.',
+      'Lo abbiamo sostituito con una portafinestra in PVC dalle migliori prestazioni isolanti. L’altezza particolare del vano ci ha portato a integrare un sopraluce fisso vetrato, mantenendo le ante di dimensioni funzionali senza sacrificare la luce naturale.',
+      'Una soluzione studiata per migliorare il comfort abitativo, rispettando le caratteristiche originali dell’abitazione.',
+    ],
     beforeSrc: balconyDoorBefore,
     afterSrc: balconyDoorAfter,
     beforeAlt:
@@ -38,9 +41,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'finestra-del-bagno',
     category: 'infissi',
-    title: 'La finestra del bagno a mosaico',
-    description:
-      'La vecchia finestra aveva un telaio color bronzo e un cassonetto metallico. Nella stessa parete a mosaico, il nuovo telaio e il cassonetto abbinato hanno una finitura chiara e venata.',
+    title: 'Un nuovo comfort, curato in ogni dettaglio',
+    paragraphs: [
+      "Il vecchio infisso in alluminio, privo di taglio termico, favoriva la dispersione del calore, compromettendo il comfort dell'ambiente.",
+      "Abbiamo scelto di rinnovare l'intero sistema, installando un serramento in PVC ad elevate prestazioni isolanti, un nuovo cassonetto con finitura coordinata e un avvolgibile motorizzato.",
+      "Un intervento pensato per coniugare efficienza energetica, praticità e armonia estetica, valorizzando le tonalità e i materiali già presenti nell'ambiente.",
+    ],
     beforeSrc: bathroomWindowBefore,
     afterSrc: bathroomWindowAfter,
     beforeAlt: 'Finestra color bronzo con cassonetto metallico nella parete a mosaico del bagno.',
@@ -52,9 +58,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'persiane-nella-pietra',
     category: 'oscuranti',
-    title: 'Le nuove persiane nella cornice in pietra',
-    description:
-      'Le vecchie imposte in legno, aperte, mostrano le tavole scolorite e il chiavistello. Nella stessa cornice in pietra si vedono le nuove ante verdi a lamelle.',
+    title: 'Rinnovare nel rispetto della tradizione',
+    paragraphs: [
+      'Le vecchie imposte in legno, ormai deteriorate dal tempo, presentavano difficoltà di chiusura e non garantivano più una protezione adeguata.',
+      "L'intervento ha previsto l'installazione di nuove persiane a lamelle, più funzionali e sicure, mantenendo una tonalità di verde in armonia con il carattere originario dell'edificio.",
+      "Una soluzione che restituisce funzionalità e protezione, senza alterare l'identità architettonica dell'abitazione.",
+    ],
     beforeSrc: shuttersBefore,
     afterSrc: shuttersAfter,
     beforeAlt: 'Vecchie imposte in legno verde chiaro, aperte sul vano con soglia in pietra.',
@@ -66,9 +75,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'porta-ingresso-vetrata',
     category: 'porte-e-sicurezza',
-    title: 'Dalla porta piena al vetro satinato',
-    description:
-      'La vecchia porta aveva due ante bianche e un pannello pieno. Nello stesso ingresso il nuovo battente lascia filtrare la luce attraverso un grande inserto satinato.',
+    title: 'La sicurezza prende una nuova forma',
+    paragraphs: [
+      'La precedente porta in ferro, dotata di un unico punto di chiusura e di due ante asimmetriche, offriva una sicurezza limitata e riduceva lo spazio utile di passaggio.',
+      "Abbiamo scelto una porta d'ingresso ad anta unica, sfruttando al meglio l'intera apertura e garantendo una maggiore protezione. L'ampio inserto in vetro satinato permette alla luce naturale di entrare, preservando la riservatezza degli ambienti.",
+      'Le cerniere a scomparsa completano il design, conferendo alla porta linee pulite, essenziali ed eleganti. Una soluzione in cui sicurezza, funzionalità ed estetica convivono senza compromessi.',
+    ],
     beforeSrc: entranceBefore,
     afterSrc: entranceAfter,
     beforeAlt:
@@ -81,9 +93,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'portone-ad-arco',
     category: 'porte-e-sicurezza',
-    title: 'Il portone sotto l’arco in pietra',
-    description:
-      'Le vecchie ante verdi avevano doghe orizzontali e un battente in ferro. Sotto lo stesso sopraluce ad arco, il nuovo portone color legno ha due pomoli dorati.',
+    title: 'Il fascino della storia, la sicurezza di oggi',
+    paragraphs: [
+      'Il vecchio portone in legno, segnato dal passare degli anni, non rispondeva più alle moderne esigenze di sicurezza e isolamento.',
+      "Abbiamo scelto di rinnovare l'ingresso rispettando il carattere architettonico dell'edificio, preservando l'originale arco in pietra e il sopraluce decorativo. Il nuovo portone, impreziosito dal pannello in legno e dai dettagli dorati, si integra armoniosamente nel contesto.",
+      'Un intervento che unisce maggiore sicurezza, migliori prestazioni isolanti ed eleganza, senza rinunciare al fascino della tradizione.',
+    ],
     beforeSrc: archBefore,
     afterSrc: archAfter,
     beforeAlt: 'Vecchio portone verde a doghe con battente in ferro sotto il sopraluce ad arco.',
@@ -94,9 +109,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'porte-del-corridoio',
     category: 'porte-interne',
-    title: 'Le porte bianche del corridoio',
-    description:
-      'A destra si vede la vecchia anta vetrata aperta nella cornice in legno. Dopo la posa, le porte bianche chiudono i passaggi lungo lo stesso corridoio.',
+    title: 'Un nuovo stile, gli stessi spazi',
+    paragraphs: [
+      "Le precedenti porte in legno, ormai distanti dai gusti estetici contemporanei, appesantivano visivamente l'ambiente.",
+      'Abbiamo scelto nuove porte di qualità, caratterizzate da una finitura bianca con delicate venature del legno, linee essenziali e maniglie dal design moderno.',
+      "Il risultato è un ambiente visivamente più ampio, luminoso e armonioso. Una trasformazione che dimostra come la scelta delle porte interne possa rinnovare profondamente l'estetica di una casa, senza stravolgerne gli spazi.",
+    ],
     beforeSrc: interiorBefore,
     afterSrc: interiorAfter,
     beforeAlt:
@@ -109,9 +127,12 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'pergola-terrazza',
     category: 'atelier-gibus',
-    title: 'Una pergola per la terrazza',
-    description:
-      'Davanti alla vetrata della villa c’era una terrazza scoperta. Ora la pergola antracite copre il soggiorno all’aperto e la tenda si estende verso i lettini.',
+    title: "Quando l'esterno diventa casa",
+    paragraphs: [
+      "In questa abitazione di nuova costruzione, il cliente desiderava sfruttare al meglio l'ampia terrazza, creando uno spazio accogliente e protetto dall'esposizione solare.",
+      "Per rispondere a questa esigenza, abbiamo installato una pergola bioclimatica Gibus con lamelle orientabili, che permettono di regolare l'ingresso della luce naturale e la ventilazione secondo le proprie preferenze. L'integrazione di una tenda a bracci offre un'ulteriore protezione dai raggi solari frontali.",
+      "Il risultato è un vero e proprio soggiorno all'aperto, perfettamente integrato nell'architettura dell'abitazione, dove design, tecnologia e benessere si incontrano per offrire una nuova esperienza di vita all'esterno.",
+    ],
     beforeSrc: terraceBefore,
     afterSrc: terraceAfter,
     beforeAlt: 'Terrazza scoperta davanti alla grande vetrata della villa.',
@@ -122,9 +143,13 @@ export const workComparisons: readonly WorkComparison[] = [
   {
     id: 'vetrate-pergola',
     category: 'atelier-gibus',
-    title: 'Le vetrate intorno alla pergola',
-    description:
-      'La pergola bianca era aperta sul giardino. Le nuove vetrate ne chiudono i lati e lasciano in vista il muretto in pietra e le piante.',
+    title: 'Uno spazio che evolve con le tue esigenze',
+    paragraphs: [
+      "Inizialmente abbiamo installato una pergola bioclimatica Gibus con lamelle orientabili, creando uno spazio dedicato al relax e al benessere all'aperto.",
+      'Successivamente, il cliente ha scelto di ampliare le possibilità di utilizzo della struttura, integrando vetrate panoramiche scorrevoli e tende verticali motorizzate, completando così le chiusure perimetrali.',
+      "Il risultato è uno spazio ancora più versatile, protetto e vivibile per gran parte dell'anno, senza rinunciare alla luce naturale e al contatto con l'ambiente circostante.",
+      'Un progetto che testimonia la possibilità di far evolvere le nostre soluzioni nel tempo, adattandole alle nuove esigenze di chi le vive.',
+    ],
     beforeSrc: glazingBefore,
     afterSrc: glazingAfter,
     beforeAlt: 'Pergola bianca con i lati aperti sulla pavimentazione in giardino.',
