@@ -95,8 +95,8 @@
         "sourceId": 4446,
         "sourceSha256": "426bc903cb62c8678b4fd93162d920f03ec67eb6115b511770b75ed8c475f68f",
         "sourceSize": [768, 1024],
-        "crop": [100, 0, 616, 770],
-        "size": [616, 770],
+        "crop": null,
+        "size": [768, 1024],
         "file": "porte-ingresso/portone-ad-arco-prima.webp"
       },
       "dopo": {
@@ -104,8 +104,8 @@
         "sourceId": 3117,
         "sourceSha256": "966513f4f6104e5f85a5498145f19b0f29c267e4a96f381c683e6f240869c1c6",
         "sourceSize": [1200, 1600],
-        "crop": [235, 231, 752, 940],
-        "size": [616, 770],
+        "crop": [90, 205, 1014, 1352],
+        "size": [768, 1024],
         "file": "porte-ingresso/portone-ad-arco-dopo.webp"
       }
     },

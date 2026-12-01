@@ -88,8 +88,8 @@ export const workComparisons: readonly WorkComparison[] = [
     afterSrc: archAfter,
     beforeAlt: 'Vecchio portone verde a doghe con battente in ferro sotto il sopraluce ad arco.',
     afterAlt: 'Nuovo portone color legno con due pomoli dorati sotto lo stesso arco in pietra.',
-    width: 616,
-    height: 770,
+    width: 768,
+    height: 1024,
   },
   {
     id: 'porte-del-corridoio',
