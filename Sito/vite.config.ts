@@ -1,22 +1,9 @@
 import { existsSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
 import { extname, join, resolve, sep } from 'node:path'
-import { defineConfig, loadEnv } from 'vite'
+import { defineConfig } from 'vite'
 import type { Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
-
-const workComparisonDrafts = resolve(import.meta.dirname, 'src/data/workComparisons.ts')
-
-// Exclude the imported photographs as well as the draft copy from commercial builds.
-const excludeWorkDrafts: Plugin = {
-  name: 'exclude-commercial-work-drafts',
-  apply: (_, { mode }) =>
-    loadEnv(mode, import.meta.dirname, 'VITE_').VITE_PUBLIC_PREVIEW === 'false',
-  load(id) {
-    if (id === workComparisonDrafts)
-      return 'export const workComparisons = []; export const workComparisonCover = undefined'
-  },
-}
 
 /** Preview the same directory redirects and missing-page responses as static hosting. */
 const staticPagesPreview: Plugin = {
@@ -62,7 +49,7 @@ const staticPagesPreview: Plugin = {
 
 export default defineConfig(({ isPreview }) => ({
   appType: isPreview ? 'mpa' : 'spa',
-  plugins: [react(), staticPagesPreview, excludeWorkDrafts],
+  plugins: [react(), staticPagesPreview],
   define: { __BUILD_YEAR__: new Date().getUTCFullYear() },
   ssr: { noExternal: ['gsap'] },
   // Archived reference HTML files are not application entry points.

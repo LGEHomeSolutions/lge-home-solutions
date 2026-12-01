@@ -1,7 +1,7 @@
 import { execFile } from 'node:child_process'
 import { cp, mkdtemp, readFile, readdir, rm, stat, symlink, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { basename, join } from 'node:path'
+import { join } from 'node:path'
 import process from 'node:process'
 import { fileURLToPath } from 'node:url'
 import { promisify } from 'node:util'
@@ -23,22 +23,28 @@ const run = promisify(execFile)
 const project = fileURLToPath(new URL('../', import.meta.url))
 let fixture: string | undefined
 
-async function expectDraftComparisonsExcluded(output: string) {
-  const files = await readdir(output, { recursive: true })
-  const photos = workComparisons.flatMap(({ beforeSrc, afterSrc }) => [beforeSrc, afterSrc])
-  for (const url of photos) {
-    const imageName = basename(url, '.webp')
-    expect(files.some((file) => basename(file).startsWith(imageName + '-'))).toBe(false)
-  }
-  const markers = workComparisons.map(({ description }) => description)
-  for (const name of files.filter(
-    (file) => file.endsWith('.html') || file.endsWith('.js') || file === '.vite/manifest.json',
-  )) {
-    const contents = await readFile(join(output, name), 'utf8')
-    expect(
-      markers.filter((marker) => contents.includes(marker)),
-      name,
-    ).toEqual([])
+async function expectPublishedComparisons(works: string, output: string, base: string) {
+  expect(works).toContain(`href="${base}lavori/?categoria=prima-e-dopo#prima-e-dopo"`)
+  for (const comparison of workComparisons) {
+    const article = works
+      .split(`<article`)
+      .find((entry) => entry.includes(`aria-labelledby="${comparison.id}"`))
+      ?.split('</article>')[0]
+    expect(article).toBeDefined()
+    expect(article).toContain(escapeMarkup(comparison.title))
+    expect(article).toContain(escapeMarkup(comparison.description))
+    expect(article).not.toContain('Bozza')
+    expect(article).toContain(escapeMarkup(comparison.beforeAlt))
+    expect(article).toContain(escapeMarkup(comparison.afterAlt))
+    const photos = Array.from(
+      article?.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"/g) ?? [],
+      ([, src]) => src,
+    )
+    expect(new Set(photos).size).toBe(2)
+    for (const image of new Set(photos)) {
+      expect(image.startsWith(base + 'assets/')).toBe(true)
+      expect((await stat(join(output, image.slice(base.length)))).size).toBeGreaterThan(0)
+    }
   }
 }
 
@@ -155,28 +161,7 @@ describe('static website build', () => {
         expect(html).toMatch(/rel="modulepreload" crossorigin href="\/lge-home-solutions\/assets\//)
     }
     const works = await readFile(join(fixture, 'lavori/index.html'), 'utf8')
-    expect(works).toContain(`href="${base}lavori/?categoria=prima-e-dopo#prima-e-dopo"`)
-    for (const comparison of workComparisons) {
-      const article = works
-        .split(`<article`)
-        .find((entry) => entry.includes(`aria-labelledby="${comparison.id}"`))
-        ?.split('</article>')[0]
-      expect(article).toBeDefined()
-      expect(article).toContain(escapeMarkup(comparison.title))
-      expect(article).toContain(escapeMarkup(comparison.description))
-      expect(article).toContain('Bozza')
-      expect(article).toContain(escapeMarkup(comparison.beforeAlt))
-      expect(article).toContain(escapeMarkup(comparison.afterAlt))
-      const photos = Array.from(
-        article?.matchAll(/<img\b[^>]*?\bsrc="([^"]+)"/g) ?? [],
-        ([, src]) => src,
-      )
-      expect(new Set(photos).size).toBe(2)
-      for (const image of new Set(photos)) {
-        expect(image.startsWith(base + 'assets/')).toBe(true)
-        expect((await stat(join(fixture, image.slice(base.length)))).size).toBeGreaterThan(0)
-      }
-    }
+    await expectPublishedComparisons(works, fixture, base)
     const privacy = await readFile(join(fixture, 'privacy-policy/index.html'), 'utf8')
     expectCompanyPrivacy(privacy)
     const workLinks = new Set(
@@ -282,7 +267,11 @@ describe('static website build', () => {
     )
     await run(process.execPath, args, opts)
     const output = join(target, 'dist-release')
-    await expectDraftComparisonsExcluded(output)
+    await expectPublishedComparisons(
+      await readFile(join(output, 'lavori/index.html'), 'utf8'),
+      output,
+      '/',
+    )
     const homeFile = join(output, 'index.html')
     const home = await readFile(homeFile, 'utf8')
     const privacy = await readFile(join(output, 'privacy-policy/index.html'), 'utf8')

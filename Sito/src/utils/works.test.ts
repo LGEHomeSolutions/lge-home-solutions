@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { gallery } from '../data/gallery'
 import { allWorkPhotos, workCategories, workCollections } from '../data/works'
-import { homeGallery } from '../data/homeGallery'
+import { featuredWorkPhotos, homeGallery } from '../data/homeGallery'
 import { workComparisons } from '../data/workComparisons'
 import homeSelection from '../../references/home-gallery-selection.json'
 import { worksPage } from '../config/works'
@@ -13,13 +13,14 @@ import {
 } from './works'
 
 describe('work collections', () => {
-  it('provides one before-and-after comparison per category with two distinct images', () => {
-    expect(workComparisons.map(({ category }) => category).sort()).toEqual(
-      workCategories.map(({ id }) => id).sort(),
-    )
-    const sources = workComparisons.flatMap(({ beforeSrc, afterSrc }) => [beforeSrc, afterSrc])
-    expect(new Set(sources).size).toBe(workCategories.length * 2)
-    expect(new Set(workComparisons.map(({ id }) => id)).size).toBe(workCategories.length)
+  it('provides all eight real comparisons with separate photographs for each stage', () => {
+    expect(
+      workCategories.map(({ id }) => workComparisons.filter((work) => work.category === id).length),
+    ).toEqual([2, 1, 2, 1, 2])
+    expect(new Set(workComparisons.map(({ id }) => id)).size).toBe(8)
+    expect(
+      new Set(workComparisons.flatMap(({ beforeSrc, afterSrc }) => [beforeSrc, afterSrc])).size,
+    ).toBe(16)
     for (const { beforeAlt, afterAlt } of workComparisons) {
       expect(beforeAlt.trim()).toBeTruthy()
       expect(afterAlt.trim()).toBeTruthy()
@@ -29,7 +30,7 @@ describe('work collections', () => {
 
   it('includes every original photograph exactly once across the five categories', () => {
     const ids = workCollections.flatMap((collection) => collection.photos.map((photo) => photo.id))
-    expect(workCollections).toHaveLength(5)
+    expect(workCollections.map(({ photos }) => photos.length)).toEqual([95, 83, 50, 63, 69])
     expect(ids).toHaveLength(gallery.length)
     expect(new Set(ids).size).toBe(gallery.length)
     expect(new Set(ids)).toEqual(new Set(gallery.map((photo) => photo.id)))
@@ -37,19 +38,28 @@ describe('work collections', () => {
       expect(
         collection.photos.every((photo) => photo.category === collection.galleryCategory),
       ).toBe(true)
-      expect(collection.photos.slice(0, 3).map((photo) => photo.id)).toEqual(collection.featuredIds)
+      expect(
+        collection.photos.slice(0, collection.featuredIds.length).map((photo) => photo.id),
+      ).toEqual(collection.featuredIds)
     }
   })
 
-  it('reuses the eleven matching portfolio originals in the selected homepage order', () => {
-    expect(homeGallery).toHaveLength(11)
+  it('shares both selected portfolio photos per category with the homepage and product pages', () => {
+    expect(homeGallery).toHaveLength(10)
     expect(homeGallery.map((photo) => photo.id)).toEqual(
       homeSelection.photos.map((photo) => photo.id),
     )
     expect(new Set(homeGallery.map((photo) => photo.id)).size).toBe(homeGallery.length)
-    for (const photo of homeGallery) {
-      expect(allWorkPhotos).toContain(photo)
-      expect(photo.collection ?? 'gallery-real').toBe('gallery-real')
+    for (const { id, galleryCategory } of workCategories) {
+      const selected = homeSelection.photos.filter((photo) => photo.category === galleryCategory)
+      expect(selected.map(({ rank }) => rank)).toEqual([1, 2])
+      expect(featuredWorkPhotos[id].map((photo) => photo.id)).toEqual(
+        selected.map((photo) => photo.id),
+      )
+      for (const photo of featuredWorkPhotos[id]) {
+        expect(photo.category).toBe(galleryCategory)
+        expect(allWorkPhotos).toContain(photo)
+      }
     }
   })
 
@@ -57,18 +67,15 @@ describe('work collections', () => {
     expect(getWorkCategoryPath('tutti')).toBe(worksPage.path)
     for (const category of workCategories) {
       const url = new URL(getWorkCategoryPath(category.id), 'https://example.test')
-      expect(parseWorkFilter(url.searchParams.get('categoria'), workCategories, true)).toBe(
-        category.id,
-      )
+      expect(parseWorkFilter(url.searchParams.get('categoria'), workCategories)).toBe(category.id)
       expect(url.hash).toBe('')
     }
     const comparison = new URL(getWorkCategoryPath('prima-e-dopo'), 'https://example.test')
     for (const value of [comparison.searchParams.get('categoria'), 'in-evidenza']) {
-      expect(parseWorkFilter(value, workCategories, true)).toBe('prima-e-dopo')
-      expect(parseWorkFilter(value, workCategories, false)).toBe('tutti')
+      expect(parseWorkFilter(value, workCategories)).toBe('prima-e-dopo')
     }
     for (const value of [null, '', 'tutti', 'unknown', '../../privacy-policy']) {
-      expect(parseWorkFilter(value, workCategories, true)).toBe('tutti')
+      expect(parseWorkFilter(value, workCategories)).toBe('tutti')
     }
   })
 

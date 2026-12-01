@@ -1,56 +1,67 @@
 {
-  "date": "2026-11-27",
-  "sourceManifest": "gallery-real-sources.json",
-  "processing": "Undici scatti originali di LGE. La home, le pagine prodotto e la raccolta completa condividono le stesse varianti WebP ricavate dagli originali.",
-  "verification": {
-    "date": "2026-11-27",
-    "method": "Verifica SHA-256 dei JPG consegnati. Applicazione dell’orientamento EXIF, conversione RGB, ridimensionamento Lanczos e salvataggio WebP con qualità 84 e metodo 6. La variante da 1120 px della tenda sul balcone segue la ricetta cwebp riportata nel manifest delle sorgenti.",
-    "result": "Le 299 varianti rigenerate dai 101 JPG coincidono byte per byte con i file della build locale. Per gli 11 scatti selezionati è stata verificata anche la corrispondenza dei 34 file serviti al browser e dei collegamenti nella home e nella galleria completa."
-  },
+  "date": "2026-12-01",
+  "selection": "03 - Le migliori due per sezione",
+  "sourceManifest": "work-gallery-selection.json",
   "photos": [
     {
-      "id": "lge-0db25f41",
-      "replaces": "home-infissi-cucina"
+      "id": "lge-wa-3700",
+      "category": "Infissi",
+      "rank": 1,
+      "sha256": "9595d2ee5fcbb6ffe17bb44c42dba5d5ed8d41985582ea7ba4d64b112d58b9c2"
     },
     {
-      "id": "lge-8956c0db",
-      "replaces": "home-vetrate-angolo"
+      "id": "lge-wa-3717",
+      "category": "Oscuranti",
+      "rank": 1,
+      "sha256": "38129d92b263cc1a1b5a059e254817212b353a72d731d84ac2247dc206f770f5"
     },
     {
-      "id": "lge-6aa2c6df",
-      "replaces": "home-oscuranti-mare"
+      "id": "lge-wa-1963",
+      "category": "Porte d’ingresso",
+      "rank": 1,
+      "sha256": "c87984c466c4b1fd052ac82c566b921750b0da096106587c89196c7cdfc45578"
     },
     {
-      "id": "lge-7df3d255",
-      "replaces": "home-oscuranti-soggiorno"
+      "id": "lge-wa-4349",
+      "category": "Porte interne",
+      "rank": 1,
+      "sha256": "b14536cb5680da8027b39b648b00ea6c0227268f3256e53bc2c95cd6b51a227d"
     },
     {
-      "id": "lge-b523a228",
-      "replaces": "home-ingresso-grigio"
+      "id": "lge-wa-4177",
+      "category": "Outdoor",
+      "rank": 1,
+      "sha256": "84ad95d6e4feab9959045aa5ddd0038d7d3c43baab8410bcfb905bc9f07d10d4"
     },
     {
-      "id": "lge-e2d1ec8e",
-      "replaces": "home-ingresso-bianco"
+      "id": "lge-wa-3315",
+      "category": "Infissi",
+      "rank": 2,
+      "sha256": "a6a7a2cdda26889d0c30323a97db07d3462ea9d3ac9c9f0d1b0fd6fb3abec012"
     },
     {
-      "id": "lge-e131e7a7",
-      "replaces": "home-porta-legno"
+      "id": "lge-wa-3929",
+      "category": "Oscuranti",
+      "rank": 2,
+      "sha256": "3a356f3f69bfc0bfa26c97ea7c9908b436ad9d5359fd132820dcb1bbde1c8dbe"
     },
     {
-      "id": "lge-89a82d37",
-      "replaces": "home-pergola-antracite"
+      "id": "lge-wa-3117",
+      "category": "Porte d’ingresso",
+      "rank": 2,
+      "sha256": "966513f4f6104e5f85a5498145f19b0f29c267e4a96f381c683e6f240869c1c6"
     },
     {
-      "id": "lge-fb1ac1a2",
-      "replaces": "home-pergola-bianca"
+      "id": "lge-wa-1949",
+      "category": "Porte interne",
+      "rank": 2,
+      "sha256": "1921c2f57ba80611a1a7e0ba515b7c0e8cd7a6e16b7a532cfea057f6504501d9"
     },
     {
-      "id": "lge-35144cb1",
-      "replaces": "home-tenda-golfo"
-    },
-    {
-      "id": "lge-3b069cab",
-      "replaces": "home-porta-filo"
+      "id": "lge-wa-1055",
+      "category": "Outdoor",
+      "rank": 2,
+      "sha256": "c52e5f58396cf179fb83de60118681352e4bd6f1f52daeecbc1a77722dd90935"
     }
   ]
 }

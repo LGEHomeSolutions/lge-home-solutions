@@ -21,10 +21,8 @@ export function orderWorkPhotos(photos: readonly GalleryPhoto[], category: WorkC
 export function parseWorkFilter(
   value: string | null,
   categories: readonly WorkCategory[],
-  showComparisons: boolean,
 ): WorkFilter {
-  if (showComparisons && (value === 'prima-e-dopo' || value === 'in-evidenza'))
-    return 'prima-e-dopo'
+  if (value === 'prima-e-dopo' || value === 'in-evidenza') return 'prima-e-dopo'
   return categories.find((category) => category.id === value)?.id ?? 'tutti'
 }
 

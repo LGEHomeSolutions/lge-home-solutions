@@ -103,7 +103,7 @@ export function ProductDetail({ product }: ProductDetailProps) {
 
         <ProjectClosing
           titleId="window-showroom-title"
-          photo={featuredWorkPhotos.cornerWindows}
+          photo={featuredWorkPhotos.infissi[0]}
           showroom={{
             worksPath: `${worksPage.path}?categoria=infissi#works-content`,
             worksLabel: 'Vedi altri lavori',

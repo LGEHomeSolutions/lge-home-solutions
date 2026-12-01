@@ -79,21 +79,19 @@ export function WorkFilters({ selected, comparisonCover }: WorkFiltersProps) {
             </span>
             <span className={styles.filterLabel}>Tutti i lavori</span>
           </PageLink>
-          {comparisonCover && (
-            <PageLink
-              to={getWorkCategoryPath('prima-e-dopo') + (hydrated ? hash : '#prima-e-dopo')}
-              preventScrollReset
-              aria-current={selected === 'prima-e-dopo' ? 'page' : undefined}
-              aria-controls="works-content"
-              className={styles.filterLink}
-              data-reveal
-            >
-              <span className={styles.filterPhoto} aria-hidden="true">
-                <img src={comparisonCover} alt="" loading="lazy" decoding="async" />
-              </span>
-              <span className={styles.filterLabel}>Prima e dopo</span>
-            </PageLink>
-          )}
+          <PageLink
+            to={getWorkCategoryPath('prima-e-dopo') + (hydrated ? hash : '#prima-e-dopo')}
+            preventScrollReset
+            aria-current={selected === 'prima-e-dopo' ? 'page' : undefined}
+            aria-controls="works-content"
+            className={styles.filterLink}
+            data-reveal
+          >
+            <span className={styles.filterPhoto} aria-hidden="true">
+              <img src={comparisonCover} alt="" loading="lazy" decoding="async" />
+            </span>
+            <span className={styles.filterLabel}>Prima e dopo</span>
+          </PageLink>
           {workCategories.map((category) => (
             <PageLink
               key={category.id}

@@ -85,7 +85,7 @@ export function AtelierGibus({ product }: ProductDetailProps) {
         <ProjectClosing
           id={showroomId}
           titleId="gibus-showroom-title"
-          photo={featuredWorkPhotos.terracePergola}
+          photo={featuredWorkPhotos['atelier-gibus'][0]}
           showroom={{
             worksPath: `${worksPage.path}?categoria=atelier-gibus#works-content`,
             worksLabel: 'Vedi i lavori outdoor',

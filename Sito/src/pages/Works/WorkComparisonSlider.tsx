@@ -10,7 +10,7 @@ function describePosition(before: number) {
 export function WorkComparisonSlider({ comparison }: WorkComparisonSliderProps) {
   const frame = useRef<HTMLDivElement>(null)
   const touchStartValue = useRef('')
-  const { beforeSrc, afterSrc, beforeAlt, afterAlt, title } = comparison
+  const { beforeSrc, afterSrc, beforeAlt, afterAlt, title, width, height } = comparison
 
   function updatePosition(control: HTMLInputElement) {
     frame.current?.style.setProperty('--before-width', `${control.value}%`)
@@ -18,11 +18,11 @@ export function WorkComparisonSlider({ comparison }: WorkComparisonSliderProps) 
   }
 
   return (
-    <div className={styles.frame} ref={frame}>
+    <div className={styles.frame} data-portrait={height > width || undefined} ref={frame}>
       <div className={`${styles.panel} ${styles.before}`}>
         <img
-          width="1080"
-          height="720"
+          width={width}
+          height={height}
           src={beforeSrc}
           alt={beforeAlt}
           loading="lazy"
@@ -33,8 +33,8 @@ export function WorkComparisonSlider({ comparison }: WorkComparisonSliderProps) 
       </div>
       <div className={styles.panel}>
         <img
-          width="1080"
-          height="720"
+          width={width}
+          height={height}
           src={afterSrc}
           alt={afterAlt}
           loading="lazy"
@@ -43,7 +43,6 @@ export function WorkComparisonSlider({ comparison }: WorkComparisonSliderProps) 
         />
         <span className={styles.afterLabel}>Dopo</span>
       </div>
-      <span className={styles.draft}>Bozza</span>
       <input
         className={styles.range}
         type="range"

@@ -117,7 +117,7 @@ export function SecurityDoors({ product }: ProductDetailProps) {
 
         <ProjectClosing
           titleId="security-showroom-title"
-          photo={featuredWorkPhotos.greyEntrance}
+          photo={featuredWorkPhotos['porte-e-sicurezza'][0]}
           showroom={{
             worksPath: `${worksPage.path}?categoria=porte-e-sicurezza#works-content`,
             worksLabel: 'Vedi le realizzazioni LGE',

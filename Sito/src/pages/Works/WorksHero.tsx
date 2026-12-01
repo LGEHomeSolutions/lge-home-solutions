@@ -1,11 +1,11 @@
 import { useState } from 'react'
-import { featuredWorkPhotos } from '../../data/homeGallery'
+import { worksPagePhotos } from '../../data/worksPagePhotos'
 import { galleryImageUrl } from '../../utils/galleryImages'
 import { Skeleton } from '../../components/ui/Skeleton'
 import { SettledImage } from '../../components/ui/SettledImage'
 import styles from './WorksHero.module.css'
 
-const gulfAwningPhoto = featuredWorkPhotos.gulfAwning
+const gulfAwningPhoto = worksPagePhotos.hero
 const photoSources = [480, 800, 960, 1120, 1200, gulfAwningPhoto.fullWidth]
   .map((width) => `${galleryImageUrl(gulfAwningPhoto, width)} ${width}w`)
   .join(', ')

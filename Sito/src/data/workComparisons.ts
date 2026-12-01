@@ -1,76 +1,127 @@
 import type { WorkComparison } from '../types/workComparison'
-import windowBefore from '../assets/work-comparisons/infissi-prima.webp'
-import windowAfter from '../assets/work-comparisons/infissi-dopo.webp'
-import windowThumbnail from '../assets/work-comparisons/infissi-anteprima.webp'
-import shuttersBefore from '../assets/work-comparisons/oscuranti-prima.webp'
-import shuttersAfter from '../assets/work-comparisons/oscuranti-dopo.webp'
-import entranceBefore from '../assets/work-comparisons/porte-e-sicurezza-prima.webp'
-import entranceAfter from '../assets/work-comparisons/porte-e-sicurezza-dopo.webp'
-import interiorBefore from '../assets/work-comparisons/porte-interne-prima.webp'
-import interiorAfter from '../assets/work-comparisons/porte-interne-dopo.webp'
-import terraceBefore from '../assets/work-comparisons/atelier-gibus-prima.webp'
-import terraceAfter from '../assets/work-comparisons/atelier-gibus-dopo.webp'
+import windowBefore from '../assets/work-comparisons/infissi/finestra-due-ante-prima.webp'
+import windowAfter from '../assets/work-comparisons/infissi/finestra-due-ante-dopo.webp'
+import gardenDoorBefore from '../assets/work-comparisons/infissi/portafinestra-giardino-prima.webp'
+import gardenDoorAfter from '../assets/work-comparisons/infissi/portafinestra-giardino-dopo.webp'
+import shuttersBefore from '../assets/work-comparisons/oscuranti/persiane-balcone-prima.webp'
+import shuttersAfter from '../assets/work-comparisons/oscuranti/persiane-balcone-dopo.webp'
+import entranceBefore from '../assets/work-comparisons/porte-ingresso/porta-di-casa-prima.webp'
+import entranceAfter from '../assets/work-comparisons/porte-ingresso/porta-di-casa-dopo.webp'
+import archBefore from '../assets/work-comparisons/porte-ingresso/portone-ad-arco-prima.webp'
+import archAfter from '../assets/work-comparisons/porte-ingresso/portone-ad-arco-dopo.webp'
+import interiorBefore from '../assets/work-comparisons/porte-interne/porta-del-corridoio-prima.webp'
+import interiorAfter from '../assets/work-comparisons/porte-interne/porta-del-corridoio-dopo.webp'
+import terraceBefore from '../assets/work-comparisons/outdoor/pergola-terrazza-prima.webp'
+import terraceAfter from '../assets/work-comparisons/outdoor/pergola-terrazza-dopo.webp'
+import terraceThumbnail from '../assets/work-comparisons/outdoor/pergola-terrazza-anteprima.webp'
+import glazingBefore from '../assets/work-comparisons/outdoor/vetrate-pergola-prima.webp'
+import glazingAfter from '../assets/work-comparisons/outdoor/vetrate-pergola-dopo.webp'
 
-// Illustrative pairs generated for the draft. The installation gallery uses its own photographs.
-export const workComparisonCover = windowThumbnail
+export const workComparisonCover = terraceThumbnail
+
 export const workComparisons: readonly WorkComparison[] = [
   {
-    id: 'finestra-sul-verde',
+    id: 'finestra-due-ante',
     category: 'infissi',
-    title: 'Una finestra sul verde',
+    title: 'Una finestra a due ante',
     description:
-      'Dalla cucina, i riquadri in legno scuro dividevano la vista sull’albero. Nella proposta, due vetri ampi e un telaio chiaro lasciano seguire i rami con lo sguardo. Il davanzale in pietra resta al suo posto.',
+      'Nel vano ancora al grezzo si vede il controtelaio. A posa conclusa, il nuovo serramento bianco incornicia la facciata gialla di fronte.',
     beforeSrc: windowBefore,
     afterSrc: windowAfter,
-    beforeAlt: 'Finestra in legno scuro con piccoli riquadri sopra il piano della cucina.',
-    afterAlt:
-      'Nello stesso vano, una finestra chiara a due vetri ampi affaccia sullo stesso albero.',
+    beforeAlt: 'Vano finestra in cantiere con il controtelaio a vista.',
+    afterAlt: 'Finestra bianca a due ante installata nello stesso vano.',
+    width: 768,
+    height: 1024,
   },
   {
-    id: 'persiane-sul-cortile',
-    category: 'oscuranti',
-    title: 'Due persiane sul cortile',
+    id: 'portafinestra-giardino',
+    category: 'infissi',
+    title: 'Una portafinestra sul giardino',
     description:
-      'La vecchia tapparella beige lasciava scoperta una striscia di vetro in basso. Qui immaginiamo due persiane verde salvia a tutta altezza. Le lamelle disegnano ombre sottili accanto all’ulivo in vaso.',
+      'L’albero e la ringhiera si intravedono tra i traversi del controtelaio. Nel secondo scatto le due ante vetrate chiudono il passaggio al giardino.',
+    beforeSrc: gardenDoorBefore,
+    afterSrc: gardenDoorAfter,
+    beforeAlt: 'Passaggio verso il giardino con controtelaio e traversi di cantiere.',
+    afterAlt: 'Portafinestra a due ante con profili scuri davanti all’albero e alla ringhiera.',
+    width: 1008,
+    height: 1344,
+  },
+  {
+    id: 'persiane-balcone',
+    category: 'oscuranti',
+    title: 'Nuove persiane sul balcone',
+    description:
+      'Le vecchie persiane scure lasciano il posto a due ante grigie con lamelle orientabili. Attraverso le lamelle aperte si vede il balcone di fronte.',
     beforeSrc: shuttersBefore,
     afterSrc: shuttersAfter,
-    beforeAlt:
-      'Tapparella beige abbassata quasi fino alla soglia di una portafinestra sul cortile.',
-    afterAlt: 'Due persiane verdi a lamelle chiudono la stessa portafinestra accanto all’ulivo.',
+    beforeAlt: 'Le due vecchie persiane scure socchiuse davanti al balcone.',
+    afterAlt: 'Nuove persiane grigie nello stesso vano, con le lamelle aperte.',
+    width: 768,
+    height: 1024,
   },
   {
-    id: 'portale-in-pietra',
+    id: 'porta-di-casa',
     category: 'porte-e-sicurezza',
-    title: 'Un nuovo ingresso nella pietra',
+    title: 'La sostituzione della porta di casa',
     description:
-      'Il punto di partenza è il portale in pietra, con i suoi gradini consumati. Al posto della porta in legno a riquadri, la proposta inserisce una blindata con pannello liscio antracite e un lungo maniglione verticale.',
+      'La vecchia porta chiara aveva i chiavistelli in vista. Nella stessa nicchia, la nuova anta presenta un pannello color legno e la maniglia sul lato destro.',
     beforeSrc: entranceBefore,
     afterSrc: entranceAfter,
-    beforeAlt:
-      'Porta in legno a riquadri con maniglia in ottone, incorniciata da un portale in pietra.',
-    afterAlt: 'Porta antracite con maniglione verticale in metallo nello stesso portale.',
+    beforeAlt: 'Vecchia porta d’ingresso chiara con chiavistelli verticali a vista.',
+    afterAlt: 'Nuova porta d’ingresso color legno vista dall’interno della stessa casa.',
+    width: 768,
+    height: 1024,
   },
   {
-    id: 'porta-a-filo-parete',
-    category: 'porte-interne',
-    title: 'La porta si fonde con la parete',
+    id: 'portone-ad-arco',
+    category: 'porte-e-sicurezza',
+    title: 'Un portone sotto l’arco in pietra',
     description:
-      'Nel corridoio, il legno e la cornice in rilievo attiravano l’occhio sulla porta. La versione a filo parete riprende il colore avorio dell’intonaco. A porta chiusa si distinguono il contorno sottile dell’anta e la piccola maniglia scura.',
+      'Dal lato interno si vede il passaggio durante la posa. Dall’esterno, il portone finito ha due ante con pomoli dorati sotto il sopraluce ad arco.',
+    beforeSrc: archBefore,
+    afterSrc: archAfter,
+    beforeAlt: 'Vano d’ingresso visto dall’interno durante i lavori, sotto il sopraluce ad arco.',
+    afterAlt: 'Portone a due ante color legno visto dall’esterno, nel portale in pietra.',
+    width: 960,
+    height: 1440,
+  },
+  {
+    id: 'porta-del-corridoio',
+    category: 'porte-interne',
+    title: 'Una porta bianca per il corridoio',
+    description:
+      'Il passaggio a destra del citofono è ancora privo dell’anta definitiva. Nello stesso vano si vede poi la nuova porta bianca aperta, con le venature, la maniglia e le cerniere in vista.',
     beforeSrc: interiorBefore,
     afterSrc: interiorAfter,
-    beforeAlt: 'Porta in legno con cornice sporgente su una parete avorio accanto a una consolle.',
-    afterAlt: 'Nello stesso corridoio, porta avorio a filo parete con una maniglia scura.',
+    beforeAlt: 'Il vano a destra del citofono prima della posa della porta interna.',
+    afterAlt: 'Nuova anta bianca montata e aperta nello stesso vano accanto al citofono.',
+    width: 620,
+    height: 930,
   },
   {
-    id: 'pergola-sul-terrazzo',
+    id: 'pergola-terrazza',
     category: 'atelier-gibus',
-    title: 'Ombra sul tavolo in terrazza',
+    title: 'Una pergola per la terrazza',
     description:
-      'Il tavolo di legno era in pieno sole. Una pergola chiara con copertura a lamelle proietta righe d’ombra sul piano e sul cotto. I lati aperti lasciano libera la vista delle colline anche da seduti.',
+      'Davanti alla vetrata della villa c’era una terrazza scoperta. Ora la pergola antracite copre il soggiorno all’aperto e la tenda si estende verso i lettini.',
     beforeSrc: terraceBefore,
     afterSrc: terraceAfter,
-    beforeAlt: 'Tavolo e sedie di legno al sole su una terrazza in cotto affacciata sulle colline.',
-    afterAlt:
-      'Lo stesso tavolo sotto una pergola chiara, con le ombre delle lamelle sul pavimento.',
+    beforeAlt: 'Terrazza scoperta davanti alla grande vetrata della villa.',
+    afterAlt: 'La stessa terrazza con la pergola antracite e la tenda estesa sopra i lettini.',
+    width: 1200,
+    height: 900,
+  },
+  {
+    id: 'vetrate-pergola',
+    category: 'atelier-gibus',
+    title: 'Le vetrate intorno alla pergola',
+    description:
+      'La pergola bianca era aperta sul giardino. Le nuove vetrate ne chiudono i lati e lasciano in vista il muretto in pietra e le piante.',
+    beforeSrc: glazingBefore,
+    afterSrc: glazingAfter,
+    beforeAlt: 'Pergola bianca con i lati aperti sulla pavimentazione in giardino.',
+    afterAlt: 'La stessa pergola dopo la posa delle chiusure vetrate lungo il perimetro.',
+    width: 1200,
+    height: 1200,
   },
 ]

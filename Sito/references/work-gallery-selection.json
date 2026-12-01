@@ -1,0 +1,2526 @@
+{
+  "source": "foto_lavori_lge/01 - Foto per sezione",
+  "processing": "Full composition, EXIF orientation applied, metadata removed. WebP quality 83 at 480 px, up to 960 px and up to 2560 px on the longest side; no upscaling.",
+  "photos": [
+    {
+      "id": "lge-wa-3700",
+      "section": "infissi",
+      "sourceSha256": "9595d2ee5fcbb6ffe17bb44c42dba5d5ed8d41985582ea7ba4d64b112d58b9c2",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3315",
+      "section": "infissi",
+      "sourceSha256": "a6a7a2cdda26889d0c30323a97db07d3462ea9d3ac9c9f0d1b0fd6fb3abec012",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "id": "lge-wa-3895",
+      "section": "infissi",
+      "sourceSha256": "035cce0c42b34dd780fbf6876b78da8d8af06d82db5c68b44967d9f3238cd57c",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4223",
+      "section": "infissi",
+      "sourceSha256": "ac544b2d18f110fd3e4f638cc7131e305bd2e998ea85b4c8d98a33cd1b3ea037",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4022",
+      "section": "infissi",
+      "sourceSha256": "b148533187ff378b71739c31a11fed296316cbf5c31768ebe6fe312ca42ea7a1",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2579",
+      "section": "infissi",
+      "sourceSha256": "daf87de91012412b1f488b8c210d271401b2673533449c25f41c345f07f1dabe",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3948",
+      "section": "infissi",
+      "sourceSha256": "5bc46b895ec06bc5f2bbff74c4a7a7c091341cfa8c041e13b3827c575bcfa9bb",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3691",
+      "section": "infissi",
+      "sourceSha256": "4c2f87e75fa85b1fe43bcdfb7838e89e1cb53530b3063f11f7f59ed937d64669",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2794",
+      "section": "infissi",
+      "sourceSha256": "909e833ef29da7959a75b19634c7a7177edc750d734e31249ef1c27aeed37b5c",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1978",
+      "section": "infissi",
+      "sourceSha256": "2c4e711d31a3cd755bc144b14767ef715866f4c7a0b3fb535d6ef2bb0f624279",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3480",
+      "section": "infissi",
+      "sourceSha256": "f7dacaa93271a26c4980e89d36891095743ae010e816c9b131c6e9758783d9a4",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3317",
+      "section": "infissi",
+      "sourceSha256": "a05dd18890328b9ca82c7840f92c7773b682b59493f32320b96a8a3df4d4f436",
+      "width": 1440,
+      "height": 2560
+    },
+    {
+      "id": "lge-wa-3706",
+      "section": "infissi",
+      "sourceSha256": "0b9d04a2012e45b4891c49029839c224e7185241c768bc9695d7e1e7c4a74008",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-0622",
+      "section": "infissi",
+      "sourceSha256": "b909e6cda36fb33de3b6de5b1c028241358739a77479be7820c458e833a94dad",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3188",
+      "section": "infissi",
+      "sourceSha256": "fccec214332526f60876b57b6d12439616295867f73a6921b8167531e47181d9",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3079",
+      "section": "infissi",
+      "sourceSha256": "03e2dad5509a9f7d2b9cef6aa7074b0a3ea0505dc5e61c082505aa2616adee43",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2593",
+      "section": "infissi",
+      "sourceSha256": "fb84ac7ab32c7309c9363190eb992ee49361683d1d28f6153a491505a34db018",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2810",
+      "section": "infissi",
+      "sourceSha256": "599056152b68e89dbb81ef70b7db0452c6845c9f7dc295e633a94c1078a841e0",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1995",
+      "section": "infissi",
+      "sourceSha256": "f76b03b356a0fb852fd016539715cdadd39c8272f8f0c61433d186b9b898da15",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3322",
+      "section": "infissi",
+      "sourceSha256": "46b688fc6afd8f39ce964275edfc17d7353228af3ca4a3676522795c951ac4a4",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "id": "lge-wa-1847",
+      "section": "infissi",
+      "sourceSha256": "5b6fe4be06853b11b802e299b814c205d732e5606c0da446d53296a93fbcc559",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2790",
+      "section": "infissi",
+      "sourceSha256": "7f71e14ebab723dfb8d4dcd26bea1e5ee186350936d8561387ddba64840c2442",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1411",
+      "section": "infissi",
+      "sourceSha256": "16b304bcf255a2bcbcba223fa3481a4571291bb7d926b0348b634e7c88c5428e",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-3537",
+      "section": "infissi",
+      "sourceSha256": "f816fcddcad66fda3c752bebb9df4b0e136e5a490dfe312f2e7e5be0c41d7594",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4139",
+      "section": "infissi",
+      "sourceSha256": "d19f0364957dc821df46db07d2c6dd32a25d9ecea71f393945c03c5f94f14566",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1831",
+      "section": "infissi",
+      "sourceSha256": "e5d11c6a469380b57149fc09a85a59d023a6a871aa01de8f29e0cc6b5ab78774",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3059",
+      "section": "infissi",
+      "sourceSha256": "ee9dc5b440aa030c738f67da70d4e1d7244c61a851830ec24f74e6c8a5c88232",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-3900",
+      "section": "infissi",
+      "sourceSha256": "0d7ba2c3985b426e94ff80d978a70f29ba49f3e5c606403f3fe3ec3100b338f9",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2624",
+      "section": "infissi",
+      "sourceSha256": "0f0712b544b5103b544e302f342c5887a6c9b4f120120da7923ee6b917671115",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2577",
+      "section": "infissi",
+      "sourceSha256": "6451a56bb0eaeb95eb8cd9f6e43ceafcaf3fcb727184bd0a4e469c1cdd033b41",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3950",
+      "section": "infissi",
+      "sourceSha256": "0d41bd6b8d1cb77290d7c0ab1954117081ee6bdcf26944d77d84243e76b6815d",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3800",
+      "section": "infissi",
+      "sourceSha256": "bcce30e1bffb17121258650504f3d6d6f0f356c7738c1c5e03cec2c58204084a",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2994",
+      "section": "infissi",
+      "sourceSha256": "b7b99040196e5006ba3cbeb138c32a54ea865705bd4c254cbb6bcb2359cb64c4",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4333",
+      "section": "infissi",
+      "sourceSha256": "64ec4a3924d6890aa383bb03c485dfb43d3a4f4a8eaa991e7ee61363e18d5289",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0352",
+      "section": "infissi",
+      "sourceSha256": "ac634c1907da4506c8ff76f61ca2c75a40046927f2cc62fdcd0e26a88eba99b1",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2378",
+      "section": "infissi",
+      "sourceSha256": "114237efe3a8c3ea540df1041c148f4d614040c99a17c1ee6c9594695c738c89",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3442",
+      "section": "infissi",
+      "sourceSha256": "b824e582978330327a2c3b4bb896ab0cc390d9467ff2a422447698f55260a9ab",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4143",
+      "section": "infissi",
+      "sourceSha256": "9976bbe56b98c2cb6092b5867e9d10dab8481dae992a5c8bdc1de01d473cbbb3",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2721",
+      "section": "infissi",
+      "sourceSha256": "591ea65e78cf4e31ef1db1365dab4562ed30e3344c4d5d1fc51fd7f134d13ec7",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "id": "lge-wa-3097",
+      "section": "infissi",
+      "sourceSha256": "ddc06cb4484224e63ae092f7c754a17502232032ee95f4f26baf8449910eb961",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3709",
+      "section": "infissi",
+      "sourceSha256": "18279776f3d99f12bd5533cfd7ba901012f8ee57888c353c0cd68585bd5da2a8",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2433",
+      "section": "infissi",
+      "sourceSha256": "34cf3a9894b340c141e2bb49406946c4e2cda2843c23aabc6739b6b7d57b686a",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-0436",
+      "section": "infissi",
+      "sourceSha256": "40c65c78c8d5ef1a34a5f9375b570be6b684e3c9b9220d3f720ccd9faa566815",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2591",
+      "section": "infissi",
+      "sourceSha256": "545403f9f1feb9d9d829c3547f68145e812aed471c5841e4df13dc53a3b6aaa8",
+      "width": 1600,
+      "height": 1350
+    },
+    {
+      "id": "lge-wa-1645",
+      "section": "infissi",
+      "sourceSha256": "1544f66dcc7aaa756538ecebe52b6081d072602feebc51500d938a26e3fe5af6",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4346",
+      "section": "infissi",
+      "sourceSha256": "9f8b7df6f0279a71f767950e1eaad0ee906061a0393b11ae99e767aba4024f8a",
+      "width": 1200,
+      "height": 798
+    },
+    {
+      "id": "lge-wa-1709",
+      "section": "infissi",
+      "sourceSha256": "c41d732cd150cb69303577909c764aff53bb85e3dbdf09f2a7edf65531f262ac",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0421",
+      "section": "infissi",
+      "sourceSha256": "88791fd79e13c66cafa11c68ae45850fa337c57228a6fd06d76370d9c70e0f7b",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3320",
+      "section": "infissi",
+      "sourceSha256": "04c18bc3d96988444370fb1806d648fb6cc0db040d4add2a83b3e0a739ae0ddf",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "id": "lge-wa-3960",
+      "section": "infissi",
+      "sourceSha256": "2e0faa8bdd0e3d5b5721a99e19f2c287965d3a2f103913b6431d0277f01b5256",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2576",
+      "section": "infissi",
+      "sourceSha256": "1774e22e2c6f3cf71e34ca690d1304f6a961a35322f7e0820ee817b64beb2ea5",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3311",
+      "section": "infissi",
+      "sourceSha256": "d1e41e5935e2af53c6376021950b16409eab72647aa2a46ef525a5531596c4b1",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "id": "lge-wa-3769",
+      "section": "infissi",
+      "sourceSha256": "fe7485275a1b52d9d1b711010ffdb40500e5ef9d5ab86760cf0af3b152dd81f3",
+      "width": 828,
+      "height": 1234
+    },
+    {
+      "id": "lge-wa-1890",
+      "section": "infissi",
+      "sourceSha256": "c37d4cd35b205029c119de6c3f97dbb575cdea7644c32910f512a16e57242869",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0802",
+      "section": "infissi",
+      "sourceSha256": "5608a258d08cbfa1ad4bd418a3b703b6d1234c78f2ad0265885fbcb30b0d4ab9",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3189",
+      "section": "infissi",
+      "sourceSha256": "076d1ccc9bc329e1229f67e8fed16dbb587858298a7186b159c26acd395c5534",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3826",
+      "section": "infissi",
+      "sourceSha256": "ce42793216f9f097d116e9948c803222875eeb18945e079e146c4f431887ec40",
+      "width": 1290,
+      "height": 1426
+    },
+    {
+      "id": "lge-wa-1731",
+      "section": "infissi",
+      "sourceSha256": "aa4d25c9ae7e461fc655a81e7df85e3c45257ab71ec4ab950feb5d09e40ca141",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0628",
+      "section": "infissi",
+      "sourceSha256": "9da6b589ee1475e81109de8b05fb5eee693bf5b9274305fee0919c2122b06aa7",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3169",
+      "section": "infissi",
+      "sourceSha256": "f7dd3a45e56545dc69d31b932f2e0188ce944c3d45640fcf595f8f5c7fd13530",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4220",
+      "section": "infissi",
+      "sourceSha256": "9475eeb949d29be1b3a1accc6812cb1972afd2079bf4f4ac865c6beb63376f05",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2788",
+      "section": "infissi",
+      "sourceSha256": "89f813a55df99e5630fcd0bdc3f9242a2e05d14493f1daf0f73c093fc6ddff51",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0051",
+      "section": "infissi",
+      "sourceSha256": "0b24ca14081b64dfbc68757f5c252f14a93e2c3bb7def912cbbce0d50698013c",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4021",
+      "section": "infissi",
+      "sourceSha256": "d5c753fc459381c85ede09e6a7d8cd3a92f89b94bd5a0d9b0b991e19f098b6b3",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2235",
+      "section": "infissi",
+      "sourceSha256": "0c7f516f8f909df732de5a71fe174d00515946a91afd3d32cdd8b9072577f3a2",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3499",
+      "section": "infissi",
+      "sourceSha256": "b2cec55a321fadbc05949f933b4774659ea49b62fe4487b34eba6e5e6894273f",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3951",
+      "section": "infissi",
+      "sourceSha256": "5e361d8abec809e01847c180560b93dbe8eeb91d99b6bea57fa3f8a16614eb2e",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2770",
+      "section": "infissi",
+      "sourceSha256": "8b7721957a08c1275009b0761010c26ff49ef2827e967d267db1bc2ae62c08be",
+      "width": 2048,
+      "height": 1152
+    },
+    {
+      "id": "lge-wa-0020",
+      "section": "infissi",
+      "sourceSha256": "7d1f6e0ffe243cff624cb86c1c6cc9589a3adc6f28ee871bca6fc4ca74216593",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3207",
+      "section": "infissi",
+      "sourceSha256": "1f68492980d1a613aadedc3e209d9d4e58467f7ba9d015bf86c23e6aec2472b7",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2363",
+      "section": "infissi",
+      "sourceSha256": "72a3a89329bab4370b49e95a898d8d11f58e207dc1216acbfbc121f565d8a2d9",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3568",
+      "section": "infissi",
+      "sourceSha256": "4924f60db646d6d48d58203733772da6b43f483cf5879a3f71c0231b19796ecf",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3853",
+      "section": "infissi",
+      "sourceSha256": "0ff244378d8af6e1bef184923fb91e6c55ca3ee87daf5f28a5d371b2a213ff16",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2763",
+      "section": "infissi",
+      "sourceSha256": "5309d47ffcd294e33f8d36231f0c6f038f6f149f906135a00d51b0bd2fd2969e",
+      "width": 2048,
+      "height": 1152
+    },
+    {
+      "id": "lge-wa-4040",
+      "section": "infissi",
+      "sourceSha256": "fc1973fd181f41e28bec427b06e629b5d7ea9adee6e308f5f25d66ac85f6929e",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2003",
+      "section": "infissi",
+      "sourceSha256": "4ea636664232f470c3e6e46ad1e5c32cb803a1cb8ba4b5a18b2c8b2e80faa01a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3272",
+      "section": "infissi",
+      "sourceSha256": "9dce18bf7fe589274ed7be42c72d0cd577defdb8f64fb40d8543d14e085eae17",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4093",
+      "section": "infissi",
+      "sourceSha256": "5bcb5ef5cecf60e2f50db33a13661cb0bdc7f656f295bb03dc8a83011a1a9aa3",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3577",
+      "section": "infissi",
+      "sourceSha256": "2b0394e3c45c2040c8ef20b8cb9f5d0b63fd5e19241eef02f9c70328a91351e9",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3989",
+      "section": "infissi",
+      "sourceSha256": "7ee781dff2b782db6570e4a71c92687265a690fe4e50b16c46a4beebb598a419",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1764",
+      "section": "infissi",
+      "sourceSha256": "0c6099cfd8a5850c4f14fb9f0004e6895d845b3e166968d79037012776ddf168",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3618",
+      "section": "infissi",
+      "sourceSha256": "baa6c495a82bfd087aeb6c655ef3cdfea6179e405f7110602576fcdfffc18f17",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3802",
+      "section": "infissi",
+      "sourceSha256": "9827a7e22feae49c16295d5b9cc3800e87d8c7378389809389b89149161f8c2f",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1967",
+      "section": "infissi",
+      "sourceSha256": "1b63eab91e2b276936731b4ee2bd2ad87cc8c244e6d88c824fa6f091f0afe974",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3077",
+      "section": "infissi",
+      "sourceSha256": "e2a8100ac08e0756c1349e3842ed266a5fca2ae577b8a3676e547af0d78a5f9b",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2376",
+      "section": "infissi",
+      "sourceSha256": "402c1d205b7eebff3d3518f1d4f255c2516fb63840b33eae6e4d28bf4c65865e",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3596",
+      "section": "infissi",
+      "sourceSha256": "26b1834a68f3642c131bf1d16ada2a5965cdcd323aee25b62da2bd90dfd5a242",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4109",
+      "section": "infissi",
+      "sourceSha256": "1c893fe3b1161a4714ece886a24f27e7cc33d51c3444fb4f32e02faead2c6b42",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2727",
+      "section": "infissi",
+      "sourceSha256": "ea7028a24eef589736988841588acd4f04953843169df91582552f0d874e1e96",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3249",
+      "section": "infissi",
+      "sourceSha256": "9a2a84e723343d1fef27c864ffd56ba394c6179d3ed7dc631a0701fa12ec82ec",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1413",
+      "section": "infissi",
+      "sourceSha256": "42857a3c67b44c25e691c6c55b9c0feab480a5f4d154afe7aa51990b73eb79dd",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1551",
+      "section": "infissi",
+      "sourceSha256": "7e51b18c386a1f217419bd1b542d0515b2360de09028637211fe787057f26363",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2774",
+      "section": "infissi",
+      "sourceSha256": "193b197efb8f91769726a71370c42c06dc77b3c66f9b8020c55ed65441f46840",
+      "width": 2048,
+      "height": 1152
+    },
+    {
+      "id": "lge-wa-2649",
+      "section": "infissi",
+      "sourceSha256": "e7729d33c9fb36ecaab9c1d0d575cc0dc9037d62f78826f48cb0d8c8da51ce39",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1998",
+      "section": "infissi",
+      "sourceSha256": "d87a17c611608dfbfdec139f16005059f65151524b460d6d3a967b2944c37170",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3717",
+      "section": "oscuranti",
+      "sourceSha256": "38129d92b263cc1a1b5a059e254817212b353a72d731d84ac2247dc206f770f5",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-3929",
+      "section": "oscuranti",
+      "sourceSha256": "3a356f3f69bfc0bfa26c97ea7c9908b436ad9d5359fd132820dcb1bbde1c8dbe",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3495",
+      "section": "oscuranti",
+      "sourceSha256": "a7eb3d667401ea93b5cb54e7b3b52a68f3ed6e62cc791ab22e0a9b358041605e",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3956",
+      "section": "oscuranti",
+      "sourceSha256": "5e667e1bab3b8155f33e2c26b6ce85af0ad7e778ea80f4e3c24afe7290f0238a",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2511",
+      "section": "oscuranti",
+      "sourceSha256": "b1439c15cedfc8dfc745fef35bdf0c7b77a77d9b6eb8541bfc2eaa0b43ddf317",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2936",
+      "section": "oscuranti",
+      "sourceSha256": "1491b5e41d2ae631ffb2b154e8bf9513454c3ea22112db6efbb8e3b29d1ee3a1",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1659",
+      "section": "oscuranti",
+      "sourceSha256": "cef7124e0d0cfc93ce376de404af5088588678e049494768caaa5ac238e648b0",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0368",
+      "section": "oscuranti",
+      "sourceSha256": "697ec438af43c198016ae5383fdb78314519703147f326b8228be547c91d8547",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4023",
+      "section": "oscuranti",
+      "sourceSha256": "42ca8dae42f7961e38cac5131698b89345d9025253aae004b6ec6feaeaf76195",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4115",
+      "section": "oscuranti",
+      "sourceSha256": "e7f1a16d4d27467706458da83e6523c2da63001ef8ae347d993069c092423351",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2898",
+      "section": "oscuranti",
+      "sourceSha256": "fdbc1b180eb4e95329397b5d585ee069a25fe9e35ad657d9764b3a479c307bc5",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1073",
+      "section": "oscuranti",
+      "sourceSha256": "e9ae52e4dbfca30e66f4c43478170c74896b2651d6d0248cf0bd75590de07196",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2717",
+      "section": "oscuranti",
+      "sourceSha256": "613639b214d78ff3cd5e524ab33ec92447843eb9226c8e01b31d843e8e754690",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1928",
+      "section": "oscuranti",
+      "sourceSha256": "59ca0e637732b1ec3ce9245ca7363e40bf0da8e9ad4fa7130d8f34f3b0139182",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1265",
+      "section": "oscuranti",
+      "sourceSha256": "4d8196c5ec3c9527ecd7774778598d3a924868baa54430225dba07f13242cb75",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3983",
+      "section": "oscuranti",
+      "sourceSha256": "253e89b8cb9da264af88ddc325ae8283397b6842bea2b86767eb40b1a300377e",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2816",
+      "section": "oscuranti",
+      "sourceSha256": "85126cd3717f1742850be66b369c23a7cd1db2aedc8c6527bd578cae178aa356",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4062",
+      "section": "oscuranti",
+      "sourceSha256": "42f4ce3d0c912c03d17d3c3b34c943adeab494b736fd70c6caaf773e152658a0",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3305",
+      "section": "oscuranti",
+      "sourceSha256": "412346b32a8e4bfb628d3a93664cfc98503d0ab7c5e250b1358d6121722ef765",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-3348",
+      "section": "oscuranti",
+      "sourceSha256": "312bcc217fec288d4058c9fad24a8157e9186c4ced34d635a5e0ec449318adfd",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1879",
+      "section": "oscuranti",
+      "sourceSha256": "fb1f4a5201467e0719b4272ac7bef9d111508a75b3b5497cfa12851d7d51287c",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1919",
+      "section": "oscuranti",
+      "sourceSha256": "bce1ca8e9a33306dbc48e7a64defbafd25ff7f316fb9e392707c9cf07722a12f",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1565",
+      "section": "oscuranti",
+      "sourceSha256": "4fbb405db4112a2332d77156e78d084ed0665a0d709db76452f4c35641266fd8",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3505",
+      "section": "oscuranti",
+      "sourceSha256": "50cf50f3b60dce8cec006de328f11fd19bb7def767f181348470570a3567af7c",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2944",
+      "section": "oscuranti",
+      "sourceSha256": "c4b83907d0c89e11307c7240abe89297c43deb90f368976fa3f040399a268b1c",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3496",
+      "section": "oscuranti",
+      "sourceSha256": "8b958e1e705059397a5290dd8c3b2d4d557072d1e2e05998da26ff570454b47b",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-0664",
+      "section": "oscuranti",
+      "sourceSha256": "8935083888cd9e820caa18e81587b1b5632b681489147c69588969b9053dcca1",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3906",
+      "section": "oscuranti",
+      "sourceSha256": "27f1a68e96eda622dad128ebebf6f6732348d0993c15697f875a6fdcbd318dc7",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3523",
+      "section": "oscuranti",
+      "sourceSha256": "fe0282ab7872fd396428bf9266c06c4247c42bbc08821c0aa72d0bd9e17c38f6",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0378",
+      "section": "oscuranti",
+      "sourceSha256": "497b3fd43bc03e807a60e732b635973b849ab33664046709297cf6812d237343",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0019",
+      "section": "oscuranti",
+      "sourceSha256": "41bf62463fc0f092076baa7de9f0ba359f8681472ed62e68ad1b4dc82aef4091",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0192",
+      "section": "oscuranti",
+      "sourceSha256": "225bf922c9d6f8ba53d250b0ea692a53a0d262b35f869e15ad1be12dd26e33ce",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3382",
+      "section": "oscuranti",
+      "sourceSha256": "280334cef9d25eeaf08b886e6bd68dcfbc91230779a92a79d7cce33228bda354",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0301",
+      "section": "oscuranti",
+      "sourceSha256": "23074a88e37f059a756fc4ee00b472a663f456a44cf05783a918b4281657f335",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2832",
+      "section": "oscuranti",
+      "sourceSha256": "2f520e31c24166044d3cf4bc79ff43f71a528ceedc06f437ab9884fa2a0c6870",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2144",
+      "section": "oscuranti",
+      "sourceSha256": "e2b773a1c11522656bc5b336d59613616a2f62ed0a524dd93cc7172e81dfdd64",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-3134",
+      "section": "oscuranti",
+      "sourceSha256": "7d5af39ad58d085f7f4f365fe453fdca653fd773607871eb7fde04afc9156d78",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4090",
+      "section": "oscuranti",
+      "sourceSha256": "ecf4d259349eb7740283256169f6f39ee767cb3c2ccbcc2b11bded8a10af6b18",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3936",
+      "section": "oscuranti",
+      "sourceSha256": "9a94602659bdad7f6d8459eac444f34be71ff3a1ba8ad78c15587fe08c48fc52",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1822",
+      "section": "oscuranti",
+      "sourceSha256": "75fc1543c77a68ca33984a720bf0d1de426ee5d2b9eac13f5e490398b962622d",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0213",
+      "section": "oscuranti",
+      "sourceSha256": "237aa750e4714295b629986eeff4229ea74db92e7a808941513af3c6952928c0",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2901",
+      "section": "oscuranti",
+      "sourceSha256": "46aea7b87c86f3152144c9f5d4b416f91602b481151f276b974f7c0c65f4d14a",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4230",
+      "section": "oscuranti",
+      "sourceSha256": "44ba4e1eb93b7cc45d54d06d2c3233bf0e3e79108c11a9d46f38d73dea9fa0ab",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2288",
+      "section": "oscuranti",
+      "sourceSha256": "fe5f17e9c69240d75a956070140cae83860a1dbe05774b33600c2c37252662dd",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0371",
+      "section": "oscuranti",
+      "sourceSha256": "b3715045cd7dbfdf76b54cf2bfaa029266beea493f23cb54d5c6ca05aa25f439",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2928",
+      "section": "oscuranti",
+      "sourceSha256": "0843ced242c7d43455d3411a36b3a247087ebdefbdee5aa2e16c1e4725f39cd6",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3967",
+      "section": "oscuranti",
+      "sourceSha256": "781cadabc8c0a2652d9253030900e3290d00796f47d042091e86e425b8860e30",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2025",
+      "section": "oscuranti",
+      "sourceSha256": "dae3f3f5a16e1fdbae8e2a552bbbe8ffdd072ff34af4a54e18c519404aca3782",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1069",
+      "section": "oscuranti",
+      "sourceSha256": "6e3f9b4db1e1d1bf4c14bb8fa45fa0ecddb556064d4e0f4a9e776cd8c3661e17",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3172",
+      "section": "oscuranti",
+      "sourceSha256": "354ca78d9d3413a9f2f85c5a820498a764e84c9724ca954d928f0666538458bc",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-3908",
+      "section": "oscuranti",
+      "sourceSha256": "94d64391fe08bc3a5dc746a0965d80018b4cbc7d0edd5c371214d88daf26b838",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1931",
+      "section": "oscuranti",
+      "sourceSha256": "8e3f47f05e222b0670fc5f4f0d9fd5c27aba6eeb0fb000dcadde4824c2def1d5",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1112",
+      "section": "oscuranti",
+      "sourceSha256": "b3ab5dde0a83e00de2cd1b2ef14951589a3e13f2aa151d7775037dc032f2f3c3",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2906",
+      "section": "oscuranti",
+      "sourceSha256": "12a367cef90e47debac4bf9e1373cdba1b41f5db3506df500fa1921c5f66cfbd",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3868",
+      "section": "oscuranti",
+      "sourceSha256": "a559d1235bfac0d72075f0242e00f678f7af12297fa961aad83aaee6bdb6e078",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2410",
+      "section": "oscuranti",
+      "sourceSha256": "cdc6b26813c1e1597560c0029fce9e4802566da55566d1250dfb4e58c0318ca4",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0339",
+      "section": "oscuranti",
+      "sourceSha256": "d5f12d7955d449fd01362e1a5f077c0a77b4aa160a0136fd6c52d875e8a2cc87",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3346",
+      "section": "oscuranti",
+      "sourceSha256": "15449a9e70b4c6213fa01dc325443d7b80bb45ca29bac36018309bc93c7c4242",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4129",
+      "section": "oscuranti",
+      "sourceSha256": "77550921b795ae8ab01a2f965b1d53dd1f03a96c4dbbe4b3280f43be818e9447",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2512",
+      "section": "oscuranti",
+      "sourceSha256": "c101cd95ec9e2315d071c0f6cf16c727a9868576e37f589ae7a0b1174c8c4575",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2836",
+      "section": "oscuranti",
+      "sourceSha256": "f8db3ad1ca8f2847a745314b54a65e426233663a1e666e25a14044bd1afae38a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3985",
+      "section": "oscuranti",
+      "sourceSha256": "58d7c31e67068ed17568ba1a62eacf5747e3338fd0f7d42a812647fd8dd10a8b",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2713",
+      "section": "oscuranti",
+      "sourceSha256": "34b9f83add0fdd60d2c3e5c1fe26ef6230eaef5779145f548d343e034cb0352f",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0811",
+      "section": "oscuranti",
+      "sourceSha256": "ee4cc58835882087548ed34fa4ebd9fed4d52158c9457a728a098f22b1a1c25a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2933",
+      "section": "oscuranti",
+      "sourceSha256": "418a3eb96f587c854361bb965dcf8845854a1c8fcb03975712ad69dc095b7e9b",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4075",
+      "section": "oscuranti",
+      "sourceSha256": "c6ac2aebf5412a75a209c4ac5b0b1caca6da19ea2ea218f1d28b883148325324",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1880",
+      "section": "oscuranti",
+      "sourceSha256": "e8d88723841115b75d40151ae8658780dc6e1345705a89a1c23ca1f0bc203602",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0470",
+      "section": "oscuranti",
+      "sourceSha256": "bdbdbad090a1df4cc928788886b0371c56df9553c609f0e57177520de5ffad5e",
+      "width": 575,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3503",
+      "section": "oscuranti",
+      "sourceSha256": "b8d7fe4746e5fe5ca4210ce1e714ddf0b8eae0e1073be8f2aa2ed5bd2dc7e62f",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4085",
+      "section": "oscuranti",
+      "sourceSha256": "68f8c67139e4d2cabee1282d41eb30f23cc267e60f164aa1f8883ae0a8b6f0f6",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2632",
+      "section": "oscuranti",
+      "sourceSha256": "5642403ae4040e24caa5e9518e769cd02b5713e5a5a28d319e841091e2a29014",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0220",
+      "section": "oscuranti",
+      "sourceSha256": "46240a8024bd2d9cba06aa6197e4ee75ef7c86e3dfe6462ac9af567a1655df9d",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0380",
+      "section": "oscuranti",
+      "sourceSha256": "7013bec13b6eb2c47095d114680c7f5eb71946aafde7d990832a89be20d1bff1",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3149",
+      "section": "oscuranti",
+      "sourceSha256": "d36533089df5cee227afb5ed683c9ac6b9b2610fd7f1a39fe504b893ebf329cf",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2352",
+      "section": "oscuranti",
+      "sourceSha256": "41c94a430557b04bba3f3ce7049aa62174398a679b4715876cf38d44f697e979",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3338",
+      "section": "oscuranti",
+      "sourceSha256": "082b7f768af00254ce9e2a9dee068e2ff82dbee596611981b90a37aef9f12328",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1664",
+      "section": "oscuranti",
+      "sourceSha256": "5cec1ce4733a78ddbd5a65aec5fd2474f82e94af7fbce657cfb60d233e8c90c1",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-0444",
+      "section": "oscuranti",
+      "sourceSha256": "16b726db372c56cb309dece052b445daf146b530c22af5e76de3b000b4ec271e",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2800",
+      "section": "oscuranti",
+      "sourceSha256": "22d5b27616e20155779097dbdf02ceb7fecf2d8689b262eef8cf2abd58aa3e99",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3144",
+      "section": "oscuranti",
+      "sourceSha256": "bdc126e23f56971fbdd2b868281a7562b8cdf096d9938fde0e422363b8570946",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0275",
+      "section": "oscuranti",
+      "sourceSha256": "9a291a98af6bbb8d95d4d1059e6984a15483e4bbfdbbd5be74463b57eabf03fd",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3512",
+      "section": "oscuranti",
+      "sourceSha256": "c4c95bb4af9d89192ac9c2cd4a35dc54eee777b9ea6c852f3b30bac9df826fa0",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0944",
+      "section": "oscuranti",
+      "sourceSha256": "2de90cb5317b23b250f20696c4b21b665a9bec7864cfcc460a1f12c14b29dbe8",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1963",
+      "section": "porte-ingresso",
+      "sourceSha256": "c87984c466c4b1fd052ac82c566b921750b0da096106587c89196c7cdfc45578",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3117",
+      "section": "porte-ingresso",
+      "sourceSha256": "966513f4f6104e5f85a5498145f19b0f29c267e4a96f381c683e6f240869c1c6",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4326",
+      "section": "porte-ingresso",
+      "sourceSha256": "1059bee823a07c127e9cf6238d8cabc3794b79128341850110cac066ead8d373",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4054",
+      "section": "porte-ingresso",
+      "sourceSha256": "e71d4d5a4abc269d1297181b26e4bd24cc196d7e549a66b487f56cdfdadfb3ce",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-0196",
+      "section": "porte-ingresso",
+      "sourceSha256": "9eea47ca57c4820d77a5bb5f062a8f21c9dd7c36ba2df9270ce9cbaf7c4b7603",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2674",
+      "section": "porte-ingresso",
+      "sourceSha256": "e26ba20f6b8dfa8920f9c90a52c90b2c8f8751fd4cbdc7cc83faa5ba7bc24735",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3159",
+      "section": "porte-ingresso",
+      "sourceSha256": "aa5569d31ed99c47a02799d1682ce228a3755cd54e3775996703f011199d8a52",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2784",
+      "section": "porte-ingresso",
+      "sourceSha256": "8a5d85d59e15c3858c6d1c0113ebe6280e3fbc23dd74d840eb479777bd0cdbb0",
+      "width": 1152,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-1959",
+      "section": "porte-ingresso",
+      "sourceSha256": "091ed6d27e33ee2310c9daf1b5b5657204bcc4fda5443696be5cb025ded62e28",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3521",
+      "section": "porte-ingresso",
+      "sourceSha256": "df2d1dd4db4a6e584728df6258f3e600fb32e021d5c8d5ee9b3112517a272db4",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0091",
+      "section": "porte-ingresso",
+      "sourceSha256": "9aa8cedd5df877f2203036471034d69d8ed31eb82b7b5f3074b307aacb3d77ef",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2805",
+      "section": "porte-ingresso",
+      "sourceSha256": "a7fccb8c6766c19892f209c3b44e620b77f56cf8b353682516f149e1a87343ac",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1586",
+      "section": "porte-ingresso",
+      "sourceSha256": "c5dfb932957e154c9969fe38115527636f381f9075052a3f07fffc2616e72605",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1736",
+      "section": "porte-ingresso",
+      "sourceSha256": "c572fc5b59be5c9e891d39838e807e404f0783999c9945711209b56d2bcb7475",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0915",
+      "section": "porte-ingresso",
+      "sourceSha256": "2e97c17decdb1f57a0ec5baaf9c34a6a4f2cd2f2bd0860db61049259405c113b",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3381",
+      "section": "porte-ingresso",
+      "sourceSha256": "5e2506bd46e6c3cdc712c205a04625c1fb1e6acdd624fd68c3803bf993bb2166",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1003",
+      "section": "porte-ingresso",
+      "sourceSha256": "caa1dc5bf3df08b7b3315e3f03cb037e94b8d4657ace5941fd4d4ef726b4573a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3121",
+      "section": "porte-ingresso",
+      "sourceSha256": "b4f6f6db0b0eb01e92a70c1f63453df3245012e7e8e757506a723e3d8290f35e",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3823",
+      "section": "porte-ingresso",
+      "sourceSha256": "e20eebb3b275cc3215eebe9e878c640cd5e9453abdb9325e5772be407690ce38",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2016",
+      "section": "porte-ingresso",
+      "sourceSha256": "de3a315b1425103ef0d02f448ae5c21de116acf682fa9e9cee225adda7e004f6",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2291",
+      "section": "porte-ingresso",
+      "sourceSha256": "7089ec02cff5a520f61173fc2242192c8abf4007e1db337dca7888be409bbfac",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3206",
+      "section": "porte-ingresso",
+      "sourceSha256": "545e23502321e119e124b19495888f9c4e862d928cb58f540974bcb0c79f5b85",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3849",
+      "section": "porte-ingresso",
+      "sourceSha256": "87924b5536fbadb4351ab1b63b20df8af9f66213949f8e3dcd7936a239dc609b",
+      "width": 1152,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-1955",
+      "section": "porte-ingresso",
+      "sourceSha256": "6f7523769bfec29f695176364430d4df590cc0d0dd107d51fe4769b3cb9e6bb1",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4231",
+      "section": "porte-ingresso",
+      "sourceSha256": "9e98a1cfbf36c9a4e55afa1a69d3f5424f0b48d44c05ef8e85432ba867c34441",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2825",
+      "section": "porte-ingresso",
+      "sourceSha256": "af6baf0cc097a46001048296b17c1c55da1028d660b6cdc8469cd87273f3a57d",
+      "width": 553,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1877",
+      "section": "porte-ingresso",
+      "sourceSha256": "d3a527d522f7925638bba8160190cdd7eac2126ae57a750d643a72bfa382d793",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3250",
+      "section": "porte-ingresso",
+      "sourceSha256": "aed1ca141c1928223ed95151633e4c5c0c6ee9959fae609f2783f5a637ee6337",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3703",
+      "section": "porte-ingresso",
+      "sourceSha256": "31b6127746e1e8c835083b60b2dce70c8cf0ed5d69776ab36f199ccf50ad9ae4",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0567",
+      "section": "porte-ingresso",
+      "sourceSha256": "71e586ba808eb0037b34af7fc631d00a626b666740e7069761a123f707277760",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1655",
+      "section": "porte-ingresso",
+      "sourceSha256": "6b1ca409a716c6e683631a9bf24c3e9cb9af395df8c96abc6bfb27ae14e3512a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3875",
+      "section": "porte-ingresso",
+      "sourceSha256": "5afeeac0952054dfcd1a616d351e27b1d79720aaea9acdbe0848323f9e2f50ec",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2583",
+      "section": "porte-ingresso",
+      "sourceSha256": "519c49f07958e5bc16fc740cb4a56f9349fcda11a9399d2b73844f331906a296",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0715",
+      "section": "porte-ingresso",
+      "sourceSha256": "92d7e0b9cfd675fb65b78327bc8e2e5d4240ca53a680f4f8832597d68b92c737",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2821",
+      "section": "porte-ingresso",
+      "sourceSha256": "14a9302a0d067f4d6e9bb2a982cea00db5895b3f1904fea1473925535816e16f",
+      "width": 1152,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-4047",
+      "section": "porte-ingresso",
+      "sourceSha256": "272c577bc0a185fc1215cc2fb25c7bc573a3ed3082fbbbd91bc3e117dcbb5d8d",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2072",
+      "section": "porte-ingresso",
+      "sourceSha256": "b2a5c6b1145c0e8ce055f155ea5cb5bd7f3a8b977a9e2b26dec40ada4f428caf",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1207",
+      "section": "porte-ingresso",
+      "sourceSha256": "149135d0b92af33d5a25047980fbba760554627368fc31ec0d42588c342c78e1",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3692",
+      "section": "porte-ingresso",
+      "sourceSha256": "d545ac85f4a5bf302e1dd755ed1fd11d38cb8f748967483535b07dbc83bd3cfe",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3791",
+      "section": "porte-ingresso",
+      "sourceSha256": "9d0a4a27e6f0b1156603bf843689fa660aa1fca8cdb36bb54e12583b3ce17d11",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1793",
+      "section": "porte-ingresso",
+      "sourceSha256": "20cd58edea6726e10382802ba70717470b0e61e0850edd3d19fce5aff66e6b2f",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3118",
+      "section": "porte-ingresso",
+      "sourceSha256": "f2a92aedf666491a69ed1a5ba3a70f0d859982363c5b2c7687baa9024d402ef9",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4362",
+      "section": "porte-ingresso",
+      "sourceSha256": "21df42778070ee8d42ecf7a663a8763806a66ce9f816a732eb4bea518fc75af9",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2744",
+      "section": "porte-ingresso",
+      "sourceSha256": "22912e8207ace1426a2526f1bc83c49714be970ce8672549cad0b272e70f70ba",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-0197",
+      "section": "porte-ingresso",
+      "sourceSha256": "ae64671b3de815f027fc9e9aab88a28507a03d13e567dba6acc8df7564f48287",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3385",
+      "section": "porte-ingresso",
+      "sourceSha256": "254a96e11787418d08a95f3a33e8e934dbd94955465c5d3432571d5b4297435b",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4235",
+      "section": "porte-ingresso",
+      "sourceSha256": "054c66490d3f0fb46a32e07a6dc964800780e2cc6d83cae7ae6d3acfe0d8088c",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2603",
+      "section": "porte-ingresso",
+      "sourceSha256": "30241cdbd9baac5698eeb172649bc519a0d49da08b24f3b1334d8b952844423e",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4288",
+      "section": "porte-ingresso",
+      "sourceSha256": "8e1385ddb2013a5d5177f7ebc50d6f4c3a99f329f1b01c69024eaec34dc6369c",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2294",
+      "section": "porte-ingresso",
+      "sourceSha256": "6a20cb591454d6fa7a5c5154127863a0e492ec966b3b1b7829d30006f6b511fd",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4349",
+      "section": "porte-interne",
+      "sourceSha256": "b14536cb5680da8027b39b648b00ea6c0227268f3256e53bc2c95cd6b51a227d",
+      "width": 1064,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1949",
+      "section": "porte-interne",
+      "sourceSha256": "1921c2f57ba80611a1a7e0ba515b7c0e8cd7a6e16b7a532cfea057f6504501d9",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2216",
+      "section": "porte-interne",
+      "sourceSha256": "85d3efb02a72bfc1682fc2ca6bd6cfe4f9f0b3ffb38cdbf5014002d9fc2edd43",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3313",
+      "section": "porte-interne",
+      "sourceSha256": "a2f16d765368af8afc3a3f1b13a2c73575668d580c07fc42c84e330d92889796",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "id": "lge-wa-1012",
+      "section": "porte-interne",
+      "sourceSha256": "abb81f00250b42f10a77a2e1ded69913e5f741471f4cfcf965fc34832a14c409",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4302",
+      "section": "porte-interne",
+      "sourceSha256": "48e83fa32f55060641922a6e4cb194fc6acae18e61385ab4985c292832ec51a8",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3910",
+      "section": "porte-interne",
+      "sourceSha256": "7e895c7987e56202d1aa18021978b495e44da30190dd1934807631b7d6b852b2",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3240",
+      "section": "porte-interne",
+      "sourceSha256": "f05e56c2f1b9c0f1ae6f82db2df90b3f1fe3f068681ee3f115f579e8ad9e41ae",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2668",
+      "section": "porte-interne",
+      "sourceSha256": "48e8fac9a10315b8d84ba3a8b2ce621492d3857ca8247459b3feb3e501859677",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0013",
+      "section": "porte-interne",
+      "sourceSha256": "d98fff0cf53465dd1ce3184307ec17aa3578eba6f5d328a036388df03a7a99c8",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3208",
+      "section": "porte-interne",
+      "sourceSha256": "72f39c2f807853005fdc42578bb06356ea7f555603eea1b439243a5dbefadeb2",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3622",
+      "section": "porte-interne",
+      "sourceSha256": "8f0a9f8dc613034825a1b320aca1777cb9c658c617ac1d715cf62842fe0950e3",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3892",
+      "section": "porte-interne",
+      "sourceSha256": "2b6c64ca95bf7e8f5cfc79246af4e205fb9e6325a4487ba79d74c55980230860",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3830",
+      "section": "porte-interne",
+      "sourceSha256": "2c3f7ea8edec3329dc2657cd973e8a049af4008ecf4b07af7c4c839ed201ad3f",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1531",
+      "section": "porte-interne",
+      "sourceSha256": "6e8539bc4a8279eed5ea3b74b8c9622fa6b9ca2f1bdb310b936715791fa3b6ab",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1091",
+      "section": "porte-interne",
+      "sourceSha256": "127765309af7c2f53109ed28a60cf90ddcc57cf075aac93740fa27a10098ecda",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-1552",
+      "section": "porte-interne",
+      "sourceSha256": "d52a6302a3dfedfe0d9e38530ba73d0ecb41ae2ac16a1dd93efe69457e5f487a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1717",
+      "section": "porte-interne",
+      "sourceSha256": "1b5a9dbba97152f3c5c038fdc1ba67c52dbaface0f492ee1f1dbeca8953670c0",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1554",
+      "section": "porte-interne",
+      "sourceSha256": "600bf220a94183ca4041baf8cb5158be59a3e68a47a96c84601660d1a22edcb3",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1006",
+      "section": "porte-interne",
+      "sourceSha256": "622365730ba479da574f39f9f59c59ae8dbf1c3b507d63f4aae7cb79e875d264",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0920",
+      "section": "porte-interne",
+      "sourceSha256": "5a119f21020799d88a24776f6dc25e7fc314be58b8cbf53c1b0f1f9ea490506f",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3685",
+      "section": "porte-interne",
+      "sourceSha256": "75baf4348539f47760fc55ce5fcfbd88043b7e9d8ad576187a3dd60c17f38efe",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0165",
+      "section": "porte-interne",
+      "sourceSha256": "e4f6ef1df1c22677500b96a304280fbac293160b35a1cf36284ddaee9aedf280",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2218",
+      "section": "porte-interne",
+      "sourceSha256": "104145371d71adcdeccb085b5e594dc5e331df22ead48b4637f32c93492d7ab5",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3833",
+      "section": "porte-interne",
+      "sourceSha256": "e403c08ffedbc04c997f250d85e30520576f3f3341b7541cf99780a35037b04e",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0511",
+      "section": "porte-interne",
+      "sourceSha256": "def7a58d11e1d9d25e4cc9eb4221088fd683ca7d272b87c4e7d7240c2a4d87f7",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0027",
+      "section": "porte-interne",
+      "sourceSha256": "603d480f482e59659704f29f0e45b2b01ec662b9228f303de801a76a8b96dd1e",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0015",
+      "section": "porte-interne",
+      "sourceSha256": "3fd3fb8563a85b5c0481ef9b3edf854dac39cfc1974c268142e6e65afd38abc6",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2364",
+      "section": "porte-interne",
+      "sourceSha256": "d4e1cea41824ff04309043ef99a544c7f33d5715182950235340d34bd66d2a69",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1776",
+      "section": "porte-interne",
+      "sourceSha256": "3d1a485403932394a73b025df6728c75213c0f32c533d6f0bcefda22ef54658a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4319",
+      "section": "porte-interne",
+      "sourceSha256": "f71faed0fb39aa33e14bdae632163ac9b79569c4d6f9d26fafaafc610e209b61",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0753",
+      "section": "porte-interne",
+      "sourceSha256": "56fe370cdf4ac1a9b290269e13748ad8338fd64c27b91ccdf35672a91fba4af2",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1007",
+      "section": "porte-interne",
+      "sourceSha256": "c4d27754ba894fd824649d29776d336cfa0cb9fba28e8d7e5d602c90cb586bab",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0053",
+      "section": "porte-interne",
+      "sourceSha256": "34b79c6da58c6404adf188ab1f8e687f92b57efd607802153690b922f8f12bde",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2370",
+      "section": "porte-interne",
+      "sourceSha256": "955e4e4ba4cf2fb501d6b812a271c4a48679a8bd49a443d06836d2ee9efcd72b",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4368",
+      "section": "porte-interne",
+      "sourceSha256": "070e218836028fa7d8c406f0c70d1e7e09b1f180d8a7e0010b78c4a9d9d7acf0",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1724",
+      "section": "porte-interne",
+      "sourceSha256": "f2268d2985f17cde0432e88e64dc8206b51558545f1de3782019dec802854aaa",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4345",
+      "section": "porte-interne",
+      "sourceSha256": "e34dccfb92cafc609c846cb44871948d0afa6af6a8ce540ffa261c9e06208d8a",
+      "width": 1200,
+      "height": 798
+    },
+    {
+      "id": "lge-wa-1375",
+      "section": "porte-interne",
+      "sourceSha256": "faa2153a4382e8a4379abdbf63b5c5d38b294ff89c44ea2ad090b17cf3b61d54",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-0518",
+      "section": "porte-interne",
+      "sourceSha256": "9462a6731295b6b535f163f0ff4fb257bf2817fd8463cac1137528777e92c0b6",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2842",
+      "section": "porte-interne",
+      "sourceSha256": "13a251d988087ba3fe199a779b5421b8a92fb9c4bf01ca2285aacb662ee88a66",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3944",
+      "section": "porte-interne",
+      "sourceSha256": "d336b83c418126db41d9c24f90b37053aaac0ac99a1180f495a36ba03613a736",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1944",
+      "section": "porte-interne",
+      "sourceSha256": "d69eace7428afe7114bacaac9d738e858c70e0b11a4d79e4d43daf85b1ac771a",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0478",
+      "section": "porte-interne",
+      "sourceSha256": "ddf76a8f5bbc3dc8974216669448dce8ffc82b41781d8dd9320c5d0341ed0ed2",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "id": "lge-wa-3620",
+      "section": "porte-interne",
+      "sourceSha256": "1526417d7524273ae737838355f482c6fcc9b3a57258cddc56d8875167006c64",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3870",
+      "section": "porte-interne",
+      "sourceSha256": "ad2b0e0c94912a20907c5936d730e2ec3bfff3553873b4c9c873dd84e0c866e1",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-1543",
+      "section": "porte-interne",
+      "sourceSha256": "04c58484e33517801e8537d422151430bb1e67e776f4a47cbe0c3944b6d17338",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0282",
+      "section": "porte-interne",
+      "sourceSha256": "a540424c23f7cc566a9bd173cfd238863d3488817ed3706ffd5a1a330e7db4db",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4342",
+      "section": "porte-interne",
+      "sourceSha256": "527a41ba46d5a7631bd080e05db6535e820cfb23881786ce2474a14b70c3eb3e",
+      "width": 1200,
+      "height": 798
+    },
+    {
+      "id": "lge-wa-1722",
+      "section": "porte-interne",
+      "sourceSha256": "455c83722f4e90baeebbfde586f9c08016cde062da8c85893f8d178c83045f78",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0030",
+      "section": "porte-interne",
+      "sourceSha256": "d5f703bc8e6f8332782a4a766dbc45cf6880da860a12204593d108cc5df9c2e9",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3242",
+      "section": "porte-interne",
+      "sourceSha256": "444ab879946d5beee99043c077cacfd483c1c7dcce5fd20b81bb006f27180a8b",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4083",
+      "section": "porte-interne",
+      "sourceSha256": "eb331969e7f5d0751d1ea415f51f6315976804a556a6cd1bf27b97ce4003cbf9",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2798",
+      "section": "porte-interne",
+      "sourceSha256": "0e3ad4d015550a0d5794b18238a2ea7c1bd87298f255a9d3fb9264951c7812bd",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0141",
+      "section": "porte-interne",
+      "sourceSha256": "510933b31811e4352ae09edbf9675e79d528708b63364f66b883ab5bdce5baf3",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3891",
+      "section": "porte-interne",
+      "sourceSha256": "da93462b12e2a941327e4bab7fb778402e30f6cbcb8d8d6030e2c333169b8714",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-2504",
+      "section": "porte-interne",
+      "sourceSha256": "3242e2dd90fa758b4560d610155f033c331a5b5f695be4c55414dc94653d3ac0",
+      "width": 1152,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-1324",
+      "section": "porte-interne",
+      "sourceSha256": "2f8f4e08fbcec3dbd0e60acfe1c1aa94a39280a417132f943110407feb334b20",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4321",
+      "section": "porte-interne",
+      "sourceSha256": "b01e2479614482525bbd70edfe275ac52197d6238c7b4306d34928fe760a1412",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0639",
+      "section": "porte-interne",
+      "sourceSha256": "f9100d8b358d96d0aa608e738d3e88d20e646b10bb4137f687d29e31ddc1a1b6",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0033",
+      "section": "porte-interne",
+      "sourceSha256": "c7efe0ffbc165405731bc4b193a62f68c17fad3cca7625dd052a2f8bdbf5d375",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-2667",
+      "section": "porte-interne",
+      "sourceSha256": "445455d8da09178e347eae5bc65d43229559c8e773826ac0c8d949ecf7c0bfbe",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0023",
+      "section": "porte-interne",
+      "sourceSha256": "3becb99abe9d30a01bb45f2333b355706b6c22ac7743d16450d41b0f9ce7a436",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4177",
+      "section": "outdoor",
+      "sourceSha256": "84ad95d6e4feab9959045aa5ddd0038d7d3c43baab8410bcfb905bc9f07d10d4",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1055",
+      "section": "outdoor",
+      "sourceSha256": "c52e5f58396cf179fb83de60118681352e4bd6f1f52daeecbc1a77722dd90935",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-0729",
+      "section": "outdoor",
+      "sourceSha256": "006e8244ce759931c20a6b00e2c5f59ab2e627d501a64f650aed29eb619858a9",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-0581",
+      "section": "outdoor",
+      "sourceSha256": "742a1f2cd6af0ddfb82629c2ecc42c638e3ddf60efa7a26297bfed0826e5df75",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1742",
+      "section": "outdoor",
+      "sourceSha256": "159a5adb674e981835f9629926692f5840c16b7cf254cb1eb29218909556c3f6",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0828",
+      "section": "outdoor",
+      "sourceSha256": "7cdf9fdc41b5992590c19a0945ce475b0ddbb1a495a238a4f766b3d15b6e0465",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2541",
+      "section": "outdoor",
+      "sourceSha256": "bee59273ec4d570438959e988bf0a7ea5abe5b05374cdf4ee4cbc8133822d8be",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4183",
+      "section": "outdoor",
+      "sourceSha256": "4fe8420bf4e5e36165e6b513f41e6d931bbd108537af1153635492391fd858c3",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3546",
+      "section": "outdoor",
+      "sourceSha256": "8b3e53559ab7b6ae5c39dec3a6bc480b7ed17046d75b8e43bf6d7e99f7b8b68f",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3393",
+      "section": "outdoor",
+      "sourceSha256": "5b6dad389e2e482b4e2bf21e662279f7bc238e3afd8c97ec53b2f9614f06874f",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4204",
+      "section": "outdoor",
+      "sourceSha256": "bcaabb7d5308f70a2cc5777602313650453a4b296d2861dca55201547acb1235",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3922",
+      "section": "outdoor",
+      "sourceSha256": "1dd76a4f6f8ea6e94dba64d66b2a034687d6527f867673210623a87afe3bc57d",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4163",
+      "section": "outdoor",
+      "sourceSha256": "2433ce67b5597caa59ea3044c3d23a34d2d32b46d4ff7c09615ffeb36851ae5d",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1318",
+      "section": "outdoor",
+      "sourceSha256": "888dc876a3da147cc65d0e3c5bddf6d1582110981c75157278157f67a65b9cdf",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-2655",
+      "section": "outdoor",
+      "sourceSha256": "3121f4e66657da263e322a3eb9165e0444ebda6cd41119ed29ba64ab941962e2",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-2007",
+      "section": "outdoor",
+      "sourceSha256": "280188425121c941a73442c1839bda806a2c509f695a180ca9aa13ed5b6958dd",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2683",
+      "section": "outdoor",
+      "sourceSha256": "b3c5130043fc591bb6d14c769f95741e4ceb738b5c84353a17da915c65ec8ca0",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4057",
+      "section": "outdoor",
+      "sourceSha256": "1c176c095c91ee9834de3d3bf6755b882c7e6ca492d60b40a5042397061fd5ac",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4104",
+      "section": "outdoor",
+      "sourceSha256": "90cd358e5f90939969fa6a941980efc3d37c6f977e3b3f9592412f0805fa87c1",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-0593",
+      "section": "outdoor",
+      "sourceSha256": "a00c1cb3125dadf2aed9c119f318ed9a9b6332abb53b58756a8e917630fccb50",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1274",
+      "section": "outdoor",
+      "sourceSha256": "e5eee47879d2ecb5e3adc5c1478de6d92f1802059492a17e2efd1146b3032ac9",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-1202",
+      "section": "outdoor",
+      "sourceSha256": "f6a58a357339396fa55ed84c27dcec590e915132876d173c5afe18ec1b84b312",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-4171",
+      "section": "outdoor",
+      "sourceSha256": "06d04ff23c5fb0bc05b8a20aadbc366a0fd7f06b15ac8c29e868aae93a5a75bf",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4165",
+      "section": "outdoor",
+      "sourceSha256": "34f46f039a9b711c531f3533de5387b64328aa8cd9aa75900a0c7bd9f9f85c2e",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3225",
+      "section": "outdoor",
+      "sourceSha256": "8e567827ebb5aae063a49c5059ac1c045bb09e5420317dcb85a0910c56bfe87b",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-4268",
+      "section": "outdoor",
+      "sourceSha256": "92d01c80b9e9af9e135e4ca43bb4016826c9de055f673c7020e1766a20f6093e",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-4194",
+      "section": "outdoor",
+      "sourceSha256": "4e2d419db888066d10c46659637e2d337b5cdb6e8fa078329fb9445c3f8c928a",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-0046",
+      "section": "outdoor",
+      "sourceSha256": "dbc1af0198462b8be7688287a8f14a43badba34d67c842f84c317dd50910a9f4",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0129",
+      "section": "outdoor",
+      "sourceSha256": "6fe2c36ccb2255f8c9e31d9e4c886b08aca1c96cdfdb0f13183b293fdc5be613",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3226",
+      "section": "outdoor",
+      "sourceSha256": "fa256bc7150afe5dfb81d774bae71c5cf62118875024d1c59422e26f9e52ad32",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0682",
+      "section": "outdoor",
+      "sourceSha256": "a2913e0bafb9ae8024fde0d5d81a26d153e0008c9b5ec548b4beacefb2411fbf",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0635",
+      "section": "outdoor",
+      "sourceSha256": "24c066116768a34f7f358709bdd5bb9a4c6b65ff02b87236cf5c5c926a0bd814",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0123",
+      "section": "outdoor",
+      "sourceSha256": "eb08aaf433bccf8380040ffaaedeb7265dd849b3a178b171bfb561c2b04407a4",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-3998",
+      "section": "outdoor",
+      "sourceSha256": "85c5bde5852d502330416c8fe53abcef70dcd8ad0678188356e79c42a1497068",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-0737",
+      "section": "outdoor",
+      "sourceSha256": "e40d0b6f1a84768b68f59e6a36cd2856c676bad48e15ffa0e06b3ed655f5f1e4",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0781",
+      "section": "outdoor",
+      "sourceSha256": "2b5787e5251ec6b62b94da62fa3adace873c97b804fa550dfe33e8c73c54c603",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-2323",
+      "section": "outdoor",
+      "sourceSha256": "ae3e2d326d8baee257360197fcc03d33367c6688b5132bd8c8737100683c1709",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-0264",
+      "section": "outdoor",
+      "sourceSha256": "4a1bd89871fab4814b004763c96066e2286ecef8c5c7fcb2b3c0f4f47f7c0d28",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-0235",
+      "section": "outdoor",
+      "sourceSha256": "16f505ee3b6854032bcb924f2c4e510be8b513965a98b5dd8581ca2c90a6fd41",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-3694",
+      "section": "outdoor",
+      "sourceSha256": "92e53e18e4408df03ce6a4008ea7b18f7f438f8c919138b9d4b79e73efef067b",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-4008",
+      "section": "outdoor",
+      "sourceSha256": "a746a8edbb42afb7213d284afc048dae708aad6efc388a5b7ca830e8a519d541",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-2544",
+      "section": "outdoor",
+      "sourceSha256": "6fe3e5c6a31fff7f42ee4a3e7fd4dcaa65e7806108b0e796a74d2ae026375fab",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0722",
+      "section": "outdoor",
+      "sourceSha256": "5a4d9c7a09797339a1e3e4ee2be71ecc151d45cb29338eb8fade2d6c5a9d571a",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-3435",
+      "section": "outdoor",
+      "sourceSha256": "2615b43839a9f927dedfb1ca9fbcf8f20eebdc91b82c12da178ca9d3a1512370",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4267",
+      "section": "outdoor",
+      "sourceSha256": "c12e510748f8c17abbc2b1279b2cdbd16023dec89f922a8d0c3f7d91641be799",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-2657",
+      "section": "outdoor",
+      "sourceSha256": "0788d5a83da335885055ceffeb4c945b902d1fade52a041fc1bfbc4a10a7ea2d",
+      "width": 1536,
+      "height": 2048
+    },
+    {
+      "id": "lge-wa-0240",
+      "section": "outdoor",
+      "sourceSha256": "71b7bf75f1f40e23d8de0f9bf42c9b6d91c1c2036fb1460a03074e4fea7da535",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3461",
+      "section": "outdoor",
+      "sourceSha256": "f92bf514cb1466e4ed488d270f5b3940c362058095dcd9a39fd1f4135a7b2e7b",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4190",
+      "section": "outdoor",
+      "sourceSha256": "bea9027bbaca328840fc61aeaf6a98f4c01828bd6a022194849d5b1decb52d0f",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1421",
+      "section": "outdoor",
+      "sourceSha256": "f039e60693fd39c2541d7cb2d75987836d4cb7357f436d05ff6a91e26d55b0d5",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-1054",
+      "section": "outdoor",
+      "sourceSha256": "2aa73ae75ee674ce6989f7efccf9f9e989662301ea64c78bfb75ba641bc9761f",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-3738",
+      "section": "outdoor",
+      "sourceSha256": "764fcb469286cbc4b795bfe7c8dfdc057ad1bae112f1423f07945ab131d3989c",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-3920",
+      "section": "outdoor",
+      "sourceSha256": "688682cff2e62e86cd9aea8800271a83a9b9cb1d1fdda9019687fe156d0a2a5b",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1871",
+      "section": "outdoor",
+      "sourceSha256": "744c6a8704644c1060a6dc4a6166d8ca03a9c427c804cc9854566cd5a85a8536",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0115",
+      "section": "outdoor",
+      "sourceSha256": "fd0e2bb3f8f570a618f66f03fc74324fa5977a7e152fec8d99ecfc3f043834b0",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-3614",
+      "section": "outdoor",
+      "sourceSha256": "7a25d57ba50df0cdb84644ce83ca1a3147c8754dfb06d3fcda0d05625088e133",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-4173",
+      "section": "outdoor",
+      "sourceSha256": "7a70f5b7f5eb8d372014c3bed832ed131b3c8b129cb1b6186988fec87487234b",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1319",
+      "section": "outdoor",
+      "sourceSha256": "d1708de74800a2759d513b462064a1c1970235eef9dc029addc2eeaada2d05b4",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-4309",
+      "section": "outdoor",
+      "sourceSha256": "2831403af7280c30d30e51be4c00e2893737d410f322d7cc9130c377eaf144d0",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "id": "lge-wa-1486",
+      "section": "outdoor",
+      "sourceSha256": "0c6d74bf6b12379a595a89f2f4d79c19f002b7ecfcb76666ec899e9d2426a1a3",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0673",
+      "section": "outdoor",
+      "sourceSha256": "bd0240aa514815981c3d3a044b4d559b03381c886a19127e9b5c8ec9df3acbe9",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-4272",
+      "section": "outdoor",
+      "sourceSha256": "ab36df57c496163279411a52670b2632000c83c3dc99ba193194922b678c57c8",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lge-wa-1897",
+      "section": "outdoor",
+      "sourceSha256": "1ba2e7b7f95f6598a56a6306b30ba26a39e2b120176138f811cd0a6afe3371e1",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0782",
+      "section": "outdoor",
+      "sourceSha256": "3c93c3fa66f3b8ac44d2c5761ab150859b11c0a1d492f211c2a628deae16a3d2",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0206",
+      "section": "outdoor",
+      "sourceSha256": "a4e659be8b559420e66e3159ffb96c1fe18993b52466b047b91dad4fbab1d092",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "id": "lge-wa-1157",
+      "section": "outdoor",
+      "sourceSha256": "d41ecc620515d73b972438f094a92622b710ccd54b410adf55e847991002b799",
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "id": "lge-wa-0736",
+      "section": "outdoor",
+      "sourceSha256": "bef6edd2777d366acc9961013873dcb04e423336b020fc98db09bba2bd8978d4",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0826",
+      "section": "outdoor",
+      "sourceSha256": "1d7641c5a75d13d0690c32f3e5018fcb9486f0a630bc128032589d6d71762edc",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "id": "lge-wa-0831",
+      "section": "outdoor",
+      "sourceSha256": "bada3ca1f41bdbc798c276e3020daf2c86496b8beef3c203be08867df09f58fa",
+      "width": 1024,
+      "height": 768
+    }
+  ]
+}

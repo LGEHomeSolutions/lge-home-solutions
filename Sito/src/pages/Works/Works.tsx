@@ -17,8 +17,6 @@ import { WorkCategoryLabel } from './WorkCategoryLabel'
 import { useSectionReveal } from '../../hooks/useSectionReveal'
 import styles from './Works.module.css'
 
-const showComparisons = import.meta.env.VITE_PUBLIC_PREVIEW !== 'false'
-
 export function Works() {
   const [params] = useSearchParams()
   const { hash } = useLocation()
@@ -27,7 +25,7 @@ export function Works() {
   const headingRef = useSectionReveal()
   const hydrated = useHydrated()
   const category = params.get('categoria') ?? (isWorkComparisonHash(hash) ? 'prima-e-dopo' : null)
-  const selected = parseWorkFilter(hydrated ? category : null, workCategories, showComparisons)
+  const selected = parseWorkFilter(hydrated ? category : null, workCategories)
   const comparing = selected === 'prima-e-dopo'
   const [lightbox, setLightbox] = useState<Omit<GalleryLightboxProps, 'onClose'> | null>(null)
   const collection = workCollections.find((item) => item.id === selected)
@@ -68,10 +66,7 @@ export function Works() {
       <Header />
       <main className={styles.main}>
         <WorksHero />
-        <WorkFilters
-          selected={selected}
-          comparisonCover={showComparisons ? workComparisonCover : undefined}
-        />
+        <WorkFilters selected={selected} comparisonCover={workComparisonCover} />
         <div
           className={`container ${styles.collections}`}
           id="works-content"
@@ -88,7 +83,7 @@ export function Works() {
               </span>
             </h2>
           </header>
-          {showComparisons && (comparing || !hydrated) && (
+          {(comparing || !hydrated) && (
             <div id="in-evidenza" className={styles.comparisonView} data-selected={comparing}>
               <WorkComparisons comparisons={workComparisons} />
             </div>

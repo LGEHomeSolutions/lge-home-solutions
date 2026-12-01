@@ -24,7 +24,7 @@ export interface WorkCollection extends WorkCategory {
 
 export interface WorkFiltersProps {
   selected: WorkFilter
-  comparisonCover: string | undefined
+  comparisonCover: string
 }
 
 export interface WorkCategoryLabelProps {

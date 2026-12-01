@@ -1,6 +1,16 @@
 import type { ReactNode } from 'react'
 import type { Swiper as SwiperInstance } from 'swiper'
 
+export type WorkGallerySection =
+  'infissi' | 'oscuranti' | 'porte-ingresso' | 'porte-interne' | 'outdoor'
+
+export type WorkGalleryEntry = readonly [
+  sourceNumber: string,
+  width: number,
+  height: number,
+  alt: string,
+]
+
 interface GalleryPhotoMetadata {
   id: string
   category: string
@@ -14,7 +24,7 @@ interface GalleryPhotoMetadata {
 export type GalleryPhoto = GalleryPhotoMetadata &
   (
     | {
-        collection?: 'gallery-real' | 'showroom/retouched'
+        collection?: 'gallery-real' | `gallery-real/${WorkGallerySection}` | 'showroom/retouched'
         status: 'user-provided'
       }
     | { collection: 'shutters'; status: 'user-provided' | 'illustrative' | 'official-reference' }

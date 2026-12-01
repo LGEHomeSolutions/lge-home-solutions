@@ -119,7 +119,7 @@ export function Shutters({ product }: ProductDetailProps) {
 
         <ProjectClosing
           titleId="shutters-showroom-title"
-          photo={featuredWorkPhotos.seaShading}
+          photo={featuredWorkPhotos.oscuranti[0]}
           showroom={{
             worksPath: `${worksPage.path}?categoria=oscuranti#works-content`,
             worksLabel: 'Vedi i nostri lavori',

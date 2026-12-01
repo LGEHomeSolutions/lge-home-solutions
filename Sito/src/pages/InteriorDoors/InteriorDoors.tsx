@@ -90,7 +90,7 @@ export function InteriorDoors({ product }: ProductDetailProps) {
 
         <ProjectClosing
           titleId="interior-showroom-title"
-          photo={featuredWorkPhotos.flushDoor}
+          photo={featuredWorkPhotos['porte-interne'][0]}
           showroom={{
             worksPath: `${worksPage.path}?categoria=porte-interne#works-content`,
             worksLabel: 'Vedi altri lavori',

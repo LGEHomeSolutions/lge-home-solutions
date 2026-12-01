@@ -9,6 +9,8 @@ export interface WorkComparison {
   afterAlt: string
   beforeSrc: string
   afterSrc: string
+  width: number
+  height: number
 }
 
 export interface WorkComparisonSliderProps {

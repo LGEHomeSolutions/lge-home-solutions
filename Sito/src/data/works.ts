@@ -10,7 +10,7 @@ export const workCategories: readonly WorkCategory[] = [
     description: 'Finestre, portefinestre e vetrate: ambienti e dettagli di posa.',
     galleryCategory: 'Infissi',
     layout: 'landscape',
-    featuredIds: ['lge-0db25f41', 'lge-320edfa5', 'lge-8956c0db'],
+    featuredIds: ['lge-wa-3700', 'lge-wa-3315', 'lge-wa-3895'],
   },
   {
     id: 'oscuranti',
@@ -19,7 +19,7 @@ export const workCategories: readonly WorkCategory[] = [
     description: 'Frangisole, persiane e tende tecniche nelle nostre realizzazioni.',
     galleryCategory: 'Oscuranti',
     layout: 'landscape',
-    featuredIds: ['lge-76cd6474', 'lge-0317eb86', 'lge-1e08fc98'],
+    featuredIds: ['lge-wa-3717', 'lge-wa-3929', 'lge-wa-3495'],
   },
   {
     id: 'porte-e-sicurezza',
@@ -28,7 +28,7 @@ export const workCategories: readonly WorkCategory[] = [
     description: 'Porte d’ingresso: pannelli, maniglioni e dettagli d’installazione.',
     galleryCategory: 'Porte d’ingresso',
     layout: 'portrait',
-    featuredIds: ['lge-e7b0f444', 'lge-b523a228', 'lge-e2d1ec8e'],
+    featuredIds: ['lge-wa-1963', 'lge-wa-3117', 'lge-wa-4326'],
   },
   {
     id: 'porte-interne',
@@ -37,7 +37,7 @@ export const workCategories: readonly WorkCategory[] = [
     description: 'Porte a battente, scorrevoli e a filo parete.',
     galleryCategory: 'Porte interne',
     layout: 'portrait',
-    featuredIds: ['lge-3b069cab', 'lge-3087d625', 'lge-e131e7a7'],
+    featuredIds: ['lge-wa-4349', 'lge-wa-1949', 'lge-wa-2216'],
   },
   {
     id: 'atelier-gibus',
@@ -46,7 +46,7 @@ export const workCategories: readonly WorkCategory[] = [
     description: 'Pergole, tende da sole e chiusure vetrate.',
     galleryCategory: 'Outdoor',
     layout: 'landscape',
-    featuredIds: ['lge-89a82d37', 'lge-fb1ac1a2', 'lge-4460a88d'],
+    featuredIds: ['lge-wa-4177', 'lge-wa-1055', 'lge-wa-0729'],
   },
 ]
 
