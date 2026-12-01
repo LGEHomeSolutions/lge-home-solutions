@@ -5,117 +5,129 @@
   "cropCoordinates": "left, top, width, height after EXIF orientation",
   "projects": [
     {
-      "id": "finestra-due-ante",
+      "id": "portafinestra-con-sopraluce",
       "prima": {
-        "sourceId": 2561,
-        "sourceSha256": "b523d539517814ff6958b3f21b87667c8021a26191592495a6c197460936a0a1",
+        "sourceArchive": "LGE Inspection",
+        "sourceId": 2444,
+        "sourceSha256": "475c27e623268820c33af2fc0807d6e9f75316784a42e7696822b78a2a3cab2b",
         "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "infissi/finestra-due-ante-prima.webp"
+        "crop": [118, 75, 458, 916],
+        "size": [458, 916],
+        "file": "infissi/portafinestra-con-sopraluce-prima.webp"
       },
       "dopo": {
-        "sourceId": 2645,
-        "sourceSha256": "75fd88f8fd0e7572bb6de3cba9dffe9d26cb7e3da6770d8b3b7add92945e45eb",
-        "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "infissi/finestra-due-ante-dopo.webp"
+        "sourceArchive": "LGE shoot",
+        "sourceId": 1760,
+        "sourceSha256": "3b995a838773719cbc4a485d39660ca21d9f3be0da4791332574a92bd389fac7",
+        "sourceSize": [900, 1600],
+        "crop": [50, 0, 760, 1520],
+        "size": [458, 916],
+        "file": "infissi/portafinestra-con-sopraluce-dopo.webp"
       }
     },
     {
-      "id": "portafinestra-giardino",
+      "id": "finestra-del-bagno",
       "prima": {
-        "sourceId": 2859,
-        "sourceSha256": "699dc418703a6be2bcd7a9725e0b0c3825afadac4d666334a7d8b1f692b08b9f",
+        "sourceArchive": "LGE Inspection",
+        "sourceId": 3673,
+        "sourceSha256": "daf272a4b3da5b14dbb3d4cf6f67df275ab7e15ef5d18262d021d6e61f53081e",
         "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "infissi/portafinestra-giardino-prima.webp"
+        "crop": [50, 72, 660, 880],
+        "size": [660, 880],
+        "file": "infissi/finestra-del-bagno-prima.webp"
       },
       "dopo": {
-        "sourceId": 3011,
-        "sourceSha256": "49fef0074886282580877ceb98b46c813a463162c29b67ad5e50b4f1b26c6d7b",
+        "sourceArchive": "LGE shoot",
+        "sourceId": 2638,
+        "sourceSha256": "2a391769430f0739dc0ef7af3dcbcad10c794bf9bfad73c74cda41e38b6c7ade",
+        "sourceSize": [768, 1024],
+        "crop": null,
+        "size": [660, 880],
+        "file": "infissi/finestra-del-bagno-dopo.webp"
+      }
+    },
+    {
+      "id": "persiane-nella-pietra",
+      "prima": {
+        "sourceArchive": "LGE Inspection",
+        "sourceId": 4686,
+        "sourceSha256": "8fc4237c99c48cfa7fc29696ad4bfa1b907fc41231fac3fbb5fe33925c6dfc26",
+        "sourceSize": [900, 1600],
+        "crop": [8, 28, 864, 1296],
+        "size": [864, 1296],
+        "file": "oscuranti/persiane-nella-pietra-prima.webp"
+      },
+      "dopo": {
+        "sourceArchive": "LGE shoot",
+        "sourceId": 3134,
+        "sourceSha256": "7d5af39ad58d085f7f4f365fe453fdca653fd773607871eb7fde04afc9156d78",
         "sourceSize": [1200, 1600],
-        "crop": [96, 64, 1008, 1344],
-        "size": [1008, 1344],
-        "file": "infissi/portafinestra-giardino-dopo.webp"
+        "crop": [66, 30, 1040, 1560],
+        "size": [864, 1296],
+        "file": "oscuranti/persiane-nella-pietra-dopo.webp"
       }
     },
     {
-      "id": "persiane-balcone",
+      "id": "porta-ingresso-vetrata",
       "prima": {
-        "sourceId": 925,
-        "sourceSha256": "8df95c5aede6a2c62725f25d7d06445a9dd35b1efbb7453f54d5b9e1e313ae62",
-        "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "oscuranti/persiane-balcone-prima.webp"
+        "sourceArchive": "LGE Inspection",
+        "sourceId": 13224,
+        "sourceSha256": "3189a5383fe38a8b2932eeac0d4ab08e6717d871831b84b0160e755ada7a72b4",
+        "sourceSize": [1200, 1600],
+        "crop": [18, 52, 1140, 1520],
+        "size": [900, 1200],
+        "file": "porte-ingresso/porta-ingresso-vetrata-prima.webp"
       },
       "dopo": {
-        "sourceId": 948,
-        "sourceSha256": "3daababe4c683766addbb0ff6c78c1f537ec615d9eb4d7f2f2de971201df5398",
-        "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "oscuranti/persiane-balcone-dopo.webp"
-      }
-    },
-    {
-      "id": "porta-di-casa",
-      "prima": {
-        "sourceId": 1176,
-        "sourceSha256": "2c1ea1971d9c5bc4abec18ff9a662c70c1d83a4ee1941d4753fcecc523492ebe",
-        "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "porte-ingresso/porta-di-casa-prima.webp"
-      },
-      "dopo": {
-        "sourceId": 1652,
-        "sourceSha256": "67a43e137bf2f7c938c98a690756d58b8af6baf771faa43af840bdb6e78879ef",
-        "sourceSize": [768, 1024],
-        "crop": null,
-        "size": [768, 1024],
-        "file": "porte-ingresso/porta-di-casa-dopo.webp"
+        "sourceArchive": "LGE shoot",
+        "sourceId": 4231,
+        "sourceSha256": "9e98a1cfbf36c9a4e55afa1a69d3f5424f0b48d44c05ef8e85432ba867c34441",
+        "sourceSize": [1200, 1600],
+        "crop": [78, 54, 1110, 1480],
+        "size": [900, 1200],
+        "file": "porte-ingresso/porta-ingresso-vetrata-dopo.webp"
       }
     },
     {
       "id": "portone-ad-arco",
       "prima": {
-        "sourceId": 3108,
-        "sourceSha256": "c4729963e1cdb4666595b031365c382c47fcc7c02c0c0c7993d6d58e038634fa",
-        "sourceSize": [1152, 2048],
-        "crop": [0, 0, 1152, 1728],
-        "size": [1066, 1599],
+        "sourceArchive": "LGE Inspection",
+        "sourceId": 4446,
+        "sourceSha256": "426bc903cb62c8678b4fd93162d920f03ec67eb6115b511770b75ed8c475f68f",
+        "sourceSize": [768, 1024],
+        "crop": [100, 0, 616, 770],
+        "size": [616, 770],
         "file": "porte-ingresso/portone-ad-arco-prima.webp"
       },
       "dopo": {
+        "sourceArchive": "LGE shoot",
         "sourceId": 3117,
         "sourceSha256": "966513f4f6104e5f85a5498145f19b0f29c267e4a96f381c683e6f240869c1c6",
         "sourceSize": [1200, 1600],
-        "crop": [140, 112, 960, 1440],
-        "size": [960, 1440],
+        "crop": [235, 231, 752, 940],
+        "size": [616, 770],
         "file": "porte-ingresso/portone-ad-arco-dopo.webp"
       }
     },
     {
-      "id": "porta-del-corridoio",
+      "id": "porte-del-corridoio",
       "prima": {
-        "sourceId": 2249,
-        "sourceSha256": "880fd6d1bc9962b9fb78ee53568fada7f6be6780c2c56baa713ab7308f141528",
-        "sourceSize": [768, 1024],
-        "crop": [306, 196, 462, 693],
-        "size": [462, 693],
-        "file": "porte-interne/porta-del-corridoio-prima.webp"
+        "sourceArchive": "LGE Inspection",
+        "sourceId": 9655,
+        "sourceSha256": "e12f9128bb6458d143bdd7776f82334c3113119ea03c67d25eb6fff7d3bbd086",
+        "sourceSize": [1200, 1600],
+        "crop": null,
+        "size": [1200, 1600],
+        "file": "porte-interne/porte-del-corridoio-prima.webp"
       },
       "dopo": {
-        "sourceId": 2580,
-        "sourceSha256": "e4ad1777801fe4f684386f6af28cf9451ac1dd564add7e9a1fc6552b57cf62e2",
-        "sourceSize": [768, 1024],
-        "crop": [2, 65, 620, 930],
-        "size": [620, 930],
-        "file": "porte-interne/porta-del-corridoio-dopo.webp"
+        "sourceArchive": "LGE shoot",
+        "sourceId": 3830,
+        "sourceSha256": "2c3f7ea8edec3329dc2657cd973e8a049af4008ecf4b07af7c4c839ed201ad3f",
+        "sourceSize": [1200, 1600],
+        "crop": null,
+        "size": [1200, 1600],
+        "file": "porte-interne/porte-del-corridoio-dopo.webp"
       }
     },
     {
@@ -126,7 +138,8 @@
         "sourceSize": [1290, 883],
         "crop": [54, 0, 1176, 882],
         "size": [1176, 882],
-        "file": "outdoor/pergola-terrazza-prima.webp"
+        "file": "outdoor/pergola-terrazza-prima.webp",
+        "sourceArchive": "LGE shoot"
       },
       "dopo": {
         "sourceId": 4177,
@@ -134,7 +147,8 @@
         "sourceSize": [1600, 1200],
         "crop": null,
         "size": [1200, 900],
-        "file": "outdoor/pergola-terrazza-dopo.webp"
+        "file": "outdoor/pergola-terrazza-dopo.webp",
+        "sourceArchive": "LGE shoot"
       }
     },
     {
@@ -145,7 +159,8 @@
         "sourceSize": [1024, 768],
         "crop": [108, 0, 768, 768],
         "size": [768, 768],
-        "file": "outdoor/vetrate-pergola-prima.webp"
+        "file": "outdoor/vetrate-pergola-prima.webp",
+        "sourceArchive": "LGE shoot"
       },
       "dopo": {
         "sourceId": 2655,
@@ -153,7 +168,8 @@
         "sourceSize": [1536, 2048],
         "crop": [0, 280, 1536, 1536],
         "size": [1200, 1200],
-        "file": "outdoor/vetrate-pergola-dopo.webp"
+        "file": "outdoor/vetrate-pergola-dopo.webp",
+        "sourceArchive": "LGE shoot"
       }
     }
   ],

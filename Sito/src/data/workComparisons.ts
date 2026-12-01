@@ -1,16 +1,16 @@
 import type { WorkComparison } from '../types/workComparison'
-import windowBefore from '../assets/work-comparisons/infissi/finestra-due-ante-prima.webp'
-import windowAfter from '../assets/work-comparisons/infissi/finestra-due-ante-dopo.webp'
-import gardenDoorBefore from '../assets/work-comparisons/infissi/portafinestra-giardino-prima.webp'
-import gardenDoorAfter from '../assets/work-comparisons/infissi/portafinestra-giardino-dopo.webp'
-import shuttersBefore from '../assets/work-comparisons/oscuranti/persiane-balcone-prima.webp'
-import shuttersAfter from '../assets/work-comparisons/oscuranti/persiane-balcone-dopo.webp'
-import entranceBefore from '../assets/work-comparisons/porte-ingresso/porta-di-casa-prima.webp'
-import entranceAfter from '../assets/work-comparisons/porte-ingresso/porta-di-casa-dopo.webp'
+import balconyDoorBefore from '../assets/work-comparisons/infissi/portafinestra-con-sopraluce-prima.webp'
+import balconyDoorAfter from '../assets/work-comparisons/infissi/portafinestra-con-sopraluce-dopo.webp'
+import bathroomWindowBefore from '../assets/work-comparisons/infissi/finestra-del-bagno-prima.webp'
+import bathroomWindowAfter from '../assets/work-comparisons/infissi/finestra-del-bagno-dopo.webp'
+import shuttersBefore from '../assets/work-comparisons/oscuranti/persiane-nella-pietra-prima.webp'
+import shuttersAfter from '../assets/work-comparisons/oscuranti/persiane-nella-pietra-dopo.webp'
+import entranceBefore from '../assets/work-comparisons/porte-ingresso/porta-ingresso-vetrata-prima.webp'
+import entranceAfter from '../assets/work-comparisons/porte-ingresso/porta-ingresso-vetrata-dopo.webp'
 import archBefore from '../assets/work-comparisons/porte-ingresso/portone-ad-arco-prima.webp'
 import archAfter from '../assets/work-comparisons/porte-ingresso/portone-ad-arco-dopo.webp'
-import interiorBefore from '../assets/work-comparisons/porte-interne/porta-del-corridoio-prima.webp'
-import interiorAfter from '../assets/work-comparisons/porte-interne/porta-del-corridoio-dopo.webp'
+import interiorBefore from '../assets/work-comparisons/porte-interne/porte-del-corridoio-prima.webp'
+import interiorAfter from '../assets/work-comparisons/porte-interne/porte-del-corridoio-dopo.webp'
 import terraceBefore from '../assets/work-comparisons/outdoor/pergola-terrazza-prima.webp'
 import terraceAfter from '../assets/work-comparisons/outdoor/pergola-terrazza-dopo.webp'
 import terraceThumbnail from '../assets/work-comparisons/outdoor/pergola-terrazza-anteprima.webp'
@@ -21,82 +21,90 @@ export const workComparisonCover = terraceThumbnail
 
 export const workComparisons: readonly WorkComparison[] = [
   {
-    id: 'finestra-due-ante',
+    id: 'portafinestra-con-sopraluce',
     category: 'infissi',
-    title: 'Una finestra a due ante',
+    title: 'La portafinestra con sopraluce',
     description:
-      'Nel vano ancora al grezzo si vede il controtelaio. A posa conclusa, il nuovo serramento bianco incornicia la facciata gialla di fronte.',
-    beforeSrc: windowBefore,
-    afterSrc: windowAfter,
-    beforeAlt: 'Vano finestra in cantiere con il controtelaio a vista.',
-    afterAlt: 'Finestra bianca a due ante installata nello stesso vano.',
-    width: 768,
-    height: 1024,
+      'La vecchia portafinestra aveva due ante in legno con la vernice scrostata alla base. Fra gli stessi sportelloni si vede il nuovo serramento a due ante, con un vetro fisso in alto.',
+    beforeSrc: balconyDoorBefore,
+    afterSrc: balconyDoorAfter,
+    beforeAlt:
+      'Vecchia portafinestra in legno con tendine e vernice scrostata alla base delle ante.',
+    afterAlt:
+      'Nuova portafinestra a due ante con sopraluce vetrato, affacciata sullo stesso balcone.',
+    width: 458,
+    height: 916,
   },
   {
-    id: 'portafinestra-giardino',
+    id: 'finestra-del-bagno',
     category: 'infissi',
-    title: 'Una portafinestra sul giardino',
+    title: 'La finestra del bagno a mosaico',
     description:
-      'L’albero e la ringhiera si intravedono tra i traversi del controtelaio. Nel secondo scatto le due ante vetrate chiudono il passaggio al giardino.',
-    beforeSrc: gardenDoorBefore,
-    afterSrc: gardenDoorAfter,
-    beforeAlt: 'Passaggio verso il giardino con controtelaio e traversi di cantiere.',
-    afterAlt: 'Portafinestra a due ante con profili scuri davanti all’albero e alla ringhiera.',
-    width: 1008,
-    height: 1344,
+      'La vecchia finestra aveva un telaio color bronzo e un cassonetto metallico. Nella stessa parete a mosaico, il nuovo telaio e il cassonetto abbinato hanno una finitura chiara e venata.',
+    beforeSrc: bathroomWindowBefore,
+    afterSrc: bathroomWindowAfter,
+    beforeAlt: 'Finestra color bronzo con cassonetto metallico nella parete a mosaico del bagno.',
+    afterAlt:
+      'Nuova finestra e cassonetto con finitura venata chiara nella stessa parete a mosaico.',
+    width: 660,
+    height: 880,
   },
   {
-    id: 'persiane-balcone',
+    id: 'persiane-nella-pietra',
     category: 'oscuranti',
-    title: 'Nuove persiane sul balcone',
+    title: 'Le nuove persiane nella cornice in pietra',
     description:
-      'Le vecchie persiane scure lasciano il posto a due ante grigie con lamelle orientabili. Attraverso le lamelle aperte si vede il balcone di fronte.',
+      'Le vecchie imposte in legno, aperte, mostrano le tavole scolorite e il chiavistello. Nella stessa cornice in pietra si vedono le nuove ante verdi a lamelle.',
     beforeSrc: shuttersBefore,
     afterSrc: shuttersAfter,
-    beforeAlt: 'Le due vecchie persiane scure socchiuse davanti al balcone.',
-    afterAlt: 'Nuove persiane grigie nello stesso vano, con le lamelle aperte.',
-    width: 768,
-    height: 1024,
+    beforeAlt: 'Vecchie imposte in legno verde chiaro, aperte sul vano con soglia in pietra.',
+    afterAlt:
+      'Nuove persiane verde scuro chiuse nello stesso vano, con lamelle orizzontali e maniglia centrale.',
+    width: 864,
+    height: 1296,
   },
   {
-    id: 'porta-di-casa',
+    id: 'porta-ingresso-vetrata',
     category: 'porte-e-sicurezza',
-    title: 'La sostituzione della porta di casa',
+    title: 'Dalla porta piena al vetro satinato',
     description:
-      'La vecchia porta chiara aveva i chiavistelli in vista. Nella stessa nicchia, la nuova anta presenta un pannello color legno e la maniglia sul lato destro.',
+      'La vecchia porta aveva due ante bianche e un pannello pieno. Nello stesso ingresso il nuovo battente lascia filtrare la luce attraverso un grande inserto satinato.',
     beforeSrc: entranceBefore,
     afterSrc: entranceAfter,
-    beforeAlt: 'Vecchia porta d’ingresso chiara con chiavistelli verticali a vista.',
-    afterAlt: 'Nuova porta d’ingresso color legno vista dall’interno della stessa casa.',
-    width: 768,
-    height: 1024,
+    beforeAlt:
+      'Vecchia porta d’ingresso bianca chiusa, con il portachiavi a sinistra e il citofono a destra.',
+    afterAlt:
+      'Nuova porta d’ingresso con inserto satinato a tutta altezza, vista dallo stesso lato.',
+    width: 900,
+    height: 1200,
   },
   {
     id: 'portone-ad-arco',
     category: 'porte-e-sicurezza',
-    title: 'Un portone sotto l’arco in pietra',
+    title: 'Il portone sotto l’arco in pietra',
     description:
-      'Dal lato interno si vede il passaggio durante la posa. Dall’esterno, il portone finito ha due ante con pomoli dorati sotto il sopraluce ad arco.',
+      'Le vecchie ante verdi avevano doghe orizzontali e un battente in ferro. Sotto lo stesso sopraluce ad arco, il nuovo portone color legno ha due pomoli dorati.',
     beforeSrc: archBefore,
     afterSrc: archAfter,
-    beforeAlt: 'Vano d’ingresso visto dall’interno durante i lavori, sotto il sopraluce ad arco.',
-    afterAlt: 'Portone a due ante color legno visto dall’esterno, nel portale in pietra.',
-    width: 960,
-    height: 1440,
+    beforeAlt: 'Vecchio portone verde a doghe con battente in ferro sotto il sopraluce ad arco.',
+    afterAlt: 'Nuovo portone color legno con due pomoli dorati sotto lo stesso arco in pietra.',
+    width: 616,
+    height: 770,
   },
   {
-    id: 'porta-del-corridoio',
+    id: 'porte-del-corridoio',
     category: 'porte-interne',
-    title: 'Una porta bianca per il corridoio',
+    title: 'Le porte bianche del corridoio',
     description:
-      'Il passaggio a destra del citofono è ancora privo dell’anta definitiva. Nello stesso vano si vede poi la nuova porta bianca aperta, con le venature, la maniglia e le cerniere in vista.',
+      'A destra si vede la vecchia anta vetrata aperta nella cornice in legno. Dopo la posa, le porte bianche chiudono i passaggi lungo lo stesso corridoio.',
     beforeSrc: interiorBefore,
     afterSrc: interiorAfter,
-    beforeAlt: 'Il vano a destra del citofono prima della posa della porta interna.',
-    afterAlt: 'Nuova anta bianca montata e aperta nello stesso vano accanto al citofono.',
-    width: 620,
-    height: 930,
+    beforeAlt:
+      'Corridoio prima della posa, con cornici in legno e vecchia porta vetrata aperta sulla destra.',
+    afterAlt:
+      'Lo stesso corridoio con le nuove porte bianche chiuse, sotto la lampada a sospensione.',
+    width: 1200,
+    height: 1600,
   },
   {
     id: 'pergola-terrazza',
